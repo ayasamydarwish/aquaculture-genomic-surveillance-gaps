@@ -4,12 +4,14 @@ title: "Code and data for: Global Gaps in Public Genomic Surveillance of Fish an
 authors:
   - family-names: "Darwish"
     given-names: "Aya"
+    orcid: "https://orcid.org/0009-0009-7251-5525"
     affiliation: "Pathfinder Epidemiology Academy, Al-Obour City, Egypt"
   - family-names: "Sami"
     given-names: "Shimaa"
     affiliation: "Central Clinical Pathology Labs, Egyptian Ministry of Health, Benha, Egypt"
   - family-names: "Sherif"
     given-names: "Moustafa"
+    orcid: "https://orcid.org/0000-0002-8781-5098"
     affiliation: "Faculty of Veterinary Medicine, Benha University, Toukh, Egypt"
 version: v1.0.0
 license: MIT
