@@ -14,6 +14,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-8781-5098"
     affiliation: "Faculty of Veterinary Medicine, Benha University, Toukh, Egypt"
 version: v1.0.0
+doi: 10.5281/zenodo.25418670
 license: MIT
 keywords:
   - "antimicrobial resistance"

@@ -4,7 +4,7 @@ Companion repository for the manuscript **Global Gaps in Public Genomic Surveill
 
 Scripts, accession lists, keyword lists, validation labels, gene classification rules and result tables for a study of public NCBI Pathogen Detection genomes of Aeromonas, Edwardsiella, Streptococcus and Vibrio from fish and shrimp associated sources.
 
-Archived version: DOI to be added after the first release.
+Archived version: https://doi.org/10.5281/zenodo.25418670
 
 ## What is in this repository
 
