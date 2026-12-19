@@ -1,0 +1,19 @@
+"term","in_00_config","added_in_analysis_scripts"
+"aquaculture",TRUE,FALSE
+"fish farm",TRUE,FALSE
+"fish pond",TRUE,FALSE
+"hatchery",TRUE,FALSE
+"tilapia",TRUE,FALSE
+"catfish",TRUE,FALSE
+"carp",TRUE,FALSE
+"Oreochromis",TRUE,FALSE
+"pangasius",TRUE,FALSE
+"shrimp",TRUE,FALSE
+"prawn",TRUE,FALSE
+"fish",TRUE,FALSE
+"pond water",TRUE,FALSE
+"farmed fish",TRUE,FALSE
+"gills",FALSE,TRUE
+"fry",FALSE,TRUE
+"fingerling",FALSE,TRUE
+"Clarias",FALSE,TRUE

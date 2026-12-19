@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN15646604,Vibrio cholerae,2017,Germany,Shrimps,NA,17-VB00206,missing,German Federal Institute for Risk Assessment,,2020-07-26T10:11:03.236,2022-12-31T00:00:00.000
+SAMN15646602,Vibrio cholerae,2017,Germany,White tiger shrimps,NA,17-VB00147,missing,German Federal Institute for Risk Assessment,,2020-07-26T10:04:04.873,2022-12-31T00:00:00.000
+SAMN15646592,Vibrio cholerae,2017,Germany,Black tiger shrimps,NA,17-VB00124,missing,German Federal Institute for Risk Assessment,,2020-07-26T10:00:04.656,2022-12-31T00:00:00.000
+SAMN15646584,Vibrio cholerae,2017,Germany,Black tiger shrimps,NA,17-VB00123,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:56:06.720,2022-12-31T00:00:00.000
+SAMN15646571,Vibrio cholerae,2017,Germany,Black tiger shrimps,NA,17-VB00119,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:52:03.683,2022-12-31T00:00:00.000
+SAMN15646570,Vibrio cholerae,2017,Germany,Black tiger shrimps,NA,17-VB00115,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:48:03.763,2022-12-31T00:00:00.000
+SAMN15646569,Vibrio cholerae,2017,Germany,Black tiger shrimps,NA,17-VB00089,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:45:03.420,2022-12-31T00:00:00.000
+SAMN15646568,Vibrio cholerae,2017,Germany,White tiger shrimps,NA,17-VB00084,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:40:03.433,2022-12-31T00:00:00.000
+SAMN15646560,Vibrio cholerae,2017,Germany,Shrimps,NA,17-VB00080,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:36:03.956,2022-12-31T00:00:00.000
+SAMN15646535,Vibrio cholerae,2017,Germany,Black tiger shrimps,NA,17-VB00067,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:32:03.320,2022-12-31T00:00:00.000
+SAMN15646534,Vibrio cholerae,2017,Germany,Shrimps,NA,17-VB00001,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:29:03.983,2022-12-31T00:00:00.000
+SAMN15646532,Vibrio cholerae,2016,Germany,Shrimps,NA,16-VB00247,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:25:03.560,2022-12-31T00:00:00.000
+SAMN15646531,Vibrio cholerae,2016,Germany,Shrimps,NA,16-VB00246,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:21:03.743,2022-12-31T00:00:00.000
+SAMN15646517,Vibrio cholerae,2016,Germany,Tiger shrimps,NA,16-VB00176,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:16:04.530,2022-12-31T00:00:00.000
+SAMN15646506,Vibrio cholerae,2016,Germany,Tiger shrimps,NA,16-VB00175,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:13:04.260,2022-12-31T00:00:00.000
+SAMN15646505,Vibrio cholerae,2016,Germany,Black tiger shrimps,NA,16-VB00130,missing,German Federal Institute for Risk Assessment,,2020-07-26T09:09:03.350,2022-12-31T00:00:00.000
+SAMN14214610,Vibrio cholerae,2014,Germany,King prawns,NA,14-VB00095,missing,German Federal Institute for Risk Assessment,,2020-02-26T15:47:03.960,2023-12-31T00:00:00.000
+SAMN14214509,Vibrio cholerae,2014,Germany,King prawns,NA,14-VB00094,missing,German Federal Institute for Risk Assessment,,2020-02-26T15:42:04.050,2023-12-31T00:00:00.000
+SAMN14214508,Vibrio cholerae,2014,Germany,King prawns,NA,14-VB00093,missing,German Federal Institute for Risk Assessment,,2020-02-26T15:36:03.850,2023-12-31T00:00:00.000
+SAMN45907821,Vibrio cholerae,2024-12,USA:MA,Tilapia,missing,24MA12TI02-V,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA800017,2024-12-19T10:56:04.166,2024-12-19T00:00:00.000
+SAMN40178758,Vibrio cholerae,2002-10-08,USA:California,Shellfish,Mytilus sp.,NA,36.97 N 122.02 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.987,2024-07-29T00:00:00.000
+SAMN40178757,Vibrio cholerae,2002-10-08,USA:California,Shellfish,Mytilus sp.,NA,36.97 N 122.02 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.977,2024-07-29T00:00:00.000
+SAMN40178755,Vibrio cholerae,2002-08-27,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.957,2024-07-29T00:00:00.000
+SAMN40178754,Vibrio cholerae,2002-08-27,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.947,2024-07-29T00:00:00.000
+SAMN40178753,Vibrio cholerae,2002-08-27,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.937,2024-07-29T00:00:00.000
+SAMN40178743,Vibrio cholerae,2003-11-03,USA:California,Shellfish,Tivela stultorum,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.820,2024-07-29T00:00:00.000
+SAMN40178742,Vibrio cholerae,2003-11-03,USA:California,Shellfish,Tivela stultorum,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.810,2024-07-29T00:00:00.000
+SAMN40178740,Vibrio cholerae,2001-10-15,USA:California,Shellfish,Mytilus sp.,NA,36.81 N 121.78 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.787,2024-07-29T00:00:00.000
+SAMN40178739,Vibrio cholerae,2001-10-15,USA:California,Shellfish,Mytilus sp.,NA,36.80 N 121.79 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.777,2024-07-29T00:00:00.000
+SAMN40178607,Vibrio cholerae,2001-10-24,USA:California,Shellfish,Mytilus sp.,NA,36.61 N 121.90 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:09.233,2024-07-29T00:00:00.000
+SAMN40178590,Vibrio cholerae,2001-10-15,USA:California,Shellfish,Mytilus sp.,NA,36.81 N 121.78 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:09.047,2024-07-29T00:00:00.000
+SAMN40178453,Vibrio cholerae,2001-10-15,USA:California,Shellfish,Mytilus sp.,NA,36.80 N 121.79 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:06.367,2024-07-29T00:00:00.000
+SAMN40178449,Vibrio cholerae,2001-10-21,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:06.323,2024-07-29T00:00:00.000
+SAMN29328604,Vibrio cholerae,2021-09,China: Shanghai,aquaculture sediment of freshwater fish,NA,Vc512,NA,Shanghai Ocean University,PRJNA852399,2022-06-24T06:12:03.667,2024-07-31T00:51:27.693
+SAMN29328594,Vibrio cholerae,2021-08,China: Shanghai,aquaculture water of Penaeus vannamei,NA,Vc383,NA,Shanghai Ocean University,PRJNA852396,2022-06-24T06:08:03.073,2024-07-31T00:51:27.683
+SAMN29328593,Vibrio cholerae,2021-08,China: Shanghai,aquaculture water of Penaeus vannamei,NA,Vc382,NA,Shanghai Ocean University,PRJNA852395,2022-06-24T06:04:03.360,2024-07-31T00:51:27.677
+SAMN29328590,Vibrio cholerae,2021-06,China: Shanghai,aquaculture water of Penaeus vannamei,NA,Vc253,NA,Shanghai Ocean University,PRJNA852391,2022-06-24T05:54:04.857,2024-07-31T00:51:27.660
+SAMN29328605,Vibrio cholerae,2021-09,China: Shanghai,aquaculture water of freshwater fish,NA,Vc533,NA,Shanghai Ocean University,PRJNA852400,2022-06-24T06:17:03.323,2024-06-30T00:52:21.790
+SAMN29328434,Vibrio cholerae,2021-09,China: Shanghai,aquaculture water of Penaeus vannamei,NA,Vc473,NA,Shanghai Ocean University,PRJNA852381,2022-06-24T04:48:04.437,2024-06-30T00:52:21.777
+SAMN39524519,Vibrio cholerae,2023,China: Shenzhen,shrimp,NA,vc-MS10-2,not applicable,City University of Hong Kong,PRJNA1067347,2024-01-21T21:43:05.076,2024-01-21T00:00:00.000
+SAMN39524518,Vibrio cholerae,2023,China: Shenzhen,shrimp,NA,vc-MS10-1,not applicable,City University of Hong Kong,PRJNA1067347,2024-01-21T21:43:05.063,2024-01-21T00:00:00.000
+SAMN39524515,Vibrio cholerae,2023,China: Shenzhen,shrimp,NA,vc-MS7-2,not applicable,City University of Hong Kong,PRJNA1067347,2024-01-21T21:43:05.000,2024-01-21T00:00:00.000
+SAMN39524507,Vibrio cholerae,2023,China: Shenzhen,shrimp,NA,vc-TS4-1,not applicable,City University of Hong Kong,PRJNA1067347,2024-01-21T21:43:04.926,2024-01-21T00:00:00.000
+SAMN39524506,Vibrio cholerae,2023,China: Shenzhen,shrimp,NA,vc-MS2-2,not applicable,City University of Hong Kong,PRJNA1067347,2024-01-21T21:43:04.916,2024-01-21T00:00:00.000
+SAMN39524505,Vibrio cholerae,2023,China: Shenzhen,shrimp,NA,vc-MS2-1,not applicable,City University of Hong Kong,PRJNA1067347,2024-01-21T21:43:04.906,2024-01-21T00:00:00.000
+SAMN36994629,Vibrio cholerae,2023,USA:MO,shrimp,NA,23MO06SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-08-15T15:31:05.083,2023-08-15T00:00:00.000
+SAMEA112667507,Vibrio cholerae,2020-11-26,South Africa: Western Cape,"Food, Prawns",NA,YA00224848,NA,EBI,,2023-02-22T08:08:53.853,2023-02-21T00:00:00.000
+SAMEA112667504,Vibrio cholerae,2019-06-24,South Africa: Western Cape,"Shellfish, Food, Other",NA,YA00162972,NA,EBI,,2023-02-22T08:08:53.763,2023-02-21T00:00:00.000
+SAMEA112667502,Vibrio cholerae,2020-10-28,South Africa: Western Cape,"Food, Prawns",NA,YA00222089,NA,EBI,,2023-02-22T08:08:53.723,2023-02-21T00:00:00.000
+SAMEA112667501,Vibrio cholerae,2020-10-28,South Africa: Western Cape,"Food, Prawns",NA,YA00222091,NA,EBI,,2023-02-22T08:08:53.700,2023-02-21T00:00:00.000

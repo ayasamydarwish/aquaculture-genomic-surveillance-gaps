@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN28207855,Vibrio metschnikovii,2021,USA:NY,tilapia,NA,NY167747470,missing,New York State GenomeTrakr,PRJNA828570,2022-05-12T14:13:04.103,2022-05-12T00:00:00.000
+SAMN28207854,Vibrio metschnikovii,2021,USA:NY,shrimp,NA,NY167747318,missing,New York State GenomeTrakr,PRJNA828570,2022-05-12T14:13:04.086,2022-05-12T00:00:00.000
+SAMN28101192,Vibrio metschnikovii,2020-06,USA,shrimp,missing,PNUSAV002800,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:28.780,2022-05-05T00:00:00.000
+SAMN28101191,Vibrio metschnikovii,2020-05,Ecuador,shrimp,missing,PNUSAV002801,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:28.283,2022-05-05T00:00:00.000
+SAMN28101190,Vibrio metschnikovii,2020-05,Indonesia,shrimp,missing,PNUSAV002756,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:27.673,2022-05-05T00:00:00.000
+SAMN28101189,Vibrio metschnikovii,2020-05,Saudi Arabia,shrimp,missing,PNUSAV002770,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:27.340,2022-05-05T00:00:00.000
+SAMN28101188,Vibrio metschnikovii,2020-05,India,shrimp,missing,PNUSAV002769,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:27.006,2022-05-05T00:00:00.000
+SAMN28101187,Vibrio metschnikovii,2020-05,Ecuador,shrimp,missing,PNUSAV002794,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:26.670,2022-05-05T00:00:00.000
+SAMN28101186,Vibrio metschnikovii,2020-05,India,shrimp,missing,PNUSAV002752,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:26.356,2022-05-05T00:00:00.000
+SAMN28101184,Vibrio metschnikovii,2020-02,Indonesia,shrimp,missing,PNUSAV002762,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:25.696,2022-05-05T00:00:00.000
+SAMN28101183,Vibrio metschnikovii,2020-01,Ecuador,shrimp,missing,PNUSAV002765,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:25.253,2022-05-05T00:00:00.000
+SAMN28101182,Vibrio metschnikovii,2019-12,Mexico,shrimp,missing,PNUSAV002764,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:24.933,2022-05-05T00:00:00.000
+SAMN28101180,Vibrio metschnikovii,2019-12,India,shrimp,missing,PNUSAV002771,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:24.243,2022-05-05T00:00:00.000
+SAMN28101179,Vibrio metschnikovii,2019-11,India,shrimp,missing,PNUSAV002789,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:23.890,2022-05-05T00:00:00.000
+SAMN28101178,Vibrio metschnikovii,2019-11,Argentina,shrimp,missing,PNUSAV002792,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:23.560,2022-05-05T00:00:00.000
+SAMN28101177,Vibrio metschnikovii,2019-11,India,shrimp,missing,PNUSAV002791,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:23.216,2022-05-05T00:00:00.000
+SAMN28101176,Vibrio metschnikovii,2019-11,Indonesia,shrimp,missing,PNUSAV002775,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:22.520,2022-05-05T00:00:00.000
+SAMN28101175,Vibrio metschnikovii,2019-11,Mexico,shrimp,missing,PNUSAV002774,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:22.220,2022-05-05T00:00:00.000
+SAMN28101174,Vibrio metschnikovii,2019-10,USA,shrimp,missing,PNUSAV002766,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:21.906,2022-05-05T00:00:00.000
+SAMN28101173,Vibrio metschnikovii,2019-10,USA,shrimp,missing,PNUSAV002763,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:21.600,2022-05-05T00:00:00.000
+SAMN28101172,Vibrio metschnikovii,2019-10,USA,shrimp,missing,PNUSAV002793,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:21.250,2022-05-05T00:00:00.000
+SAMN28101171,Vibrio metschnikovii,2019-09,Thailand,shrimp,missing,PNUSAV002757,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:20.926,2022-05-05T00:00:00.000
+SAMN28101170,Vibrio metschnikovii,2019-09,India,shrimp,missing,PNUSAV002767,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:20.606,2022-05-05T00:00:00.000
+SAMN28101169,Vibrio metschnikovii,2019-09,Ecuador,shrimp,missing,PNUSAV002798,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:21:20.206,2022-05-05T00:00:00.000
+SAMN29622147,Vibrio metschnikovii,2022,USA:MO,shrimp,NA,22MO05SH01-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2022-07-09T12:06:04.230,2022-07-09T00:00:00.000
+SAMN29622006,Vibrio metschnikovii,2022,USA:MO,shrimp,NA,22MO03SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2022-07-09T11:51:04.993,2022-07-09T00:00:00.000
+SAMN29622005,Vibrio metschnikovii,2022,USA:MO,shrimp,NA,22MO04SH02-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2022-07-09T11:51:04.657,2022-07-09T00:00:00.000
+SAMN23391204,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO06SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-11-22T17:16:08.070,2021-11-22T00:00:00.000
+SAMN23391203,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO06SH02-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-11-22T17:16:07.730,2021-11-22T00:00:00.000
+SAMN23391202,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO10SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-11-22T17:16:07.347,2021-11-22T00:00:00.000
+SAMN23391201,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO10SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-11-22T17:16:07.000,2021-11-22T00:00:00.000
+SAMN19918897,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO03SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-06-28T14:43:10.487,2021-06-28T00:00:00.000
+SAMN19918895,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO04SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-06-28T14:43:09.573,2021-06-28T00:00:00.000
+SAMN19918893,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO04SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-06-28T14:43:08.737,2021-06-28T00:00:00.000
+SAMN19918891,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO04SH02-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-06-28T14:43:07.947,2021-06-28T00:00:00.000
+SAMN19918889,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO03SH02-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-06-28T14:43:07.137,2021-06-28T00:00:00.000
+SAMN18106609,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO02SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-03-02T11:02:05.953,2021-03-02T00:00:00.000
+SAMN17833676,Vibrio metschnikovii,2021,USA:MO,shrimp,NA,21MO01SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-02-08T12:22:04.993,2021-02-08T00:00:00.000
+SAMN17078540,Vibrio metschnikovii,2020,USA:MO,shrimp,NA,20MO11SH02-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-12-14T13:36:05.127,2020-12-14T00:00:00.000
+SAMN16676832,Vibrio metschnikovii,2020,USA:MO,shrimp,NA,20MO09SH02-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-11-05T12:51:05.167,2020-11-05T00:00:00.000
+SAMN16676831,Vibrio metschnikovii,2020,USA:MO,shrimp,NA,20MO09SH01-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-11-05T12:51:04.697,2020-11-05T00:00:00.000
+SAMN16134125,Vibrio metschnikovii,2020-08-10,USA:MO,Tilapia fillet,NA,20MO08TI01-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-09-15T10:51:03.690,2020-09-15T00:00:00.000
+SAMN16133286,Vibrio metschnikovii,2020-07-13,USA:MO,shrimp,NA,20MO07SH02-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-09-15T09:31:04.797,2020-09-15T00:00:00.000
+SAMN15521776,Vibrio metschnikovii,2020-06-22,USA:MO,Tilapia,NA,20MO06TI01-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-07-13T18:52:06.133,2020-07-13T00:00:00.000
+SAMN15521775,Vibrio metschnikovii,2020-06-22,USA:MO,shrimp,NA,20MO06SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-07-13T18:52:05.740,2020-07-13T00:00:00.000
+SAMN14083324,Vibrio metschnikovii,2019-11-18,USA:MO,shrimp,NA,19MO11SH08-V,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-02-11T11:36:20.377,2020-02-11T00:00:00.000
+SAMN14083321,Vibrio metschnikovii,2019-11-18,USA:MO,shrimp,NA,19MO11SH06-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-02-11T11:36:16.047,2020-02-11T00:00:00.000
+SAMN14083316,Vibrio metschnikovii,2019-11-04,USA:MO,shrimp,NA,19MO11SH04-V,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-02-11T11:36:14.027,2020-02-11T00:00:00.000
+SAMN13909692,Vibrio metschnikovii,2019-12-09,USA:MO,Tilapia,NA,19MO12TI08-V,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-01-23T11:16:08.727,2020-01-23T00:00:00.000
+SAMN13909688,Vibrio metschnikovii,2019-12-09,USA:MO,shrimp,NA,19MO12SH06-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-01-23T11:16:06.580,2020-01-23T00:00:00.000

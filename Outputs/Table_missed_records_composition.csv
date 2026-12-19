@@ -1,0 +1,3 @@
+target,missed_records,missed_ci_lo,missed_ci_hi,pct_shellfish,pct_shellfish_lo,pct_shellfish_hi
+aquatic_animal_related,3210,2939,3483,70.4,62.6,77.3
+any_seafood_or_aquatic,3746,3454,4138,67.6,59.7,74.9

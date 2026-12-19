@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN26198767,Vibrio cholerae,2019,USA:NY,SHRIMP (SH),NA,19NY03SH07,not collected,FDA-CVM,PRJNA590891,2022-02-23T13:47:09.830,2022-03-29T00:00:00.000
+SAMN26198748,Vibrio cholerae,2019,USA:CA,SHRIMP (SH),NA,19CA02SH07,not collected,FDA-CVM,PRJNA590891,2022-02-23T13:47:09.213,2022-03-29T00:00:00.000
+SAMN26198536,Vibrio cholerae,2019,USA:KS,SHRIMP (SH),NA,19KS02SH01-4,not collected,FDA-CVM,PRJNA590891,2022-02-23T13:47:06.330,2022-03-29T00:00:00.000
+SAMN26198535,Vibrio cholerae,2019,USA:KS,SHRIMP (SH),NA,19KS02SH01-3,not collected,FDA-CVM,PRJNA590891,2022-02-23T13:47:06.316,2022-03-29T00:00:00.000
+SAMN32543313,Vibrio cholerae,2022-12,USA:NV,shrimp,missing,PNUSAV003636,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2023-01-03T13:21:06.383,2023-01-03T00:00:00.000
+SAMN28100973,Vibrio cholerae,2020-05,Thailand,shrimp,missing,PNUSAV002777,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:16:08.743,2022-05-05T00:00:00.000
+SAMN28100972,Vibrio cholerae,2019-11,Saudi Arabia,shrimp,missing,PNUSAV002768,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:16:08.383,2022-05-05T00:00:00.000
+SAMEA112667489,Vibrio cholerae,2020-10-28,South Africa: Western Cape,"Food, Prawns",NA,YA00222090,NA,EBI,,2023-02-22T08:08:53.403,2023-02-21T00:00:00.000
+SAMEA112667488,Vibrio cholerae,2019-04-23,South Africa: Western Cape,"Shellfish, Food, Prawns",NA,YA00155149,NA,EBI,,2023-02-22T08:08:53.386,2023-02-21T00:00:00.000
+SAMEA112667487,Vibrio cholerae,2020-10-28,South Africa: Western Cape,"Food, Prawns",NA,YA00222088,NA,EBI,,2023-02-22T08:08:53.370,2023-02-21T00:00:00.000
+SAMEA112667485,Vibrio cholerae,2020-11-26,South Africa: Western Cape,"Food, Prawns",NA,YA00224846,NA,EBI,,2023-02-22T08:08:53.333,2023-02-21T00:00:00.000
+SAMEA112667368,Vibrio cholerae,2020-10-28,South Africa: Western Cape,"Food, Prawns",NA,YA00222092,NA,EBI,,2023-02-22T08:08:53.146,2023-02-21T00:00:00.000
+SAMN28767379,Vibrio cholerae,2017,India,raw shrimp,NA,ISF-271-2,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.816,2022-08-24T00:00:00.000
+SAMN28767377,Vibrio cholerae,2017,Thailand,raw shrimp,NA,ISF-256-8,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.800,2022-08-24T00:00:00.000
+SAMN28767376,Vibrio cholerae,2017,India,raw shrimp,NA,ISF-243-9,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.790,2022-08-24T00:00:00.000
+SAMN28767368,Vibrio cholerae,2016,India,raw shrimp,NA,ISF-237-6,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.710,2022-08-24T00:00:00.000
+SAMN28767355,Vibrio cholerae,2016,Thailand,raw shrimp,NA,ISF-208-8,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.583,2022-08-24T00:00:00.000
+SAMN28767354,Vibrio cholerae,2016,Thailand,raw shrimp,NA,ISF-208-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.573,2022-08-24T00:00:00.000
+SAMN28767353,Vibrio cholerae,2016,Thailand,raw shrimp,NA,ISF-208-2,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.563,2022-08-24T00:00:00.000
+SAMN28767352,Vibrio cholerae,2016,Thailand,raw shrimp,NA,ISF-208-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.553,2022-08-24T00:00:00.000
+SAMN28767334,Vibrio cholerae,2014,India,raw shrimp,NA,ISF-180-2,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.313,2022-08-24T00:00:00.000
+SAMN28767319,Vibrio cholerae,2012,Indonesia,raw shrimp,NA,ISF-77-7,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.150,2022-08-24T00:00:00.000
+SAMEA6614422,Vibrio cholerae,2019,Tanzania,Fish Lake Tamganyika,Oreochromis tanganyicae,NA,NA,EBI,,2020-06-29T08:06:27.973,2020-06-27T00:00:00.000
+SAMEA6614421,Vibrio cholerae,2019,Tanzania,Fish Lake Tamganyika,Oreochromis tanganyicae,NA,NA,EBI,,2020-06-29T08:06:27.960,2020-06-27T00:00:00.000
+SAMEA6614418,Vibrio cholerae,2019,Tanzania,Fish Lake Tamganyika,Oreochromis tanganyicae,NA,NA,EBI,,2020-06-29T08:06:27.880,2020-06-27T00:00:00.000
+SAMEA6614415,Vibrio cholerae,2018,Tanzania,Fish Lake Tamganyika,Oreochromis tanganyicae,NA,NA,EBI,,2020-06-29T08:06:27.820,2020-06-27T00:00:00.000
+SAMEA6614414,Vibrio cholerae,2018,Tanzania,Fish Lake Tamganyika,Oreochromis tanganyicae,NA,NA,EBI,,2020-06-29T08:06:27.786,2020-06-27T00:00:00.000
+SAMN29622007,Vibrio cholerae,2022,USA:MO,shrimp,NA,22MO06SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2022-07-09T11:56:05.607,2022-07-09T00:00:00.000
+SAMN23407473,Vibrio cholerae,2021,USA:MO,shrimp,NA,21MO07SH01-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-11-23T09:36:03.483,2021-11-23T00:00:00.000
+SAMN17159943,Vibrio cholerae,2019-04-15,China:Shenzhen,shrimp,NA,Vc3019,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.337,2020-12-26T00:00:00.000
+SAMN17159942,Vibrio cholerae,2019-04-15,China:Shenzhen,shrimp,NA,Vc3018,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.320,2020-12-26T00:00:00.000
+SAMN17159941,Vibrio cholerae,2019-04-15,China:Shenzhen,shrimp,NA,Vc3017,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.303,2020-12-26T00:00:00.000
+SAMN17159940,Vibrio cholerae,2019-04-15,China:Shenzhen,shrimp,NA,Vc3013,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.283,2020-12-26T00:00:00.000
+SAMN17159939,Vibrio cholerae,2019-04-15,China:Shenzhen,shrimp,NA,Vc3012,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.267,2020-12-26T00:00:00.000
+SAMN17159938,Vibrio cholerae,2019-04-08,China:Shenzhen,shrimp,NA,Vc2932,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.237,2020-12-26T00:00:00.000
+SAMN17159937,Vibrio cholerae,2017-07-10,China:Shenzhen,shrimp,NA,Vc2634,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.217,2020-12-26T00:00:00.000
+SAMN17159936,Vibrio cholerae,2017-07-10,China:Shenzhen,shrimp,NA,Vc2633,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.173,2020-12-26T00:00:00.000
+SAMN17159935,Vibrio cholerae,2017-07-10,China:Shenzhen,shrimp,NA,Vc2632,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.123,2020-12-26T00:00:00.000
+SAMN17159934,Vibrio cholerae,2017-06-12,China:Shenzhen,shrimp,NA,Vc2573,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.107,2020-12-26T00:00:00.000
+SAMN17159931,Vibrio cholerae,2015-11-30,China:Shenzhen,shrimp,NA,Vc732,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.050,2020-12-26T00:00:00.000
+SAMN17159930,Vibrio cholerae,2015-11-30,China:Shenzhen,shrimp,NA,Vc731,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.033,2020-12-26T00:00:00.000
+SAMN17159929,Vibrio cholerae,2015-11-30,China:Shenzhen,shrimp,NA,Vc730,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:07.017,2020-12-26T00:00:00.000
+SAMN17159928,Vibrio cholerae,2015-11-09,China:Shenzhen,shrimp,NA,Vc601,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:06.997,2020-12-26T00:00:00.000
+SAMN17159927,Vibrio cholerae,2015-10-26,China:Shenzhen,shrimp,NA,Vc518,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:06.980,2020-12-26T00:00:00.000
+SAMN17159926,Vibrio cholerae,2015-10-26,China:Shenzhen,shrimp,NA,Vc517,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:06.963,2020-12-26T00:00:00.000
+SAMN17159925,Vibrio cholerae,2015-10-26,China:Shenzhen,shrimp,NA,Vc516,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:06.947,2020-12-26T00:00:00.000
+SAMN17159922,Vibrio cholerae,2015-10-08,China:Shenzhen,shrimp,NA,Vc401,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:06.897,2020-12-26T00:00:00.000
+SAMN17159921,Vibrio cholerae,2015-09-21,China:Shenzhen,shrimp,NA,Vc384,22.55 N 114.09 E,City University of Hong Kong,PRJNA687920,2020-12-26T04:38:06.877,2020-12-26T00:00:00.000
+SAMN14084833,Vibrio cholerae,2019-11-18,USA:MO,Tilapia,NA,19MO11TI08-V,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-02-11T14:41:06.637,2020-02-11T00:00:00.000
+SAMN14083328,Vibrio cholerae,2019-11-18,USA:MO,Tilapia,NA,19MO11TI06-V,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-02-11T11:36:22.570,2020-02-11T00:00:00.000

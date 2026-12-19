@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN49091065,Streptococcus iniae,2008,Brazil,fish,NA,38/19-08,19.49 S 43.57 W,Universidade Federal de Minas Gerais,PRJNA1276965,2025-06-15T09:32:05.530,2025-12-10T18:39:34.900
+SAMN52822233,Edwardsiella tarda,2024-06-22,Viet Nam,diseased striped catfish,NA,E24.16,NA,Ho Chi Minh City University of Technology,PRJNA1345928,2025-10-16T05:24:04.743,2025-11-30T00:50:47.020
+SAMN52822231,Edwardsiella tarda,2024-06-14,Viet Nam,diseased striped catfish,NA,E24.14,NA,Ho Chi Minh City University of Technology,PRJNA1345928,2025-10-16T05:24:04.720,2025-11-30T00:50:47.000
+SAMN52822228,Edwardsiella tarda,2024-04-01,Viet Nam,diseased striped catfish,NA,E24.9,NA,Ho Chi Minh City University of Technology,PRJNA1345928,2025-10-16T05:24:04.680,2025-11-30T00:50:46.970
+SAMN52822226,Edwardsiella tarda,2023-12-28,Viet Nam,diseased striped catfish,NA,E24.7,NA,Ho Chi Minh City University of Technology,PRJNA1345928,2025-10-16T05:24:04.657,2025-11-30T00:50:46.953
+SAMN52822224,Edwardsiella tarda,2023-12-14,Viet Nam,diseased striped catfish,NA,E24.5,NA,Ho Chi Minh City University of Technology,PRJNA1345928,2025-10-16T05:24:04.630,2025-11-30T00:50:46.930
+SAMN43165481,Edwardsiella ictaluri,2021-06-01,USA:MS,Brain and kidney (channel catfish),channel catfish,AQ-21-VL-NY-MS-0056,NA,"Vet-LIRN: Cornell University, Ithaca, NY",PRJNA481355,2024-08-13T15:40:04.473,2024-08-13T00:00:00.000
+SAMN42178554,Streptococcus iniae,2022,China,fish,NA,ZQ2205,NA,Zhongkai University ofAgriculture and Engineering,PRJNA1129920,2024-06-30T07:06:04.096,2024-07-01T00:00:00.000
+SAMN11664858,Edwardsiella ictaluri,2013-10-16,China:Yangzhou,brain of the moribund yellow catfish,Tachysurus fulvidraco (Yellow catfish),YCH,NA,Yangzhou University,,2019-05-16T22:04:03.463,2023-05-06T00:50:37.030
+SAMN31461474,Edwardsiella ictaluri,2013-07,USA: Mississippi,Channel catfish,NA,S13-645,32.3547 N 89.3985 W,Mississippi State University,PRJNA894518,2022-10-26T12:22:04.503,2023-03-01T00:52:27.873
+SAMN32359042,Vibrio owensii,2022-03,China:Jiangsu,seawater from white shrimp (Litopenaeus vannamei) tank,NA,B9,NA,Liaocheng University,PRJNA914844,2022-12-21T23:03:03.380,2022-12-21T00:00:00.000
+SAMEA110158655,Streptococcus agalactiae,2008,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.896,2022-10-04T00:00:00.000
+SAMEA110158654,Streptococcus agalactiae,2007,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.880,2022-10-04T00:00:00.000
+SAMEA110158652,Streptococcus agalactiae,2012,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.860,2022-10-04T00:00:00.000
+SAMEA110158651,Streptococcus agalactiae,2012,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.843,2022-10-04T00:00:00.000
+SAMEA110158650,Streptococcus agalactiae,2011,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.800,2022-10-04T00:00:00.000
+SAMEA110158649,Streptococcus agalactiae,2013,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.783,2022-10-04T00:00:00.000
+SAMEA110158646,Streptococcus agalactiae,2013,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.763,2022-10-04T00:00:00.000
+SAMEA110158644,Streptococcus agalactiae,2012,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.743,2022-10-04T00:00:00.000
+SAMEA110158642,Streptococcus agalactiae,2018,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.726,2022-10-04T00:00:00.000
+SAMEA110158640,Streptococcus agalactiae,2016,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.700,2022-10-04T00:00:00.000
+SAMEA110158639,Streptococcus agalactiae,2016,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.673,2022-10-04T00:00:00.000
+SAMEA110158631,Streptococcus agalactiae,2019,Viet Nam,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-05T08:09:16.646,2022-10-04T00:00:00.000
+SAMEA110158653,Streptococcus agalactiae,2012,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.556,2022-10-03T00:00:00.000
+SAMEA110158648,Streptococcus agalactiae,2013,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.540,2022-10-03T00:00:00.000
+SAMEA110158647,Streptococcus agalactiae,2013,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.520,2022-10-03T00:00:00.000
+SAMEA110158645,Streptococcus agalactiae,2013,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.496,2022-10-03T00:00:00.000
+SAMEA110158643,Streptococcus agalactiae,2013,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.473,2022-10-03T00:00:00.000
+SAMEA110158641,Streptococcus agalactiae,2016,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.456,2022-10-03T00:00:00.000
+SAMEA110158638,Streptococcus agalactiae,2016,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.436,2022-10-03T00:00:00.000
+SAMEA110158637,Streptococcus agalactiae,2018,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.416,2022-10-03T00:00:00.000
+SAMEA110158635,Streptococcus agalactiae,2018,Thailand,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.373,2022-10-03T00:00:00.000
+SAMEA110158632,Streptococcus agalactiae,2019,Viet Nam,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.306,2022-10-03T00:00:00.000
+SAMEA110158630,Streptococcus agalactiae,2019,Viet Nam,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.276,2022-10-03T00:00:00.000
+SAMEA110158629,Streptococcus agalactiae,2019,Viet Nam,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.250,2022-10-03T00:00:00.000
+SAMEA110158628,Streptococcus agalactiae,2019,Viet Nam,fish,Oreochromis niloticus,NA,NA,EBI,,2022-10-04T14:05:45.226,2022-10-03T00:00:00.000
+SAMN28767316,Vibrio owensii,2011,Mexico,raw shrimp,NA,ISF-69-8,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.120,2022-08-24T00:00:00.000
+SAMN02471473,NA,2006-07,Spain: Gran Canaria,fish,Sparus aurata,IUSA1,NA,NCBI,PRJNA184067,2013-12-19T13:43:15.796,2013-12-19T00:00:00.000
+SAMN02727658,Streptococcus agalactiae,2011-02,Thailand: Nakhon Pathom,Water from tilapia pond,Oreochromis niloticus,ENC06,13.8206 N 100.0625 E,"Faculty of Veterinary Science, Chulalongkorn University",,2014-04-15T03:11:34.836,2014-04-15T00:00:00.000
+SAMN14819400,Streptococcus agalactiae,2017,Hong Kong,gills,fish,F6,22.22 N 114.12 E,The Chinese University of Hong Kong,,2020-05-03T00:49:09.127,2020-10-31T00:50:28.257
+SAMN14819399,Streptococcus agalactiae,2017,Hong Kong,gills,fish,F5,22.22 N 114.12 E,The Chinese University of Hong Kong,,2020-05-03T00:49:09.107,2020-10-31T00:50:28.240
+SAMN08111303,Streptococcus agalactiae,2015,Singapore,Whole fish sold as black tilapia; Muscle,NA,SGEHI2015-113,1.3521 N 103.8198 E,National University of Singapore and Genome Institute of Singapore,PRJNA293392,2017-11-29T19:20:07.948,2017-11-29T00:00:00.000
+SAMN08111302,Streptococcus agalactiae,2015,Singapore,Whole live fish sold as snakehead-haruan; Muscle,NA,SGEHI2015-107,1.3521 N 103.8198 E,National University of Singapore and Genome Institute of Singapore,PRJNA293392,2017-11-29T19:20:07.933,2017-11-29T00:00:00.000
+SAMN08111301,Streptococcus agalactiae,2015,Singapore,Fish part (slab) sold as silver carp; Muscle,NA,SGEHI2015-95,1.3521 N 103.8198 E,National University of Singapore and Genome Institute of Singapore,PRJNA293392,2017-11-29T19:20:07.918,2017-11-29T00:00:00.000
+SAMN08111300,Streptococcus agalactiae,2015,Singapore,Fish part (head) sold as Asian bighead carp; Muscle,NA,SGEHI2015-25,1.3521 N 103.8198 E,National University of Singapore and Genome Institute of Singapore,PRJNA293392,2017-11-29T19:20:07.900,2017-11-29T00:00:00.000
+SAMN07285929,Streptococcus agalactiae,2013-10,China,fish farm,Oreochromis niloticus,14-119,NA,Moredun Research Institute,PRJNA392216,2017-06-28T05:33:02.987,2017-06-28T00:00:00.000
+SAMN07285928,Streptococcus agalactiae,2010-09,Canada,fish farm,Oreochromis niloticus,14-107,NA,Moredun Research Institute,PRJNA392216,2017-06-28T05:33:02.970,2017-06-28T00:00:00.000
+SAMN07285927,Streptococcus agalactiae,2013-11,China,fish farm,Oreochromis niloticus,14-66,NA,Moredun Research Institute,PRJNA392216,2017-06-28T05:33:02.947,2017-06-28T00:00:00.000
+SAMN06246977,Edwardsiella piscicida,2010-05-28,Korea: Naju,eel pond water,NA,ETW41,NA,Pukyong National University,,2017-01-21T02:58:03.350,2017-04-01T12:37:35.620
+SAMN05967356,Streptococcus iniae,2000,Taiwan: Kaohsiung,aquaculture tilapia pond,Oreochromis niloticus,89353,NA,National Taiwan Ocean University,,2016-11-02T09:17:02.967,2016-11-23T06:37:26.970

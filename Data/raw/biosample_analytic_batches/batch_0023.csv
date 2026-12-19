@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN52853358,Vibrio parahaemolyticus,2024,Germany,shrimp,NA,24-VB00154,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.640,2025-10-21T00:00:00.000
+SAMN52853357,Vibrio parahaemolyticus,2024,Germany,shrimp,NA,24-VB00140,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.630,2025-10-21T00:00:00.000
+SAMN52853356,Vibrio parahaemolyticus,2024,Germany,shrimp,NA,24-VB00115-1,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.616,2025-10-21T00:00:00.000
+SAMN52853355,Vibrio parahaemolyticus,2024,Germany,shrimp,NA,24-VB00089,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.603,2025-10-21T00:00:00.000
+SAMN52853354,Vibrio parahaemolyticus,2024,Germany,shrimp,NA,24-VB00007,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.593,2025-10-21T00:00:00.000
+SAMN52853353,Vibrio parahaemolyticus,2024,Germany,shrimp,NA,24-VB00004,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.580,2025-10-21T00:00:00.000
+SAMN52853352,Vibrio parahaemolyticus,2023,Germany,shrimp,NA,23-VB01268,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.570,2025-10-21T00:00:00.000
+SAMN52853351,Vibrio parahaemolyticus,2023,Germany,shrimp,NA,23-VB01256,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.556,2025-10-21T00:00:00.000
+SAMN52853350,Vibrio parahaemolyticus,2023,Germany,shrimp,NA,23-VB01248,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.546,2025-10-21T00:00:00.000
+SAMN52853349,Vibrio parahaemolyticus,2023,Germany,shrimp,NA,23-VB01242,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.533,2025-10-21T00:00:00.000
+SAMN52853348,Vibrio parahaemolyticus,2023,Germany,shrimp,NA,23-VB01225,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.523,2025-10-21T00:00:00.000
+SAMN52853345,Vibrio parahaemolyticus,2023,Germany,shrimp,NA,23-VB00978,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.493,2025-10-21T00:00:00.000
+SAMN52853343,Vibrio parahaemolyticus,2023,Germany,shrimp,NA,23-VB00827,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.466,2025-10-21T00:00:00.000
+SAMN52853341,Vibrio parahaemolyticus,2023,Germany,shrimp,NA,23-VB00636,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.440,2025-10-21T00:00:00.000
+SAMN52853340,Vibrio parahaemolyticus,2023,Germany,shrimp,NA,23-VB00502,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.430,2025-10-21T00:00:00.000
+SAMN52853339,Vibrio parahaemolyticus,2023,Germany,shrimp,NA,23-VB00497,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.413,2025-10-21T00:00:00.000
+SAMN52853336,Vibrio parahaemolyticus,2020,Germany,shrimp,NA,20-VB00230,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.380,2025-10-21T00:00:00.000
+SAMN52853335,Vibrio parahaemolyticus,2020,Germany,shrimp,NA,20-VB00222-0,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.360,2025-10-21T00:00:00.000
+SAMN52853284,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00108,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.740,2025-10-21T00:00:00.000
+SAMN52853283,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00106,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.720,2025-10-21T00:00:00.000
+SAMN52853282,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00105,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.703,2025-10-21T00:00:00.000
+SAMN47787099,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006766,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-04-04T14:41:05.003,2025-04-04T00:00:00.000
+SAMN47620750,Vibrio parahaemolyticus,2024-05,USA:TX,catfish homogenized tissue dilution,missing,PNUSAV006752,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-28T14:41:04.860,2025-03-28T00:00:00.000
+SAMN47620727,Vibrio parahaemolyticus,2024-05,USA:TX,catfish homogenized tissue dilution,missing,PNUSAV006753,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-28T14:31:06.953,2025-03-28T00:00:00.000
+SAMN47620660,Vibrio parahaemolyticus,2024-05,USA:TX,catfish homogenized tissue dilution,missing,PNUSAV006747,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-28T14:21:04.340,2025-03-28T00:00:00.000
+SAMN47620659,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006742,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-28T14:21:04.163,2025-03-28T00:00:00.000
+SAMN47620635,Vibrio parahaemolyticus,2024-05,USA:TX,catfish homogenized tissue dilution,missing,PNUSAV006746,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-28T14:16:06.250,2025-03-28T00:00:00.000
+SAMN47620541,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006745,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-28T14:11:03.830,2025-03-28T00:00:00.000
+SAMN47620540,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006744,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-28T14:11:03.660,2025-03-28T00:00:00.000
+SAMN47620531,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006743,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-28T14:06:04.890,2025-03-28T00:00:00.000
+SAMN47601311,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006736,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-27T09:46:05.140,2025-03-27T00:00:00.000
+SAMN47601307,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006738,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-27T09:46:04.070,2025-03-27T00:00:00.000
+SAMN47601303,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006739,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-27T09:36:04.220,2025-03-27T00:00:00.000
+SAMN47601295,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006737,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-27T09:31:04.400,2025-03-27T00:00:00.000
+SAMN47516549,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006731,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-21T15:41:03.970,2025-03-21T00:00:00.000
+SAMN47516502,Vibrio parahaemolyticus,2024-07,USA:TX,live shrimp bait,missing,PNUSAV006727,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-21T15:31:07.766,2025-03-21T00:00:00.000
+SAMN47516497,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006732,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-21T15:31:06.616,2025-03-21T00:00:00.000
+SAMN51306700,Vibrio parahaemolyticus,2023,USA,shrimp,NA,TS4,NA,NCTR/FDA,PRJNA1328174,2025-09-13T10:12:04.790,2025-09-13T00:00:00.000
+SAMN52376885,Vibrio parahaemolyticus,2025-09,USA:MA,shrimp,NA,PNUSAV007299,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-10-03T13:21:04.550,2025-10-03T00:00:00.000
+SAMN51437022,Vibrio parahaemolyticus,2019-11-20,India: Gujarat,White fecal syndrome affected shrimp,Penaeus vannamei,F10G1,NA,ICAR-Central Institute of Brackishwater Aquaculture,PRJNA1330023,2025-09-17T06:08:03.963,2025-09-17T00:00:00.000
+SAMN51335545,Vibrio parahaemolyticus,2021-06-01,South Korea,shrimp,NA,VP22LVI,missing,Pukyong national university,PRJNA1328432,2025-09-15T02:51:04.613,2025-09-15T00:00:00.000
+SAMN48732075,Vibrio parahaemolyticus,2019,China:Zhejiang,fish,NA,Ph19S9E2,NA,University of Chinese Academy of Sciences,PRJNA1155998,2025-05-26T07:30:35.803,2025-05-26T00:00:00.000
+SAMD00888698,Vibrio parahaemolyticus,2010,Viet Nam:Ben Tre,fish,NA,VNVP049,NA,"Department of Bacteriology I, National Institute of Infectious Diseases",,2025-05-10T08:18:22.400,2025-05-09T00:00:00.000
+SAMD00888693,Vibrio parahaemolyticus,2020,Viet Nam:Ben Tre,fish,NA,VNVP043,NA,"Department of Bacteriology I, National Institute of Infectious Diseases",,2025-05-10T08:18:22.290,2025-05-09T00:00:00.000
+SAMD00888679,Vibrio parahaemolyticus,2020,Viet Nam:Ben Tre,shrimp,NA,VNVP025,NA,"Department of Bacteriology I, National Institute of Infectious Diseases",,2025-05-10T08:18:21.956,2025-05-09T00:00:00.000
+SAMD00888665,Vibrio parahaemolyticus,2020,Viet Nam:Saigon,shrimp,NA,VNVP009,NA,"Department of Bacteriology I, National Institute of Infectious Diseases",,2025-05-10T08:18:21.650,2025-05-09T00:00:00.000
+SAMD00888664,Vibrio parahaemolyticus,2020,Viet Nam:Saigon,shrimp,NA,VNVP008,NA,"Department of Bacteriology I, National Institute of Infectious Diseases",,2025-05-10T08:18:21.630,2025-05-09T00:00:00.000
+SAMD00888663,Vibrio parahaemolyticus,2020,Viet Nam:Saigon,shrimp,NA,VNVP007,NA,"Department of Bacteriology I, National Institute of Infectious Diseases",,2025-05-10T08:18:21.610,2025-05-09T00:00:00.000
+SAMN40240888,Vibrio parahaemolyticus,2021,Australia: Victoria,Cooked prawns,NA,AUSMDU00060668,NA,RMIT University,PRJNA1083213,2024-03-03T15:42:03.890,2025-04-20T00:50:21.240
+SAMN38108759,Vibrio parahaemolyticus,2017-07-19,China: Hebei,Shrimp hepatopancreas,NA,VpS05,NA,Chinese Academy of Fishery Sciences,PRJNA1035964,2023-11-05T22:08:03.700,2024-12-31T00:57:01.460

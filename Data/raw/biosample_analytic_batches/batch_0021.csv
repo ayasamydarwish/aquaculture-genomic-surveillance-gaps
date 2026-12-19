@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN46944568,Vibrio parahaemolyticus,2025-02,USA:MA,shrimp,missing,25MA02SH01-V1,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA800017,2025-02-21T14:51:07.730,2025-02-21T00:00:00.000
+SAMN46756023,Vibrio parahaemolyticus,2024-02,USA:MA,shrimp,missing,25MA01SH01-V,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA800017,2025-02-10T13:06:04.163,2025-02-10T00:00:00.000
+SAMN45907822,Vibrio parahaemolyticus,2024-12,USA:MA,shrimp,missing,24MA12SH01-V,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA800017,2024-12-19T10:56:04.340,2024-12-19T00:00:00.000
+SAMN43457736,Vibrio parahaemolyticus,2019-10-14,United Kingdom: Norfolk,Prawns,NA,VB18PR-0266-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.280,2025-03-03T00:50:34.743
+SAMN43457735,Vibrio parahaemolyticus,2019-10-14,United Kingdom: Norfolk,Prawns,NA,VB18PR-0264-2,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.270,2025-03-03T00:50:34.737
+SAMN43457734,Vibrio parahaemolyticus,2019-10-14,United Kingdom: Norfolk,Prawns,NA,VB18PR-0264-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.263,2025-03-03T00:50:34.723
+SAMN43457732,Vibrio parahaemolyticus,2019-09-16,United Kingdom: Norfolk,Prawns,NA,VB18PR-0259-2,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.243,2025-03-03T00:50:34.707
+SAMN43457730,Vibrio parahaemolyticus,2019-09-16,United Kingdom: Norfolk,Prawns,NA,VB18PR-0257-2,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.223,2025-03-03T00:50:34.687
+SAMN43457727,Vibrio parahaemolyticus,2019-09-02,United Kingdom: Norfolk,Prawns,NA,VB18PR-0253-2,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.190,2025-03-03T00:50:34.660
+SAMN43457726,Vibrio parahaemolyticus,2019-09-02,United Kingdom: Norfolk,Prawns,NA,VB18PR-0253-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.180,2025-03-03T00:50:34.653
+SAMN43457725,Vibrio parahaemolyticus,2019-09-02,United Kingdom: Norfolk,Prawns,NA,VB18PR-0252-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.173,2025-03-03T00:50:34.643
+SAMN43457724,Vibrio parahaemolyticus,2019-08-19,United Kingdom: Norfolk,Prawns,NA,VB18PR-0249-2,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.163,2025-03-03T00:50:34.637
+SAMN43457722,Vibrio parahaemolyticus,2019-08-05,United Kingdom: Norfolk,Prawns,NA,VB18PR-0247-2,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.143,2025-03-03T00:50:34.617
+SAMN43457719,Vibrio parahaemolyticus,2019-07-22,United Kingdom: Norfolk,Prawns,NA,VB18PR-0240-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.113,2025-03-03T00:50:34.593
+SAMN43457718,Vibrio parahaemolyticus,2019-07-08,United Kingdom: Norfolk,Prawns,NA,VB18PR-0239-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.103,2025-03-03T00:50:34.583
+SAMN43457716,Vibrio parahaemolyticus,2019-07-08,United Kingdom: Norfolk,Prawns,NA,VB18PR-0238-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.087,2025-03-03T00:50:34.560
+SAMN43457709,Vibrio parahaemolyticus,2019-06-03,United Kingdom: Norfolk,Prawns,NA,VB18PR-0224-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.017,2025-03-03T00:50:28.940
+SAMN43457708,Vibrio parahaemolyticus,2019-05-20,United Kingdom: Norfolk,Prawns,NA,VB18PR-0223-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.010,2025-03-03T00:50:28.930
+SAMN43457706,Vibrio parahaemolyticus,2019-05-13,United Kingdom: Norfolk,Prawns,NA,VB18PR-0216-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:03.990,2025-03-03T00:50:28.913
+SAMN43474415,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-46,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.813,2024-12-31T00:00:00.000
+SAMN43474414,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-45,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.800,2024-12-31T00:00:00.000
+SAMN43474413,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-44,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.793,2024-12-31T00:00:00.000
+SAMN43474412,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-43,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.783,2024-12-31T00:00:00.000
+SAMN43474411,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-42,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.773,2024-12-31T00:00:00.000
+SAMN43474410,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-41,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.763,2024-12-31T00:00:00.000
+SAMN43474409,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-40,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.756,2024-12-31T00:00:00.000
+SAMN43474408,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-39,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.743,2024-12-31T00:00:00.000
+SAMN43474407,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-38,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.733,2024-12-31T00:00:00.000
+SAMN43474406,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-37,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.723,2024-12-31T00:00:00.000
+SAMN43474405,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-36,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.713,2024-12-31T00:00:00.000
+SAMN43474404,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-35,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.703,2024-12-31T00:00:00.000
+SAMN43474403,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-34,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.683,2024-12-31T00:00:00.000
+SAMN43474402,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-33,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.676,2024-12-31T00:00:00.000
+SAMN43474401,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-32,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.666,2024-12-31T00:00:00.000
+SAMN43474400,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-31,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.656,2024-12-31T00:00:00.000
+SAMN43474399,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-30,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.650,2024-12-31T00:00:00.000
+SAMN43474398,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-29,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.640,2024-12-31T00:00:00.000
+SAMN43474397,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-28,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.630,2024-12-31T00:00:00.000
+SAMN43474396,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-27,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.620,2024-12-31T00:00:00.000
+SAMN43474395,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-26,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.603,2024-12-31T00:00:00.000
+SAMN43474394,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-25,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.593,2024-12-31T00:00:00.000
+SAMN43474393,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-24,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.583,2024-12-31T00:00:00.000
+SAMN45231148,Vibrio parahaemolyticus,2021-03-10,Ecuador: Santa Elena,Hatchery tanks,Penaeus vannamei,L2181,NA,Escuela Superior Politecnica del Litoral,PRJNA1195907,2024-12-09T11:25:04.130,2024-12-09T00:00:00.000
+SAMN45230873,Vibrio parahaemolyticus,2021-03-10,Ecuador: Santa Elena,Hatchery tanks,Penaeus vannamei,L2171,NA,Escuela Superior Politecnica del Litoral,PRJNA1195888,2024-12-09T10:50:04.530,2024-12-09T00:00:00.000
+SAMN42934611,Vibrio parahaemolyticus,2023-03-28,China: Changsha,shrimp,NA,288,28.11 N 112.58 E,The Hong Kong Polytechnic University,,2024-07-31T07:27:04.773,2024-07-31T00:00:00.000
+SAMN40717410,Vibrio parahaemolyticus,2023-07-16,Israel: Ma'agan Michael,Fish farm,NA,TBV028,NA,Tel Aviv University,PRJNA1095381,2024-04-02T09:01:06.440,2024-11-12T00:00:00.000
+SAMN40178759,Vibrio parahaemolyticus,2002-12-04,USA:California,Shellfish,Mytilus sp.,NA,35.37 N 120.85 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.997,2024-07-29T00:00:00.000
+SAMN40178751,Vibrio parahaemolyticus,2002-08-27,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.913,2024-07-29T00:00:00.000
+SAMN40178722,Vibrio parahaemolyticus,2002-02-26,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.597,2024-07-29T00:00:00.000
+SAMN40178606,Vibrio parahaemolyticus,2001-10-24,USA:California,Shellfish,Mytilus sp.,NA,36.61 N 121.90 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:09.223,2024-07-29T00:00:00.000

@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN47516547,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006730,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-21T15:36:04.883,2025-03-21T00:00:00.000
+SAMN47516500,Vibrio parahaemolyticus,2024-07,USA:TX,live shrimp bait,missing,PNUSAV006726,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-21T15:31:07.460,2025-03-21T00:00:00.000
+SAMN47516350,Vibrio parahaemolyticus,2024-07,USA:TX,live shrimp bait,missing,PNUSAV006724,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-21T15:26:05.440,2025-03-21T00:00:00.000
+SAMN47516349,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006729,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-21T15:26:04.896,2025-03-21T00:00:00.000
+SAMN47516348,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006728,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-21T15:26:04.750,2025-03-21T00:00:00.000
+SAMN47516344,Vibrio parahaemolyticus,2024-07,USA:TX,live shrimp bait,missing,PNUSAV006725,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-21T15:21:04.306,2025-03-21T00:00:00.000
+SAMN47479151,Vibrio parahaemolyticus,2024-07,USA:TX,live shrimp bait,missing,PNUSAV006718,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-20T09:56:07.266,2025-03-20T00:00:00.000
+SAMN47479139,Vibrio parahaemolyticus,2024-07,USA:TX,live shrimp bait,missing,PNUSAV006719,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-20T09:51:03.856,2025-03-20T00:00:00.000
+SAMN47478844,Vibrio parahaemolyticus,2024-07,USA:TX,live shrimp bait,missing,PNUSAV006716,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-20T09:46:05.003,2025-03-20T00:00:00.000
+SAMN47478843,Vibrio parahaemolyticus,2024-07,USA:TX,live shrimp bait,missing,PNUSAV006717,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-20T09:46:04.810,2025-03-20T00:00:00.000
+SAMN47478842,Vibrio parahaemolyticus,2024-07,USA:TX,live shrimp bait,missing,PNUSAV006714,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-20T09:41:04.163,2025-03-20T00:00:00.000
+SAMN47478841,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006713,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-20T09:41:04.003,2025-03-20T00:00:00.000
+SAMN47478840,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006712,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-20T09:41:03.826,2025-03-20T00:00:00.000
+SAMN47478839,Vibrio parahaemolyticus,2024-11,USA:TX,shrimp homogenized tissue dilution,missing,PNUSAV006711,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-20T09:41:03.663,2025-03-20T00:00:00.000
+SAMN47478838,Vibrio parahaemolyticus,2024-07,USA:TX,live shrimp bait,missing,PNUSAV006715,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA266293,2025-03-20T09:41:03.500,2025-03-20T00:00:00.000
+SAMN43474392,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-23,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.573,2024-12-31T00:00:00.000
+SAMN43474391,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-22,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.563,2024-12-31T00:00:00.000
+SAMN43474390,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-21,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.553,2024-12-31T00:00:00.000
+SAMN43474389,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-20,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.543,2024-12-31T00:00:00.000
+SAMN43474388,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-19,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.533,2024-12-31T00:00:00.000
+SAMN43474387,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-18,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.523,2024-12-31T00:00:00.000
+SAMN43474386,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-17,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.513,2024-12-31T00:00:00.000
+SAMN43474385,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-16,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.503,2024-12-31T00:00:00.000
+SAMN43474384,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-15,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.493,2024-12-31T00:00:00.000
+SAMN43474383,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-14,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.486,2024-12-31T00:00:00.000
+SAMN43474382,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-13,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.473,2024-12-31T00:00:00.000
+SAMN43474381,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-12,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.466,2024-12-31T00:00:00.000
+SAMN43474380,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-11,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.456,2024-12-31T00:00:00.000
+SAMN43474379,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-10,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.446,2024-12-31T00:00:00.000
+SAMN43474378,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-9,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.440,2024-12-31T00:00:00.000
+SAMN43474377,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-8,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.430,2024-12-31T00:00:00.000
+SAMN43474376,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-7,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.420,2024-12-31T00:00:00.000
+SAMN43474375,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-6,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.410,2024-12-31T00:00:00.000
+SAMN43474374,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-5,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.403,2024-12-31T00:00:00.000
+SAMN43474373,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-4,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.393,2024-12-31T00:00:00.000
+SAMN43474372,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-3,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.380,2024-12-31T00:00:00.000
+SAMN43474371,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-2,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.370,2024-12-31T00:00:00.000
+SAMN43474370,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-1,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.360,2024-12-31T00:00:00.000
+SAMN43474369,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-58,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.350,2024-12-31T00:00:00.000
+SAMN43474368,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-57,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.340,2024-12-31T00:00:00.000
+SAMN43474367,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-56,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.333,2024-12-31T00:00:00.000
+SAMN43474366,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-55,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.323,2024-12-31T00:00:00.000
+SAMN43474365,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-54,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.313,2024-12-31T00:00:00.000
+SAMN43474364,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-53,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.303,2024-12-31T00:00:00.000
+SAMN43474363,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-52,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.293,2024-12-31T00:00:00.000
+SAMN43474362,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-51,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.286,2024-12-31T00:00:00.000
+SAMN43474361,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-50,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.276,2024-12-31T00:00:00.000
+SAMN43474360,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-49,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.266,2024-12-31T00:00:00.000
+SAMN43474359,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-48,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.256,2024-12-31T00:00:00.000
+SAMN43474358,Vibrio parahaemolyticus,2019,China:Zhejiang,shrimp,NA,VP19HZX-47,NA,University of Chinese Academy of Sciences,PRJNA1155998,2024-09-03T08:09:07.246,2024-12-31T00:00:00.000

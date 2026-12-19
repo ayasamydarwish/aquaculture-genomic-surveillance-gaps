@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN28232268,Vibrio parahaemolyticus,2017,Germany,shrimps,NA,17-VB00250,not applicable,German Federal Institute for Risk Assessment,PRJNA837851,2022-05-13T10:19:03.303,2022-05-13T00:00:00.000
+SAMN28767383,Vibrio parahaemolyticus,2019,Viet Nam,raw shrimp,NA,ISF-332-2,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.856,2022-08-24T00:00:00.000
+SAMN28767380,Vibrio parahaemolyticus,2018,Ecuador,raw shrimp,NA,ISF-318-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.826,2022-08-24T00:00:00.000
+SAMN28767378,Vibrio parahaemolyticus,2017,Ecuador,raw shrimp,NA,ISF-270-13,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.806,2022-08-24T00:00:00.000
+SAMN28767375,Vibrio parahaemolyticus,2017,Thailand,raw shrimp,NA,ISF-242-10B,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.776,2022-08-24T00:00:00.000
+SAMN28767374,Vibrio parahaemolyticus,2017,Thailand,raw shrimp,NA,ISF-242-9,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.766,2022-08-24T00:00:00.000
+SAMN28767373,Vibrio parahaemolyticus,2017,Thailand,raw shrimp,NA,ISF-242-8,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.760,2022-08-24T00:00:00.000
+SAMN28767372,Vibrio parahaemolyticus,2017,Thailand,raw shrimp,NA,ISF-242-7,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.750,2022-08-24T00:00:00.000
+SAMN28767371,Vibrio parahaemolyticus,2017,Thailand,raw shrimp,NA,ISF-242-6,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.740,2022-08-24T00:00:00.000
+SAMN28767370,Vibrio parahaemolyticus,2017,Thailand,raw shrimp,NA,ISF-242-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.730,2022-08-24T00:00:00.000
+SAMN28767369,Vibrio parahaemolyticus,2016,India,raw shrimp,NA,ISF-237-7B,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.720,2022-08-24T00:00:00.000
+SAMN28767367,Vibrio parahaemolyticus,2016,India,raw shrimp,NA,ISF-235-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.700,2022-08-24T00:00:00.000
+SAMN28767366,Vibrio parahaemolyticus,2016,India,raw shrimp,NA,ISF-234-6,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.690,2022-08-24T00:00:00.000
+SAMN28767365,Vibrio parahaemolyticus,2016,Thailand,raw shrimp,NA,ISF-232-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.680,2022-08-24T00:00:00.000
+SAMN28767364,Vibrio parahaemolyticus,2016,Cuba,raw shrimp,NA,ISF-221-6,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.670,2022-08-24T00:00:00.000
+SAMN28767363,Vibrio parahaemolyticus,2016,Cuba,raw shrimp,NA,ISF-221-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.660,2022-08-24T00:00:00.000
+SAMN28767362,Vibrio parahaemolyticus,2016,Thailand,raw shrimp,NA,ISF-214-8,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.650,2022-08-24T00:00:00.000
+SAMN28767361,Vibrio parahaemolyticus,2016,Thailand,raw shrimp,NA,ISF-211-7,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.640,2022-08-24T00:00:00.000
+SAMN28767360,Vibrio parahaemolyticus,2016,Viet Nam,raw shrimp,NA,ISF-210-8,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.630,2022-08-24T00:00:00.000
+SAMN28767359,Vibrio parahaemolyticus,2016,Viet Nam,raw shrimp,NA,ISF-210-7,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.623,2022-08-24T00:00:00.000
+SAMN28767357,Vibrio parahaemolyticus,2016,Viet Nam,raw shrimp,NA,ISF-209-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.600,2022-08-24T00:00:00.000
+SAMN28767356,Vibrio parahaemolyticus,2016,Viet Nam,raw shrimp,NA,ISF-209-3,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.593,2022-08-24T00:00:00.000
+SAMN28767351,Vibrio parahaemolyticus,2015,India,raw shrimp,NA,ISF-203-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.543,2022-08-24T00:00:00.000
+SAMN28767350,Vibrio parahaemolyticus,2015,India,raw shrimp,NA,ISF-203-4,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.533,2022-08-24T00:00:00.000
+SAMN28767349,Vibrio parahaemolyticus,2015,Viet Nam,raw shrimp,NA,ISF-200-8,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.523,2022-08-24T00:00:00.000
+SAMN28767347,Vibrio parahaemolyticus,2015,Viet Nam,raw shrimp,NA,ISF-199-7,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.500,2022-08-24T00:00:00.000
+SAMN28767345,Vibrio parahaemolyticus,2015,Viet Nam,raw shrimp,NA,ISF-199-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.480,2022-08-24T00:00:00.000
+SAMN28767344,Vibrio parahaemolyticus,2015,Viet Nam,raw shrimp,NA,ISF-199-4,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.470,2022-08-24T00:00:00.000
+SAMN28767343,Vibrio parahaemolyticus,2015,Viet Nam,raw shrimp,NA,ISF-199-3,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.460,2022-08-24T00:00:00.000
+SAMN28767342,Vibrio parahaemolyticus,2015,Viet Nam,raw shrimp,NA,ISF-199-2,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.450,2022-08-24T00:00:00.000
+SAMN28767341,Vibrio parahaemolyticus,2015,Viet Nam,raw shrimp,NA,ISF-199-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.430,2022-08-24T00:00:00.000
+SAMN28767338,Vibrio parahaemolyticus,2015,Mexico,raw shrimp,NA,ISF-189-3,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.393,2022-08-24T00:00:00.000
+SAMN28767336,Vibrio parahaemolyticus,2014,India,raw shrimp,NA,ISF-184-13,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.336,2022-08-24T00:00:00.000
+SAMN28767335,Vibrio parahaemolyticus,2014,India,raw shrimp,NA,ISF-184-12,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.323,2022-08-24T00:00:00.000
+SAMN28767333,Vibrio parahaemolyticus,2013,Ecuador,raw shrimp,NA,ISF-136-11,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.300,2022-08-24T00:00:00.000
+SAMN28767332,Vibrio parahaemolyticus,2013,India,raw shrimp,NA,ISF-131-2,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.290,2022-08-24T00:00:00.000
+SAMN28767331,Vibrio parahaemolyticus,2013,India,raw shrimp,NA,ISF-128-2,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.280,2022-08-24T00:00:00.000
+SAMN28767327,Vibrio parahaemolyticus,2012,Thailand,raw shrimp,NA,ISF-104-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.240,2022-08-24T00:00:00.000
+SAMN28767326,Vibrio parahaemolyticus,2012,Indonesia,raw shrimp,NA,ISF-99-2,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.230,2022-08-24T00:00:00.000
+SAMN28767324,Vibrio parahaemolyticus,2012,Bangladesh,raw shrimp,NA,ISF-94-3,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.210,2022-08-24T00:00:00.000
+SAMN28767322,Vibrio parahaemolyticus,2012,Thailand,raw shrimp,NA,ISF-88-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.186,2022-08-24T00:00:00.000
+SAMN28767318,Vibrio parahaemolyticus,2012,Indonesia,raw shrimp,NA,ISF-77-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.140,2022-08-24T00:00:00.000
+SAMN28767315,Vibrio parahaemolyticus,2011,Thailand,raw shrimp,NA,ISF-64-3,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.106,2022-08-24T00:00:00.000
+SAMN28767314,Vibrio parahaemolyticus,2011,Viet Nam,raw shrimp,NA,ISF-63-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.096,2022-08-24T00:00:00.000
+SAMN28767311,Vibrio parahaemolyticus,2011,Thailand,raw shrimp,NA,ISF-56-10,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.063,2022-08-24T00:00:00.000
+SAMN28767310,Vibrio parahaemolyticus,2011,Thailand,raw shrimp,NA,ISF-56-8,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.053,2022-08-24T00:00:00.000
+SAMN29622008,Vibrio parahaemolyticus,2022,USA:MO,shrimp,NA,22MO05SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2022-07-09T11:56:05.933,2022-07-09T00:00:00.000
+SAMN29622003,Vibrio parahaemolyticus,2022,USA:MO,shrimp,NA,22MO06SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2022-07-09T11:51:03.787,2022-07-09T00:00:00.000
+SAMN18781046,Vibrio parahaemolyticus,2017-11,China: Zhanjiang,shrimp pond,NA,NA,21.65 N 110.91 E,Ghent University,PRJNA691968,2021-04-17T07:23:05.537,2021-07-01T00:51:46.350
+SAMN18781045,Vibrio parahaemolyticus,2017-11,China: Zhanjiang,shrimp pond,NA,NA,21.65 N 110.91 E,Ghent University,PRJNA691968,2021-04-17T07:23:05.523,2021-07-01T00:51:46.350

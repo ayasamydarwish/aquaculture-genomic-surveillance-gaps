@@ -1,0 +1,124 @@
+submitter_norm,isolates,carb_positive,quin_positive,ceph_positive,pct_shrimp,countries,collection_min,collection_max
+the hong kong polytechnic university,24,15,7,5,100,CHN,2022,2023
+city university of hong kong,62,10,40,31,100,CHN,2015,2023
+beijing institute of microbiology and epidemiology,755,1,23,1,14.6,CHN;JPN;TWN,1993,2018
+quadram institute bioscience,35,1,6,9,100,GBR,2019,2019
+anses,1,1,0,0,100,VNM,2016,2016
+university of chinese academy of sciences,147,0,28,1,64.6,CHN,2019,2023
+pulsenet next generation subtyping methods unit,134,0,11,1,92.5,USA,2019,2025
+national university of singapore and genome institute of singapore,131,0,0,0,0,MYS;SGP;THA,2007,2018
+guangdong institute of microbiology,110,0,7,0,77.3,CHN,2012,2016
+health canada,91,0,5,9,100,BGD;CAN;CHN;CUB;ECU;IDN;IND;MEX;PER;PHL;THA;USA;VNM,2009,2019
+national study centre for sequencing in risk assessment,82,0,6,0,100,DEU,2017,2024
+anhui medical university,79,0,0,0,55.7,CHN;JPN,2009,2016
+ebi,63,0,1,0,27,CHN;ECU;FRA;THA;TZA;VNM;ZAF,2006,2020
+centers for disease control and prevention enteric diseases laboratory branch,58,0,15,1,94.8,ARG;BGD;ECU;IDN;IND;MEX;SAU;THA;USA;VNM,2018,2022
+china national centre for food safety risk assessment,48,0,3,0,0,CHN,2020,2020
+bart c weimer,38,0,0,1,0,USA,2001,2003
+german federal institute for risk assessment,32,0,6,0,96.9,DEU;THA,2014,2022
+ghent university,30,0,1,0,100,CHN,2016,2020
+liaocheng university,30,0,4,1,23.3,CHN,2022,2023
+fda center for food safety and applied nutrition,29,0,2,0,0,USA,2016,2018
+public health agency of canada,26,0,3,0,92.3,BGD;CAN;ECU;IND;THA;ZAF,2014,2023
+university of alberta,23,0,0,0,0,USA,2009,2009
+prince of songkla university,22,0,0,0,22.7,THA,2012,2017
+biotec,19,0,2,0,100,THA;VNM,2013,2016
+fda-cvm,19,0,4,1,100,USA,2019,2019
+monash university,19,0,0,0,0,MYS,2016,2017
+hellenic centre for marine research,11,0,0,0,0,GRC;SAU;TUR,2009,2019
+the chinese university of hong kong,11,0,0,0,0,HKG,2017,2021
+university of maryland,10,0,3,0,0,BGD,2010,2011
+china cdc,9,0,0,0,22.2,CHN,2011,2014
+dalian ocean university,9,0,2,0,66.7,CHN,2014,2018
+shanghai ocean university,8,0,4,0,0,CHN,2021,2021
+universite laval,8,0,0,1,0,CAN;CHE;FRA,2004,2019
+usda,8,0,0,0,0,USA,2019,2022
+norwegian university of life sciences,7,0,0,0,0,NOR,1985,1985
+department of bacteriology i,6,0,0,0,66.7,VNM,2010,2020
+third institute of oceanography,6,0,3,0,100,CHN,2018,2022
+cibnor,5,0,0,0,100,MEX,2023,2023
+ho chi minh city university of technology,5,0,3,1,0,VNM,2023,2024
+instituto colombiano agropecuario ica,5,0,0,0,0,COL,2023,2023
+monash university malaysia,5,0,0,0,20,MYS,2016,2016
+shanghai fisheries research institute,5,0,0,0,0,CHN,2025,2025
+mississippi state university,4,0,0,0,0,USA,1997,2013
+missouri state public health laboratory,4,0,0,0,100,USA,2024,2024
+tel aviv university,4,0,0,0,0,ISR,2023,2023
+zhejiang mariculture research institute,4,0,0,0,100,CHN,2016,2018
+chulabhorn research institute,3,0,0,0,0,THA,2019,2019
+fda/cfsan,3,0,0,0,0,PER,2009,2009
+huazhong agricultural university,3,0,1,0,0,CHN,2013,2013
+hunan normal university,3,0,2,0,0,CHN,2017,2018
+khon kaen university,3,0,0,0,0,THA,2019,2019
+moredun research institute,3,0,0,0,0,CAN;CHN,2010,2013
+national cheng kung university,3,0,0,0,66.7,CHN;THA;VNM,2008,2014
+naval research laboratory,3,0,0,0,66.7,BHS;MEX,1992,1999
+ncbi,3,0,0,0,33.3,ESP;HKG;MEX,2005,2008
+nctr/fda,3,0,1,0,33.3,USA,2023,2023
+nitte university centre for science education and research,3,0,0,0,100,IND,2017,2017
+oregon state university,3,0,0,0,0,USA,2000,2016
+pukyong national university,3,0,0,0,33.3,KOR,2005,2021
+universiteit gent,3,0,1,0,100,CHN;MEX;THA,2010,2013
+vet-lirn: cornell university,3,0,0,0,0,USA,2021,2021
+centre for research and technology hellas,2,0,0,0,0,GRC,2018,2018
+emek medical center,2,0,0,0,0,ISR;JPN,1979,1997
+escuela superior politecnica del litoral,2,0,0,0,0,ECU,2021,2021
+icar-central institute of brackishwater aquaculture,2,0,0,0,100,IND,2007,2019
+kunsan national university,2,0,1,0,100,KOR,2020,2020
+national antimicrobial resistance monitoring system,2,0,2,0,50,USA,2019,2019
+new york state genometrakr,2,0,1,0,50,USA,2021,2021
+nord university,2,0,0,0,0,BRA,2020,2020
+rmit university,2,0,1,0,100,AUS;MYS,2021,2021
+shanghai municipal ceter for disease control & prevention,2,0,0,0,50,CHN,2016,2016
+ufmg,2,0,0,0,0,BRA,2009,2009
+universiti putra malaysia,2,0,0,0,50,MYS,2016,2017
+university of copenhagen,2,0,0,0,50,GRC;THA,2000,2007
+auburn university,1,0,0,0,0,ESP,2020,2020
+central disease investigation laboratory (cdil),1,0,0,0,0,BGD,2020,2020
+central institute of infection prevention,1,0,0,0,0,CHN,2024,2024
+chinese academy of fishery sciences,1,0,0,0,100,CHN,2017,2017
+codebreaker biocience,1,0,0,0,0,CHL,2022,2022
+college of veterinary medicine,1,0,0,0,0,USA,2018,2018
+faculty of veterinary science,1,0,0,0,0,THA,2011,2011
+fisheries college and research institute,1,0,0,0,100,IND,2016,2016
+food-borne pathogen omics research center,1,0,0,0,0,KOR,2014,2014
+fudan university,1,0,0,0,0,CHN,2020,2020
+fujian agriculture and forestry university,1,0,0,0,0,CHN,NA,NA
+graduate school of integrated sciences for life,1,0,1,1,100,JPN,2020,2020
+guizhou academy of agricultural sciences,1,0,0,0,0,CHN,2018,2018
+harvard medical school,1,0,0,0,100,USA,2015,2015
+icar-ciba,1,0,0,0,0,IND,2014,2014
+indre,1,0,0,0,100,MEX,2019,2019
+international islamic university malaysia,1,0,0,0,0,MYS,2009,2009
+jiangxi fisheries research institute,1,0,0,0,0,CHN,2021,2021
+korea research institute of bioscience & biotechnology,1,0,0,0,100,KOR,2021,2021
+national fisheries research and development institute - philippines,1,0,0,0,100,PHL,2015,2015
+national institute of health dr ricardo jorge,1,0,0,0,0,PRT,2019,2019
+national science and technology development agency (nstda),1,0,0,0,0,THA,2021,2021
+national taiwan ocean university,1,0,0,0,0,TWN,2000,2000
+nsu genome research institute (ngri),1,0,0,0,100,BGD,2017,2017
+osaka ohtani university,1,0,0,0,0,JPN,2013,2013
+oswaldo cruz institute,1,0,0,0,0,BRA,1998,1998
+philippine genome center,1,0,0,0,100,PHL,2014,2014
+research institute for plague control,1,0,1,0,0,RUS,2007,2007
+rhode island state health laboratories,1,0,0,0,0,USA,2023,2023
+sathyabama university,1,0,0,0,0,IND,2016,2016
+second military medical university,1,0,0,0,100,CHN,2012,2012
+senasica,1,0,0,0,100,MEX,2016,2016
+technion,1,0,0,0,0,ISR,2005,2005
+the institute of microbiology of the national academy of sciences of belarus,1,0,0,0,0,BLR,2019,2019
+tianjin key laboratory of aqu-ecology and aquaculture,1,0,0,0,0,CHN,2012,2012
+universidad de santiago de chile,1,0,0,0,0,CHL,2013,2013
+universidade federal de minas gerais,1,0,0,0,0,BRA,2008,2008
+universitat de barcelona,1,0,0,0,0,CAN,1980,1980
+university of guelph,1,0,0,0,0,CAN,2021,2021
+university of nairobi,1,0,0,0,0,KEN,2022,2022
+university of rhode island,1,0,0,0,100,THA,2015,2015
+university of santo tomas,1,0,0,0,100,PHL,2015,2015
+university of science,1,0,0,0,100,VNM,2014,2014
+university of the philippines diliman,1,0,0,0,0,PHL,2011,2011
+us food and drug administration,1,0,0,0,0,DEU,NA,NA
+walailak university,1,0,0,1,100,THA,2023,2023
+yangzhou university,1,0,0,0,0,CHN,2013,2013
+yellow sea fisheries research institute,1,0,1,0,0,CHN,2015,2015
+zhongkai university ofagriculture and engineering,1,0,0,0,0,CHN,2022,2022

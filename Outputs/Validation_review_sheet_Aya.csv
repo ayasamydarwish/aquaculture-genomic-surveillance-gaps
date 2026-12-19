@@ -1,0 +1,741 @@
+record_id,organism_group,country,isolation_source,isolation_type,food_origin,strain,isolate,class_code,note
+V0001,Vibrio vulnificus,China,freshwater fish,environmental/other,NA,NA,PDT001811219.1,A,
+V0002,Streptococcus agalactiae,Singapore,Whole fish sold as black tilapia; Muscle,environmental/other,NA,SGEHI2015-60,PDT001879334.1,R,"? ""sold as""/market = retail"
+V0003,Vibrio alginolyticus,USA,shrimp,clinical,NA,PNUSAV002759,PDT001299777.1,A,
+V0004,Vibrio harveyi,Viet Nam,farm,NA,NA,Vh-24,PDT002802643.1,F,"? ""farm"" only, no animal; Vibrio harveyi"
+V0005,Vibrio parahaemolyticus,USA,oyster homogenized tissue dilution,environmental/other,NA,PNUSAV006403,PDT002496880.1,A,
+V0006,Aeromonas veronii,China,aquatic products,NA,NA,D_37,PDT002775510.1,A,
+V0007,Vibrio cholerae,United Kingdom,human,clinical,NA,01589406,PDT002338111.1,H,
+V0008,Vibrio parahaemolyticus,USA,Oysters,environmental/other,NA,PNUSAV005287,PDT002091898.1,A,
+V0009,Streptococcus agalactiae,Singapore,Sliced fish sold as salmon; Muscle,environmental/other,NA,SGEHI2015-IV100_1,PDT001879366.1,R,"? ""sold as""/market = retail"
+V0010,Vibrio metschnikovii,USA,shrimp,clinical,NA,PNUSAV002800,PDT001563865.1,A,
+V0011,Vibrio parahaemolyticus,China,patient,clinical,NA,S2021233,PDT002187569.1,H,
+V0012,Vibrio parahaemolyticus,China,fish,clinical,NA,E4_2,PDT000526663.1,A,
+V0013,Vibrio parahaemolyticus,China,fish,clinical,NA,C6_1,PDT000526763.1,A,
+V0014,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:NJ,V21010074,PDT001232027.1,A,
+V0015,Streptococcus pneumoniae,USA,sterile site,clinical,NA,NA,PDT001033154.1,H,
+V0016,Aeromonas veronii,Taiwan,plasma,clinical,NA,ANYA 15110,PDT001694111.1,H,
+V0017,Aeromonas veronii,India,wastewater,NA,NA,NA,PDT002727049.1,O,
+V0018,Vibrio vulnificus,China,shellfish,environmental/other,NA,NA,PDT000654511.1,A,
+V0019,Vibrio cholerae,Bangladesh,clinical,NA,NA,86B6,PDT000789109.1,H,"? ""clinical"" only, text vague"
+V0020,Aeromonas hydrophila,China,bile,clinical,NA,71431,PDT001153808.2,H,"? bile = fluid, type clinical breaks tie"
+V0021,Aeromonas salmonicida,Canada,Infected tissue,NA,NA,AGC24Aero54,PDT002645283.1,U,"? tissue only, no animal named (rule)"
+V0022,Aeromonas hydrophila,China,Green Prawn,NA,NA,HU20QX014,PDT002536625.1,A,
+V0023,Streptococcus agalactiae,Singapore,Fish part (slab) sold as snakehead-toman; Muscle,environmental/other,NA,SGEHI2015-31,PDT001879325.1,R,"? ""sold as""/market = retail"
+V0024,Aeromonas hydrophila,China,Marsh Shrimp,NA,NA,JX22ZX06,PDT002536613.1,A,
+V0025,Aeromonas veronii,China,aquatic products,NA,NA,D_109,PDT002775559.1,A,
+V0026,Edwardsiella piscicida,Canada,kidney,environmental/other,NA,AQ-23-VL-ON-PE-0006,PDT002557923.1,U,"? tissue only, no animal named (rule)"
+V0027,Aeromonas hydrophila,Viet Nam,"Kidney, liver",NA,NA,NA,PDT001899003.1,U,"? tissue only, no animal named (rule)"
+V0028,Vibrio vulnificus,USA,Oyster,environmental/other,NA,PNUSAV001974,PDT001116806.1,A,
+V0029,Aeromonas veronii,China,Yellow Croaker,NA,NA,HU20HSY02,PDT002537730.1,A,
+V0030,Vibrio parahaemolyticus,USA,Marine Oyster,environmental/other,USA:WA,PHLUSAVBR00274,PDT001290649.1,A,
+V0031,Vibrio alginolyticus,Maldives,seawater,environmental/other,NA,Va204,PDT001443669.2,W,
+V0032,Vibrio parahaemolyticus,China,Environment,clinical,NA,SPVP110074,PDT001332957.1,U,"? vague ""environment"" but type clinical"
+V0033,Aeromonas veronii,USA,organic kale,NA,NA,S50-1,PDT001159852.1,O,
+V0034,Vibrio alginolyticus,Canada,Imported/domestic retail Oyster,environmental/other,NA,RM-59-1,PDT001400650.2,R,
+V0035,Vibrio cholerae,Democratic Republic of the Congo,fecal sample,clinical,NA,CTMA__1695,PDT002221209.1,H,"? feces, type clinical"
+V0036,Vibrio cholerae,USA,Oyster Pond,NA,NA,OYP4A01,PDT000358140.1,F,
+V0037,Streptococcus agalactiae,Thailand,fish,environmental/other,NA,SG-M1190,PDT001879048.1,A,
+V0038,Aeromonas hydrophila,USA,catfish,NA,NA,Arkansas 2010,PDT000144988.1,A,
+V0039,Vibrio parahaemolyticus,China,shrimp,NA,NA,VP19HZX-13,PDT002667375.1,A,
+V0040,Aeromonas veronii,China,aquatic products,NA,NA,D_150,PDT002775530.1,A,
+V0041,Streptococcus suis,USA,spleen,environmental/other,NA,NA,PDT002315671.1,U,"? tissue only, no animal named (rule)"
+V0042,Vibrio cholerae,Democratic Republic of the Congo,fecal sample,clinical,NA,CTMA__1800,PDT002233132.1,H,"? feces, type clinical"
+V0043,Aeromonas salmonicida,Canada,eye/heart/kidney,environmental/other,NA,AQ-24-VL-ON-PE-0010,PDT002802632.1,U,"? tissue only, no animal named (rule)"
+V0044,Streptococcus pyogenes,USA,sterile site,clinical,NA,NA,PDT002650223.1,H,
+V0045,Vibrio vulnificus,USA,Oyster,environmental/other,NA,PNUSAV001952,PDT001111020.1,A,
+V0046,Aeromonas veronii,China,Shrimp (Surface),NA,NA,AE23ZT055,PDT002537744.1,A,
+V0047,Vibrio parahaemolyticus,USA,shrimp,environmental/other,NA,20MO09SH01-V1,PDT000880417.1,A,
+V0048,Aeromonas hydrophila,China,Water(Aquaculture),NA,NA,HZ23S061,PDT002536602.1,F,
+V0049,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,WAPHLVBRA00073,PDT000309306.2,A,
+V0050,Vibrio vulnificus,China,sea shrimp,environmental/other,NA,NA,PDT001811379.1,A,"? species name only, ""marine/sea"" is not ""wild-caught"""
+V0051,Aeromonas veronii,China,stool,clinical,NA,CN18A216,PDT002566838.1,H,
+V0052,Vibrio cholerae,Democratic Republic of the Congo,stool swab,clinical,NA,NA,PDT002565502.1,H,
+V0053,Streptococcus pneumoniae,Belgium,blood,clinical,NA,111493,PDT002949659.1,H,
+V0054,Aeromonas veronii,USA,cultured from catfish,environmental/other,NA,ALG10-089,PDT001490768.1,A,"? ""cultured from"" = isolated from, not farm"
+V0055,Streptococcus pneumoniae,USA,sterile site,clinical,NA,NA,PDT002204064.1,H,
+V0056,Vibrio parahaemolyticus,China,hepatopancreas; aquaculture farm,NA,NA,LCU-VP314,PDT002044523.1,F,
+V0057,Vibrio vulnificus,China,sea fish,environmental/other,NA,Z-31,PDT001815559.1,A,"? species name only, ""marine/sea"" is not ""wild-caught"""
+V0058,Vibrio parahaemolyticus,China,abalone,environmental/other,NA,195,PDT002503013.1,A,
+V0059,Vibrio vulnificus,China,China:Shenzhen,environmental/other,NA,200004,PDT002256741.1,U,? place name only
+V0060,Aeromonas hydrophila,Viet Nam,"Kidney, liver",NA,NA,NA,PDT001911225.1,U,"? tissue only, no animal named (rule)"
+V0061,Aeromonas veronii,Greece,Kidney of diseased fish,environmental/other,NA,NS_6.15.2,PDT000484460.2,A,
+V0062,Vibrio parahaemolyticus,China,patient,clinical,NA,VP08251,PDT001331813.1,H,
+V0063,Vibrio parahaemolyticus,China,shrimp,environmental/other,NA,HZ-7,PDT000648387.1,A,
+V0064,Vibrio vulnificus,China,shrimp,environmental/other,NA,NA,PDT000654454.1,A,
+V0065,Aeromonas hydrophila,China,fish,environmental/other,NA,AS11,PDT000648401.1,A,
+V0066,Vibrio parahaemolyticus,China,fish,clinical,NA,A3_7,PDT000526913.1,A,
+V0067,Aeromonas salmonicida,Denmark,NA,NA,NA,salmonicida,PDT001160853.1,U,"? vague, no usable info"
+V0068,Vibrio parahaemolyticus,United Kingdom,Prawns,environmental/other,NA,VB18PR-0223-1,PDT002655070.1,A,
+V0069,Vibrio cholerae,Haiti,NA,NA,NA,NA,PDT002108378.1,U,"? vague, no usable info"
+V0070,Aeromonas veronii,China,Crucian Carp,NA,NA,HZSC23JY021,PDT002537678.1,A,
+V0071,Streptococcus pyogenes,Australia,blood,clinical,NA,M1805646,PDT002750682.1,H,
+V0072,Vibrio cholerae,Ethiopia,fecal sample,clinical,NA,O1,PDT002645127.1,H,"? feces, type clinical"
+V0073,Streptococcus pneumoniae,Belgium,nasopharynx,clinical,NA,7DCC101-13,PDT002949368.1,H,
+V0074,Aeromonas sobria,Canada,gills,environmental/other,NA,AQ-21-VL-ON-ON-0004,PDT001920121.1,A,"? gill alone (examples say A, tissue rule says U)"
+V0075,Vibrio vulnificus,USA,oyster,environmental/other,USA:NJ,210283,PDT000993391.1,A,
+V0076,Vibrio harveyi,Bahamas,squirrelfish gut,NA,NA,H6,PDT000076899.2,A,
+V0077,Vibrio alginolyticus,Canada,Oyster,environmental/other,NA,HS-3-10,PDT001400752.2,A,
+V0078,Aeromonas salmonicida,Viet Nam,NA,NA,NA,NA,PDT002403312.1,U,"? vague, no usable info"
+V0079,Vibrio cholerae,Taiwan,stool,clinical,NA,R16.5185,PDT000793847.1,H,
+V0080,Edwardsiella ictaluri,USA,Brain and kidney (Ictalurus punctatus),environmental/other,NA,AQ-22-VL-NY-MS-0027,PDT002260663.1,A,
+V0081,Vibrio alginolyticus,Germany,Kiel Fjord,NA,NA,NA,PDT000209894.2,W,? named river/lake/fjord = natural water
+V0082,Aeromonas veronii,China,"liver, kidney, spleen, gills, and intestines",NA,NA,AV4,PDT002972342.1,A,"? gills named, no animal named"
+V0083,Vibrio parahaemolyticus,China,clinic,clinical,NA,VP160675,PDT000526953.1,H,
+V0084,Vibrio parahaemolyticus,China,stool sample,environmental/other,NA,VP299,PDT000952602.1,H,
+V0085,Vibrio cholerae,Brazil,clinical,clinical,NA,R18262,PDT002052434.1,H,"? ""clinical"" only, text vague"
+V0086,Streptococcus pneumoniae,USA,blood,clinical,NA,GPSC7,PDT000118843.3,H,
+V0087,Vibrio cholerae,China,NA,NA,NA,NA,PDT002109240.1,U,"? vague, no usable info"
+V0088,Vibrio cholerae,Tanzania,NA,NA,NA,NA,PDT002104577.1,U,"? vague, no usable info"
+V0089,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002229487.1,O,
+V0090,Vibrio vulnificus,USA,Oysters,environmental/other,NA,PNUSAV005324,PDT002097327.1,A,
+V0091,Vibrio parahaemolyticus,China,patient,clinical,NA,VP10328,PDT001332669.1,H,
+V0092,Aeromonas veronii,China,River Prawn,NA,NA,AE23HZZT066,PDT002537793.1,A,
+V0093,Vibrio vulnificus,USA,oyster,environmental/other,USA:NJ,V23017862,PDT002100950.1,A,
+V0094,Vibrio cholerae,Zambia,stool swab,clinical,NA,NA,PDT002565254.1,H,
+V0095,Vibrio cholerae,China,patient,clinical,NA,10-17_S15,PDT000645708.2,H,
+V0096,Aeromonas veronii,USA,catfish,NA,NA,MS-18-37,PDT000408125.2,A,
+V0097,Aeromonas veronii,USA,kidney of diseased catfish,environmental/other,NA,ALH17-23,PDT001490769.1,A,
+V0098,Streptococcus pyogenes,USA,sterile site,clinical,NA,NA,PDT001631272.1,H,
+V0099,Vibrio parahaemolyticus,China,Environment,clinical,NA,SPVP140149,PDT001333704.1,U,"? vague ""environment"" but type clinical"
+V0100,Edwardsiella tarda,China,liver,NA,NA,GDDP10,PDT002780744.1,U,"? tissue only, no animal named (rule)"
+V0101,Vibrio parahaemolyticus,China,Environment,clinical,NA,SPVP130089,PDT001334198.1,U,"? vague ""environment"" but type clinical"
+V0102,Vibrio parahaemolyticus,China,abalone,environmental/other,NA,289,PDT002786751.1,A,
+V0103,Vibrio parahaemolyticus,Thailand,raw shrimp,environmental/other,NA,ISF-64-3,PDT001400607.1,R,"? ""raw"" food sample, no retail word"
+V0104,Vibrio parahaemolyticus,Spain,oyster,NA,NA,VP376CADSPAIN,PDT001742328.1,A,
+V0105,Vibrio cholerae,Bangladesh,stool,clinical,NA,125Vc04,PDT002758088.1,H,
+V0106,Vibrio parahaemolyticus,USA,Not Provided,clinical,Bangladesh,CFSAN023565,PDT000168090.2,U,? no source text; food_origin Bangladesh
+V0107,Vibrio alginolyticus,China,fish,environmental/other,NA,VA103,PDT001047755.2,A,
+V0108,Streptococcus pyogenes,USA,sterile site,clinical,NA,NA,PDT001631086.1,H,
+V0109,Aeromonas hydrophila,China,pork raw meat,NA,NA,12-27LHP2-2,PDT002098871.1,O,
+V0110,Aeromonas veronii,China,aquatic products,NA,NA,D_75,PDT002775485.1,A,
+V0111,Vibrio cholerae,Nigeria,stool swab,clinical,NA,NA,PDT002564996.1,H,
+V0112,Vibrio parahaemolyticus,China,food,environmental/other,NA,S2024898,PDT002940288.1,U,"? vague, no usable info"
+V0113,Aeromonas veronii,China,catfish,NA,NA,HZSC23BY01,PDT002537692.1,A,
+V0114,Streptococcus pyogenes,Canada,NA,clinical,NA,NGAS791,PDT001679485.1,U,"? blank source, type clinical (rule: blank=U)"
+V0115,Vibrio parahaemolyticus,China,abalone,environmental/other,NA,35,PDT002502995.1,A,
+V0116,Vibrio parahaemolyticus,China,clinical,clinical,NA,VP19071,PDT002873112.1,H,"? ""clinical"" only, text vague"
+V0117,Edwardsiella piscicida,USA,brain,environmental/other,NA,AQ-24-VL-NY-MS-0031,PDT002672644.1,U,"? tissue only, no animal named (rule)"
+V0118,Streptococcus pneumoniae,USA,sterile site,clinical,NA,NA,PDT001034274.1,H,
+V0119,Aeromonas hydrophila,Viet Nam,blood,clinical,NA,NA,PDT001899033.1,H,
+V0120,Vibrio parahaemolyticus,China,patient,clinical,NA,VP11204,PDT001332502.1,H,
+V0121,Vibrio diabolicus,Greece,vibriosis episode,NA,NA,V2,PDT000066532.2,U,"? vague, no usable info"
+V0122,Vibrio parahaemolyticus,Peru,clinical,clinical,NA,240-02,PDT001238203.1,H,"? ""clinical"" only, text vague"
+V0123,Vibrio vulnificus,China,China:Shenzhen,environmental/other,NA,180018,PDT002256621.1,U,? place name only
+V0124,Vibrio parahaemolyticus,China,fish,clinical,NA,C6_4,PDT000526756.1,A,
+V0125,Vibrio parahaemolyticus,China,seafood,environmental/other,NA,VP35,PDT000952452.1,A,"? ""seafood"" alone treated like ""aquatic products"""
+V0126,Aeromonas veronii,China,Green Prawn,NA,NA,HU20QX03,PDT002537711.1,A,
+V0127,Streptococcus pyogenes,USA,sterile site,clinical,NA,43,PDT001624791.1,H,
+V0128,Vibrio cholerae,Kenya,stool,clinical,NA,MLK300,PDT002922934.1,H,
+V0129,Aeromonas veronii,Belarus,spleen of prussian carp,NA,NA,BIM B-1812,PDT001948973.1,A,
+V0130,Streptococcus suis,USA,NA,NA,NA,NA,PDT001847412.1,U,"? vague, no usable info"
+V0131,Vibrio parahaemolyticus,China,patient,clinical,NA,VP18036,PDT001334402.1,H,
+V0132,Vibrio cholerae,USA,Oyster Pond,NA,NA,OYP2C01,PDT000358125.1,F,
+V0133,Vibrio parahaemolyticus,China,Sauces,environmental/other,NA,2020FR159,PDT002193691.1,O,
+V0134,Edwardsiella piscicida,Japan,NA,NA,NA,JF1305,PDT000034138.2,U,"? vague, no usable info"
+V0135,Vibrio parahaemolyticus,Spain,oyster,NA,NA,VP517CADSPAIN,PDT001742317.1,A,
+V0136,Vibrio parahaemolyticus,China,fish,clinical,NA,F9_10,PDT000526567.1,A,
+V0137,Aeromonas hydrophila,Brazil,stool,clinical,NA,Aer_07,PDT002863090.1,H,
+V0138,Vibrio cholerae,Bangladesh,NA,NA,NA,BGD005,PDT001337788.1,U,"? vague, no usable info"
+V0139,Aeromonas hydrophila,China,Marsh Shrimp,NA,NA,JX22ZX04,PDT002536616.1,A,
+V0140,Vibrio vulnificus,China,shellfish,environmental/other,NA,NA,PDT000654524.1,A,
+V0141,Aeromonas veronii,China,Blackfish,NA,NA,HZSC23HY07,PDT002537686.1,A,? blackfish (fish or mammal?)
+V0142,Streptococcus agalactiae,Thailand,fish,environmental/other,NA,SG-M1186,PDT001879052.1,A,
+V0143,Aeromonas veronii,China,stool,clinical,NA,CN18A345,PDT002566855.1,H,
+V0144,Aeromonas hydrophila,Japan,gill,NA,NA,RF10,PDT002795618.1,A,"? gill alone (examples say A, tissue rule says U)"
+V0145,Aeromonas veronii,China,Crucian Carp,NA,NA,HZSC23JY015,PDT002537682.1,A,
+V0146,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002229417.1,O,
+V0147,Vibrio mimicus,USA,tilapia,environmental/other,NA,CFSAN090200,PDT000459503.2,A,
+V0148,Aeromonas hydrophila,USA,whole table shrimp,NA,NA,A603,PDT002215995.1,A,"? ""table shrimp"" = market size term, no retail word"
+V0149,Streptococcus agalactiae,Singapore,Whole fish sold as mackerel tuna; Surface swab,environmental/other,NA,SGEHI2015-243_3,PDT001879377.1,R,"? ""sold as""/market = retail"
+V0150,Aeromonas salmonicida,China,The RAS Atlantic Salmon facility,environmental/other,NA,NA,PDT001160876.1,F,
+V0151,Streptococcus suis,China,pig farm,NA,NA,2022WUSS128,PDT002460588.1,O,
+V0152,Aeromonas veronii,China,aquatic products,NA,NA,D_100,PDT002775561.1,A,
+V0153,Vibrio vulnificus,Canada,Imported/domestic retail mollusks (unspecified),environmental/other,NA,RM-195-3,PDT001400797.1,R,
+V0154,Vibrio parahaemolyticus,China,patient,clinical,NA,VP06140,PDT001331541.1,H,
+V0155,Edwardsiella tarda,Viet Nam,diseased striped catfish,environmental/other,NA,E24.14,PDT003019871.1,A,
+V0156,Aeromonas hydrophila,Peru,NA,NA,NA,FO129-7,PDT002829795.1,U,"? vague, no usable info"
+V0157,Aeromonas veronii,USA,crop of Hirudo verbana leech from FDA-approved distributor,NA,NA,NA,PDT000583282.1,O,
+V0158,Streptococcus agalactiae,Singapore,Whole fish sold as Asian bighead carp; Surface swab,environmental/other,NA,LG04,PDT001879352.1,R,"? ""sold as""/market = retail"
+V0159,Streptococcus agalactiae,Singapore,Whole fish sold as red tilapia; Organs,environmental/other,NA,SGEHI2015-29,PDT001879328.1,R,"? ""sold as""/market = retail"
+V0160,Aeromonas veronii,China,aquatic products,NA,NA,D_45,PDT002775505.1,A,
+V0161,Vibrio parahaemolyticus,China,shrimp,environmental/other,NA,Vb0894,PDT000730682.1,A,
+V0162,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,PHLUSAVBR00208,PDT000624211.1,A,
+V0163,Aeromonas veronii,USA,diseased catfish,environmental/other,NA,ALP17-18,PDT001490772.1,A,
+V0164,Aeromonas hydrophila,Brazil,Raw sewage,environmental/other,NA,Aer126_25,PDT002982828.1,O,
+V0165,Aeromonas salmonicida,China,NA,NA,NA,AS1,PDT001600247.1,U,"? vague, no usable info"
+V0166,Vibrio alginolyticus,Thailand,seawater,NA,NA,W 6.2,PDT001529803.1,W,
+V0167,Aeromonas veronii,Pakistan,stool,clinical,NA,A700590,PDT002694899.1,H,
+V0168,Vibrio vulnificus,China,freshwater shellfish,environmental/other,NA,NA,PDT001811259.1,A,
+V0169,Aeromonas salmonicida,Canada,kidney,environmental/other,NA,AQ-22-VL-ON-BC-0003,PDT001904099.1,U,"? tissue only, no animal named (rule)"
+V0170,Aeromonas veronii,China,Water(Aquaculture),NA,NA,AE23ZT076,PDT002537739.1,F,
+V0171,Vibrio parahaemolyticus,USA,Oyster,environmental/other,NA,PNUSAV002697,PDT001277379.1,A,
+V0172,Vibrio cholerae,Germany,Black tiger shrimps,environmental/other,NA,17-VB00115,PDT002085584.1,A,
+V0173,Vibrio vulnificus,USA,Marine Oyster,environmental/other,USA:WA,NA,PDT001665142.1,A,
+V0174,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002229579.1,O,
+V0175,Aeromonas veronii,China,Clam (Internal),NA,NA,AE23HZZT060,PDT002537795.1,A,
+V0176,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,PHLUSAVBR00086,PDT000628119.1,A,
+V0177,Vibrio parahaemolyticus,New Zealand,clinical,clinical,NA,NA,PDT002746882.1,H,"? ""clinical"" only, text vague"
+V0178,Aeromonas hydrophila,Canada,gill,environmental/other,NA,AQ-21-VL-ON-ON-0013,PDT001920118.1,A,"? gill alone (examples say A, tissue rule says U)"
+V0179,Vibrio parahaemolyticus,USA,Not Provided,environmental/other,USA,CFSAN022900,PDT000168005.2,U,"? vague, no usable info"
+V0180,Vibrio parahaemolyticus,China,laboratory,NA,NA,VpC16,PDT002655409.1,U,"? vague, no usable info"
+V0181,Streptococcus pneumoniae,United Kingdom,hospital,clinical,NA,GPSC12,PDT002574515.1,H,
+V0182,Edwardsiella ictaluri,Japan,kidney,clinical,NA,KH20906,PDT001785242.2,U,"? tissue only, type clinical (rule says U)"
+V0183,Streptococcus pneumoniae,New Zealand,blood,clinical,NA,NA,PDT002862760.1,H,
+V0184,Streptococcus pyogenes,Hong Kong,throat swab,clinical,NA,HKU331,PDT001727641.1,H,
+V0185,Vibrio parahaemolyticus,USA,NA,clinical,NA,PNUSAV000277,PDT000375675.1,U,"? blank source, type clinical (rule: blank=U)"
+V0186,Vibrio vulnificus,China,marine shellfish,environmental/other,NA,NA,PDT001811321.1,A,
+V0187,Aeromonas veronii,China,Water(Aquaculture),NA,NA,WZ23S016,PDT002537651.1,F,
+V0188,Aeromonas veronii,Viet Nam,kidney,NA,NA,NA,PDT001911227.1,U,"? tissue only, no animal named (rule)"
+V0189,Vibrio parahaemolyticus,Viet Nam,raw shrimp,environmental/other,NA,ISF-209-5,PDT001400584.1,R,"? ""raw"" food sample, no retail word"
+V0190,Edwardsiella tarda,Viet Nam,diseased striped catfish,environmental/other,NA,E24.5,PDT003019870.1,A,
+V0191,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,PHLUSAVBR00078,PDT000343636.1,A,
+V0192,Vibrio parahaemolyticus,USA,Oyster,environmental/other,NA,PNUSAV007440,PDT002994943.1,A,
+V0193,Aeromonas hydrophila,Pakistan,stool,clinical,NA,703364,PDT002694832.1,H,
+V0194,Aeromonas veronii,China,Crucian Carp,NA,NA,HZSC23JY026,PDT002537676.1,A,
+V0195,Vibrio fluvialis,USA,Seawater from oyster bed,environmental/other,USA:Rhode Island,RISHL23000029,PDT001821784.1,W,"? ""oyster bed"" seawater, no farm word"
+V0196,Vibrio cholerae,Brazil,Sewer,environmental/other,NA,1376_01,PDT000665271.1,O,
+V0197,Vibrio metschnikovii,China,Migratory birds,environmental/other,NA,M29D,PDT000826408.2,O,
+V0198,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002230017.1,O,
+V0199,Aeromonas salmonicida,China,The RAS Atlantic Salmon facility,environmental/other,NA,NA,PDT001160908.1,F,
+V0200,Streptococcus pyogenes,USA,pharynx,clinical,NA,NA,PDT001880198.1,H,
+V0201,Aeromonas hydrophila,Canada,gill,environmental/other,NA,AQ-21-VL-ON-ON-0001,PDT001917934.1,A,"? gill alone (examples say A, tissue rule says U)"
+V0202,Vibrio cholerae,Bangladesh,stool,clinical,NA,114Vc01,PDT002758156.1,H,
+V0203,Vibrio parahaemolyticus,China,fish,clinical,NA,E3_10,PDT000526665.1,A,
+V0204,Streptococcus agalactiae,Singapore,Sliced fish sold as tai [tilapia]3; Muscle,environmental/other,NA,SGEHI2015-IV45_2,PDT001879391.1,R,"? ""sold as""/market = retail"
+V0205,Vibrio parahaemolyticus,USA,NA,clinical,NA,PNUSAV004313,PDT001868790.1,U,"? blank source, type clinical (rule: blank=U)"
+V0206,Aeromonas hydrophila,Viet Nam,Pangasianodon hypophthalmus,NA,NA,NA,PDT002336257.1,A,
+V0207,Vibrio cholerae,Kenya,clinical,NA,NA,A3,PDT000789077.1,H,"? ""clinical"" only, text vague"
+V0208,Streptococcus agalactiae,USA,sterile site,clinical,NA,NA,PDT002224681.1,H,
+V0209,Vibrio parahaemolyticus,China,Environment,clinical,NA,VP08297,PDT001331918.1,U,"? vague ""environment"" but type clinical"
+V0210,Aeromonas veronii,Turkey,digestive tract,NA,NA,Hm21,PDT000017980.4,U,"? vague, no usable info"
+V0211,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002229588.1,O,
+V0212,Streptococcus pneumoniae,Malawi,nasopharyngeal,clinical,NA,BVY1EF,PDT001891306.1,H,
+V0213,Streptococcus pneumoniae,United Kingdom,hospital,clinical,NA,GPSC29,PDT002574196.1,H,
+V0214,Aeromonas veronii,USA,Digestive tract,NA,NA,Hm15-AD1,PDT002383588.1,U,"? vague, no usable info"
+V0215,Streptococcus pyogenes,Ireland,human,clinical,NA,NA,PDT002883311.1,H,
+V0216,Vibrio vulnificus,USA,blood,clinical,NA,PNUSAV006465,PDT002443697.1,H,
+V0217,Streptococcus agalactiae,Singapore,Fish part (slab) sold as snakehead-toman; Muscle,environmental/other,NA,SGEHI2015-31_3,PDT001879340.1,R,"? ""sold as""/market = retail"
+V0218,Vibrio parahaemolyticus,USA,Marine Oyster,environmental/other,USA:WA,PHLUSAVBR00298,PDT001287811.1,A,
+V0219,Aeromonas hydrophila,USA,crop of Hirudo verbana leech from FDA-approved distributor,NA,NA,NA,PDT000583301.1,O,
+V0220,Vibrio parahaemolyticus,China,patient,clinical,NA,VP08379,PDT001332244.1,H,
+V0221,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002229807.1,O,
+V0222,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:NJ,V21010059,PDT001232017.1,A,
+V0223,Streptococcus pneumoniae,USA,sterile site,clinical,NA,NA,PDT001026421.1,H,
+V0224,Streptococcus pneumoniae,South Africa,NP,clinical,NA,GPSC37,PDT000529665.2,H,? NP = nasopharyngeal
+V0225,Vibrio alginolyticus,China,seawater,environmental/other,NA,Va69,PDT001443763.2,W,
+V0226,Aeromonas salmonicida,Canada,kidney,environmental/other,NA,AQ-22-VL-ON-ON-0021,PDT001904103.1,U,"? tissue only, no animal named (rule)"
+V0227,Vibrio vulnificus,USA,Oyster,environmental/other,NA,AB17-319,PDT000284502.1,A,
+V0228,Aeromonas hydrophila,China,Crucian Carp,NA,NA,HZSC23JY038,PDT002536598.1,A,
+V0229,Aeromonas salmonicida,Canada,spleen,environmental/other,NA,AQ-24-VL-ON-BC-0011,PDT002802609.1,U,"? tissue only, no animal named (rule)"
+V0230,Streptococcus pyogenes,Belgium,blood,clinical,NA,MI23161611,PDT002976860.1,H,
+V0231,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,PHLUSAVBR00104,PDT000628148.1,A,
+V0232,Aeromonas salmonicida,Canada,spleen,environmental/other,NA,AQ-2023-VL-ON-ON-0008,PDT001994674.1,U,"? tissue only, no animal named (rule)"
+V0233,Vibrio cholerae,USA,Oyster Pond,NA,NA,OYP4H08,PDT000358137.1,F,
+V0234,Aeromonas hydrophila,Japan,blood,clinical,NA,FUJ81169,PDT002050241.1,H,
+V0235,Vibrio parahaemolyticus,China,patient,clinical,NA,VP10245,PDT001332827.1,H,
+V0236,Vibrio parahaemolyticus,China,shrimp,environmental/other,NA,vp-TS7-1,PDT002113978.1,A,
+V0237,Aeromonas salmonicida,Canada,NA,environmental/other,NA,AQ-21-VL-ON-BC-0005,PDT001920117.1,U,"? vague, no usable info"
+V0238,Vibrio parahaemolyticus,USA,Raw Oyster,environmental/other,NA,PNUSAV000266,PDT000362319.1,R,"? ""raw"" food sample, no retail word"
+V0239,Streptococcus pyogenes,Germany,NA,clinical,NA,I369,PDT002678367.1,U,"? blank source, type clinical (rule: blank=U)"
+V0240,Aeromonas salmonicida,Canada,kidney,environmental/other,NA,AQ-24-VL-ON-ON-0013,PDT002557932.1,U,"? tissue only, no animal named (rule)"
+V0241,Vibrio parahaemolyticus,Peru,environmental,environmental/other,NA,INSCH0111,PDT000957145.1,U,"? vague, no usable info"
+V0242,Streptococcus pneumoniae,South Africa,CSF,clinical,NA,GPSC2,PDT000516437.2,H,
+V0243,Aeromonas veronii,China,freshwater,NA,NA,AE23HZ06501_01,PDT002537800.1,W,"? freshwater, no farm word"
+V0244,Vibrio parahaemolyticus,China,patient,clinical,NA,VP09390,PDT001332542.1,H,
+V0245,Aeromonas veronii,China,aquatic products,NA,NA,D_69,PDT002775489.1,A,
+V0246,Vibrio cholerae,South Africa,"Food, Prawns",NA,NA,YA00222088,PDT001646413.1,R,"? ""food"" + prawns = food chain"
+V0247,Vibrio vulnificus,China,tissue,clinical,NA,S5,PDT002216035.1,U,"? tissue only, type clinical (rule says U)"
+V0248,Aeromonas hydrophila,China,Green Prawn,NA,NA,HU20QX09,PDT002536622.1,A,
+V0249,Vibrio cholerae,China,Aquatic products,environmental/other,NA,CFSAVC_537,PDT001609170.1,A,
+V0250,Vibrio parahaemolyticus,Philippines,shrimp pond,NA,NA,PH1339,PDT001758464.2,F,
+V0251,Vibrio parahaemolyticus,China,hepatopancreas; aquaculture farm,NA,NA,LCU-VP340,PDT002044521.1,F,
+V0252,Streptococcus agalactiae,Thailand,fish,NA,NA,NA,PDT001738810.1,A,
+V0253,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,WAPHLVBRA00047,PDT000309300.2,A,
+V0254,Vibrio cholerae,Bangladesh,stool,clinical,NA,103Vc04,PDT002758969.1,H,
+V0255,Aeromonas veronii,United Kingdom,Poultry food,environmental/other,NA,RHC0115,PDT002762900.1,O,
+V0256,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,WAPHLVBRA00093,PDT000306700.2,A,
+V0257,Edwardsiella ictaluri,Malaysia,Organ (Brain),clinical,NA,NaF-IIUM,PDT002363765.1,U,"? tissue only, type clinical (rule says U)"
+V0258,Streptococcus pneumoniae,South Africa,CSF & Blood,clinical,NA,GPSC3,PDT000508351.2,H,
+V0259,Vibrio parahaemolyticus,China,shrimp,environmental/other,NA,HZ-52,PDT001615185.1,A,
+V0260,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002230016.1,O,
+V0261,Vibrio parahaemolyticus,China,fish,clinical,NA,A4_4,PDT000526894.1,A,
+V0262,Aeromonas salmonicida,Viet Nam,"Kidney, liver",NA,NA,NA,PDT001912270.1,U,"? tissue only, no animal named (rule)"
+V0263,Vibrio parahaemolyticus,Canada,not collected,clinical,NA,09-4435,PDT000061876.1,U,"? blank source, type clinical (rule: blank=U)"
+V0264,Streptococcus iniae,Spain,fish,NA,NA,IUSA1,PDT000012779.3,A,
+V0265,Streptococcus agalactiae,Thailand,fish,NA,NA,NA,PDT001738783.1,A,
+V0266,Aeromonas veronii,Pakistan,stool,clinical,NA,702865,PDT002694896.1,H,
+V0267,Aeromonas veronii,Germany,stool,NA,NA,21-AL00133,PDT002429663.1,H,
+V0268,Vibrio cholerae,South Africa,"Water/River, Aquatic Animal, Water",NA,NA,CF00189284,PDT000893863.1,W,? river water + aquatic animal in one record
+V0269,Vibrio cholerae,China,Environment,clinical,NA,NA,PDT001877742.1,U,"? vague ""environment"" but type clinical"
+V0270,Vibrio vulnificus,China,sea fish,environmental/other,NA,Z-81,PDT001815692.1,A,"? species name only, ""marine/sea"" is not ""wild-caught"""
+V0271,Aeromonas salmonicida,South Korea,liver,clinical,NA,AD112405,PDT002823306.1,U,"? tissue only, no animal named (rule)"
+V0272,Vibrio parahaemolyticus,China,NA,environmental/other,NA,2020FR102,PDT002193735.1,U,"? vague, no usable info"
+V0273,Edwardsiella ictaluri,USA,brain (Ictalurus punctatus x Ictalurus furcatus),environmental/other,NA,AQ-20-VL-NY-MS-0072,PDT001640750.1,A,
+V0274,Streptococcus pneumoniae,United Kingdom,hospital,clinical,NA,GPSC5,PDT002577487.1,H,
+V0275,Vibrio alginolyticus,India,raw shrimp,environmental/other,NA,ISF-74-1,PDT001400707.2,R,"? ""raw"" food sample, no retail word"
+V0276,Edwardsiella ictaluri,USA,NA,NA,NA,S14-635,PDT002452547.1,U,"? vague, no usable info"
+V0277,Aeromonas veronii,China,stool,clinical,NA,CN18A272,PDT002566892.1,H,
+V0278,Aeromonas veronii,China,"liver, kidney, spleen, gills, and intestines",NA,NA,AV3,PDT002942981.1,A,"? gills named, no animal named"
+V0279,Vibrio cholerae,Brazil,stool,clinical,NA,222_94,PDT000460113.1,H,
+V0280,Vibrio parahaemolyticus,China,seafood,environmental/other,NA,VP21237,PDT002814253.1,A,"? ""seafood"" alone treated like ""aquatic products"""
+V0281,Vibrio parahaemolyticus,China,Environment,clinical,NA,SPVP130061,PDT001334202.1,U,"? vague ""environment"" but type clinical"
+V0282,Vibrio parahaemolyticus,China,fish,clinical,NA,C2_4,PDT000526790.1,A,
+V0283,Vibrio cholerae,China,Aquatic products,environmental/other,NA,CFSAVC_552,PDT001609165.1,A,
+V0284,Aeromonas veronii,South Africa,rectal swab,clinical,NA,A86,PDT000882972.2,H,
+V0285,Streptococcus pyogenes,Australia,throat,clinical,NA,NA,PDT001639952.1,H,
+V0286,Aeromonas veronii,China,Lobster,NA,NA,HU23SC027,PDT002537704.1,A,
+V0287,Streptococcus pneumoniae,USA,sterile site,clinical,NA,NA,PDT001027530.1,H,
+V0288,Aeromonas salmonicida,Canada,kidneys from trout at fish farm,NA,NA,19-K308,PDT001656187.1,F,
+V0289,Aeromonas veronii,Thailand,Diseased Nile tilapia,NA,NA,AH82,PDT002804779.1,A,
+V0290,Vibrio parahaemolyticus,USA,live shrimp bait,environmental/other,Not Provided,PNUSAV006719,PDT002677454.1,A,"? bait shrimp, no retail word"
+V0291,Vibrio parahaemolyticus,USA,Oyster,environmental/other,NA,PNUSAV007412,PDT002994940.1,A,
+V0292,Vibrio cholerae,South Africa,"Human, Stool",clinical,NA,YA00469958,PDT001902325.1,H,
+V0293,Streptococcus pneumoniae,Canada,blood,clinical,NA,NA,PDT001727115.1,H,
+V0294,Vibrio parahaemolyticus,China,patient,clinical,NA,VP06021,PDT001331678.1,H,
+V0295,Streptococcus pneumoniae,United Kingdom,NA,clinical,NA,NA,PDT001426824.1,U,"? blank source, type clinical (rule: blank=U)"
+V0296,Vibrio parahaemolyticus,Viet Nam,shrimp pond,environmental/other,NA,XN89,PDT002972310.1,F,
+V0297,Streptococcus pyogenes,USA,Not collected,clinical,NA,ABC402,PDT001922537.1,U,"? blank source, type clinical (rule: blank=U)"
+V0298,Aeromonas hydrophila,China,Grass carp farm,clinical,NA,202108C2,PDT002053623.1,F,
+V0299,Vibrio cholerae,USA,Avian,NA,NA,NA,PDT002594445.1,O,
+V0300,Vibrio parahaemolyticus,China,patient,clinical,NA,VP06174,PDT001331520.1,H,
+V0301,Vibrio parahaemolyticus,USA,stool,clinical,NA,PNUSAV004798,PDT001889719.1,H,
+V0302,Vibrio cholerae,USA,Shellfish,NA,NA,NA,PDT002594202.1,A,
+V0303,Vibrio alginolyticus,China,fish,environmental/other,NA,VA31,PDT001047770.2,A,
+V0304,Streptococcus suis,Canada,Farm,NA,NA,NA,PDT001844383.1,O,"? ""farm"" only, S. suis = swine"
+V0305,Aeromonas veronii,China,Water(Aquaculture),NA,NA,HZ23S021,PDT002537695.1,F,
+V0306,Vibrio cholerae,China,Aquatic products,environmental/other,NA,CFSAVC_131,PDT001608926.1,A,
+V0307,Vibrio vulnificus,USA,oyster,environmental/other,USA:NJ,V23017914,PDT002110918.1,A,
+V0308,Vibrio cholerae,Japan,NA,NA,NA,RIMD 2214429,PDT001299146.1,U,"? vague, no usable info"
+V0309,Aeromonas salmonicida,Norway,fish,NA,NA,9-Bac1682-92,PDT002122868.1,A,
+V0310,Vibrio cholerae,Canada,stool,clinical,NA,PNCV000040,PDT002668166.1,H,
+V0311,Vibrio cholerae,Germany,NA,clinical,NA,NA,PDT001911629.1,U,"? blank source, type clinical (rule: blank=U)"
+V0312,Aeromonas hydrophila,China,Crucian Carp,NA,NA,HZSC23JY040,PDT002536597.1,A,
+V0313,Vibrio vulnificus,China,sea shrimp,environmental/other,NA,NA,PDT001811303.1,A,"? species name only, ""marine/sea"" is not ""wild-caught"""
+V0314,Vibrio parahaemolyticus,China,patient,clinical,NA,VP10078,PDT001332602.1,H,
+V0315,Vibrio cholerae,Viet Nam,clinical,NA,NA,VN243P_07,PDT000789244.1,H,"? ""clinical"" only, text vague"
+V0316,Aeromonas hydrophila,USA,NA,NA,NA,AL09-71,PDT000026711.1,U,"? vague, no usable info"
+V0317,Vibrio parahaemolyticus,USA,Raw oyster tissue enriched in Alkaline Peptone Water,environmental/other,NA,18SE65,PDT002392780.1,R,"? ""raw"" food sample, no retail word"
+V0318,Vibrio parahaemolyticus,China,fish,clinical,NA,B9_8,PDT000526823.1,A,
+V0319,Vibrio parahaemolyticus,China,hepatopancreas,NA,NA,A17,PDT001549701.1,A,
+V0320,Vibrio parahaemolyticus,China,NA,environmental/other,NA,VP418,PDT000952495.1,U,"? vague, no usable info"
+V0321,Vibrio parahaemolyticus,USA,Blue Point Oysters,environmental/other,USA,PNUSAV006990,PDT002874423.1,A,"? brand name (Blue Point), no retail word"
+V0322,Vibrio metschnikovii,USA,shrimp,environmental/other,NA,19MO10SH02-V2,PDT000639389.1,A,
+V0323,Aeromonas hydrophila,Thailand,single cell,environmental/other,NA,AM,PDT002068641.1,U,"? vague, no usable info"
+V0324,Aeromonas hydrophila,China,diseased silver carp,NA,NA,LP-2,PDT002804698.1,A,
+V0325,Vibrio parahaemolyticus,USA,Raw oyster tissue enriched in Alkaline Peptone Water,environmental/other,NA,18SE23,PDT002392788.1,R,"? ""raw"" food sample, no retail word"
+V0326,Vibrio cholerae,United Kingdom,human,clinical,NA,01364723,PDT002048918.1,H,
+V0327,Vibrio parahaemolyticus,China,feces,clinical,NA,VP20174,PDT002814414.1,H,"? feces, type clinical"
+V0328,Aeromonas veronii,Turkey,Kidney of diseased fish,environmental/other,NA,BIOO50A,PDT000484458.2,A,
+V0329,Vibrio parahaemolyticus,USA,shrimp,environmental/other,NA,20MO11SH01-V1,PDT000920133.1,A,
+V0330,Aeromonas veronii,China,Large Yellow Croaker,NA,NA,WZ23SC45,PDT002537650.1,A,
+V0331,Aeromonas hydrophila,China,catfish,NA,NA,HZSC23BY02,PDT002536600.1,A,
+V0332,Vibrio cholerae,China,aquaculture sediment of freshwater fish,NA,NA,Vc512,PDT002340372.1,F,
+V0333,Vibrio cholerae,USA,Oyster,environmental/other,NA,VC56,PDT000166761.1,A,
+V0334,Vibrio parahaemolyticus,China,fish,clinical,NA,A2_5,PDT000526908.1,A,
+V0335,Streptococcus agalactiae,Singapore,Sliced fish sold as salmon; Muscle,environmental/other,NA,SGEHI2015-IV232_2,PDT001879392.1,R,"? ""sold as""/market = retail"
+V0336,Vibrio vulnificus,USA,oyster,environmental/other,USA:NJ,V23017903,PDT002100975.1,A,
+V0337,Vibrio vulnificus,China,marine shellfish,environmental/other,NA,NA,PDT001811290.1,A,
+V0338,Vibrio parahaemolyticus,USA,wound,clinical,NA,PNUSAV004881,PDT001993350.1,H,
+V0339,Aeromonas veronii,China,Razor Clam,NA,NA,AE23ZT037,PDT002537754.1,A,
+V0340,Vibrio parahaemolyticus,USA,stool,clinical,NA,PNUSAV007074,PDT002893592.1,H,
+V0341,Vibrio vulnificus,China,marine shellfish,environmental/other,NA,Z-287,PDT002081252.1,A,
+V0342,Vibrio parahaemolyticus,Canada,NA,NA,NA,Vibrio parahaemolyticus HS-196-1,PDT002662611.1,U,"? vague, no usable info"
+V0343,Streptococcus pneumoniae,South Africa,NP,clinical,NA,GPSC11,PDT000530053.2,H,? NP = nasopharyngeal
+V0344,Streptococcus agalactiae,Thailand,fish,NA,NA,NA,PDT001738784.1,A,
+V0345,Streptococcus pyogenes,USA,wound,clinical,NA,LACPHL-SPEC-2024-00291,PDT002304007.1,H,
+V0346,Aeromonas veronii,China,freshwater,NA,NA,AE23SH0501_09,PDT002537791.1,W,"? freshwater, no farm word"
+V0347,Streptococcus pyogenes,USA,blood,clinical,NA,LACPHL-SPEC-2024-00201,PDT002303958.1,H,
+V0348,Vibrio parahaemolyticus,USA,shrimp,environmental/other,NA,19MO12SH02-V,PDT000672717.1,A,
+V0349,Vibrio cholerae,Australia,human,clinical,NA,AUSMDU00095149,PDT002144367.1,H,
+V0350,Vibrio owensii,Cuba,mucus,NA,NA,bablab_jr002,PDT000930431.2,U,"? vague, no usable info"
+V0351,Streptococcus agalactiae,USA,sterile site,clinical,NA,NA,PDT002224810.1,H,
+V0352,Vibrio parahaemolyticus,China,shrimp,environmental/other,NA,204,PDT002503006.1,A,
+V0353,Edwardsiella ictaluri,USA,NA,NA,NA,ATCC 33202,PDT000013502.3,U,"? vague, no usable info"
+V0354,Vibrio parahaemolyticus,USA,shrimp homogenized tissue dilution,environmental/other,NA,PNUSAV006766,PDT002698277.1,A,
+V0355,Vibrio cholerae,USA,Shellfish,NA,NA,NA,PDT002593999.1,A,
+V0356,Aeromonas salmonicida,France,sick fish,NA,NA,RS534,PDT000101747.3,A,
+V0357,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,WAPHLVBRA00171,PDT000318471.1,A,
+V0358,Streptococcus agalactiae,Singapore,Whole fish sold as black tilapia; Muscle,environmental/other,NA,SGEHI2015-101,PDT001879338.1,R,"? ""sold as""/market = retail"
+V0359,Vibrio parahaemolyticus,New Zealand,clinical,clinical,NA,NA,PDT002655181.1,H,"? ""clinical"" only, text vague"
+V0360,Edwardsiella ictaluri,USA,Brain and kidney (channel catfish),environmental/other,NA,AQ-21-VL-NY-MS-0056,PDT002319099.1,A,
+V0361,Streptococcus agalactiae,USA,sterile site,clinical,NA,NA,PDT002485949.1,H,
+V0362,Streptococcus agalactiae,Singapore,Fish part (head) sold as Asian bighead carp; Muscle,environmental/other,NA,SGEHI2015-25,PDT000270571.2,R,"? ""sold as""/market = retail"
+V0363,Vibrio alginolyticus,USA,NA,clinical,NA,PNUSAV003712,PDT001843983.1,U,"? blank source, type clinical (rule: blank=U)"
+V0364,Aeromonas salmonicida,Norway,fish,NA,NA,10-Bac2299-29,PDT002122865.1,A,
+V0365,Aeromonas veronii,China,Green Prawn,NA,NA,HU20QX033,PDT002537709.1,A,
+V0366,Vibrio parahaemolyticus,USA,Marine Oyster,environmental/other,USA:WA,PHLUSAVBR00330,PDT001287756.1,A,
+V0367,Vibrio parahaemolyticus,USA,Not Provided,environmental/other,USA,CFSAN023529,PDT000168017.2,U,"? vague, no usable info"
+V0368,Streptococcus suis,Canada,Farm,NA,NA,NA,PDT001844290.1,O,"? ""farm"" only, S. suis = swine"
+V0369,Vibrio parahaemolyticus,USA,NA,clinical,NA,PNUSAV000167,PDT000272982.2,U,"? blank source, type clinical (rule: blank=U)"
+V0370,Aeromonas salmonicida,Norway,fish,NA,NA,18-Bac2778,PDT002122863.1,A,
+V0371,Vibrio parahaemolyticus,China,Arctic surf clams,environmental/other,NA,PEI-3,PDT001566631.1,A,"? clam, ""Arctic"" not stated wild"
+V0372,Streptococcus pyogenes,Australia,not collected,clinical,NA,NA,PDT001854031.1,U,"? blank source, type clinical (rule: blank=U)"
+V0373,Vibrio parahaemolyticus,China,shrimp,environmental/other,NA,Vp133,PDT000212823.1,A,
+V0374,Streptococcus suis,Canada,Farm,NA,NA,NA,PDT001844276.1,O,"? ""farm"" only, S. suis = swine"
+V0375,Vibrio parahaemolyticus,China,seafood,environmental/other,NA,2020FR49,PDT002193775.1,A,"? ""seafood"" alone treated like ""aquatic products"""
+V0376,Vibrio vulnificus,China,freshwater fish,environmental/other,NA,NA,PDT001811221.1,A,
+V0377,Aeromonas hydrophila,Japan,water,NA,NA,RWCTX13,PDT002795630.1,U,? water only
+V0378,Streptococcus pneumoniae,China,throat,clinical,NA,951708,PDT002940432.1,H,
+V0379,Vibrio parahaemolyticus,USA,oyster homogenized tissue dilution,environmental/other,NA,PNUSAV006755,PDT002689804.1,A,
+V0380,Aeromonas salmonicida,Russia,water,environmental/other,NA,SL0n,PDT002882883.1,U,? water only
+V0381,Vibrio alginolyticus,China,Frozen shrimp,environmental/other,NA,Va7,PDT001443796.2,R,"? frozen = food product, no retail word"
+V0382,Streptococcus agalactiae,Hong Kong,"Freshwater fish flesh, Wet market stall",environmental/other,NA,CUHK_fGBS1093_21,PDT002936192.1,R,? wet market stall
+V0383,Streptococcus pyogenes,USA,sterile site,clinical,NA,907,PDT001620805.1,H,
+V0384,Streptococcus agalactiae,Singapore,Fish part (tail) sold as Asian bighead carp; Muscle,environmental/other,NA,SGEHI2015-22_2,PDT001879345.1,R,"? ""sold as""/market = retail"
+V0385,Streptococcus pneumoniae,United Kingdom,hospital,clinical,NA,GPSC12,PDT002572551.1,H,
+V0386,Streptococcus pyogenes,USA,Not collected,clinical,NA,C240200373,PDT002413054.1,U,"? blank source, type clinical (rule: blank=U)"
+V0387,Vibrio alginolyticus,USA,Bronchial,clinical,NA,PNUSAV006199,PDT002345764.1,H,
+V0388,Edwardsiella piscicida,USA,Brain and Kidney (Ictalurus punctatus x Ictalurus furcatus),environmental/other,NA,OTH-19-VL-NY-MS-0028,PDT001167234.1,A,
+V0389,Vibrio parahaemolyticus,USA,environment,environmental/other,NA,CFSAN001616,PDT000198367.1,U,"? vague, no usable info"
+V0390,Vibrio parahaemolyticus,USA,Marsh seawater,NA,NA,VHT1_MFl,PDT000829810.1,W,
+V0391,Aeromonas hydrophila,Viet Nam,"Kidney, liver",NA,NA,NA,PDT001899046.1,U,"? tissue only, no animal named (rule)"
+V0392,Streptococcus agalactiae,Thailand,fish,NA,NA,NA,PDT001738778.1,A,
+V0393,Vibrio parahaemolyticus,China,shrimp,environmental/other,NA,228,PDT002502998.1,A,
+V0394,Aeromonas hydrophila,China,Water(Aquaculture),NA,NA,HZ23S016,PDT002536606.1,F,
+V0395,Aeromonas hydrophila,China,aquatic products,NA,NA,D_114,PDT002775153.1,A,
+V0396,Vibrio cholerae,Democratic Republic of the Congo,fecal sample,clinical,NA,CTMA_1739,PDT002231008.1,H,"? feces, type clinical"
+V0397,Aeromonas veronii,China,Grass Carp,NA,NA,HU23SC044,PDT002537703.1,A,
+V0398,Vibrio parahaemolyticus,USA,stool,clinical,NA,PNUSAV006188,PDT002376897.1,H,
+V0399,Streptococcus agalactiae,Hong Kong,"Freshwater fish heart, Wet market stall",environmental/other,NA,CUHK_fGBS1099_21,PDT002936189.1,R,? wet market stall
+V0400,Aeromonas salmonicida,China,spleen,NA,NA,JNG,PDT001700019.1,U,"? tissue only, no animal named (rule)"
+V0401,Vibrio parahaemolyticus,China,Environment,clinical,NA,SPVP140009,PDT001333453.1,U,"? vague ""environment"" but type clinical"
+V0402,Aeromonas hydrophila,USA,NA,NA,NA,AHNIH2,PDT000286126.1,U,"? vague, no usable info"
+V0403,Vibrio parahaemolyticus,USA,Oysters,environmental/other,NA,862092F,PDT001904353.1,A,
+V0404,Aeromonas salmonicida,China,aquatic products,NA,NA,D_102,PDT002775567.1,A,
+V0405,Vibrio cholerae,China,Aquatic products,environmental/other,NA,CFSAVC_380,PDT001609071.1,A,
+V0406,Aeromonas veronii,China,Crucian Carp,NA,NA,HZSC23JY025,PDT002537677.1,A,
+V0407,Streptococcus pyogenes,USA,sterile site,clinical,NA,429,PDT001620193.1,H,
+V0408,Vibrio cholerae,United Kingdom,human,clinical,NA,01602582,PDT002558748.1,H,
+V0409,Aeromonas hydrophila,Brazil,blood,clinical,NA,Aer_58,PDT002863095.1,H,
+V0410,Aeromonas veronii,China,aquatic products,NA,NA,D_146,PDT002775534.1,A,
+V0411,Streptococcus agalactiae,Singapore,Sliced fish sold as tuna; Muscle,environmental/other,NA,SGEHI2015-IV89_4,PDT001879374.1,R,"? ""sold as""/market = retail"
+V0412,Aeromonas hydrophila,France,aquarium tank where leeches were housed prior to leech therapy,NA,NA,NA,PDT000583297.1,O,
+V0413,Vibrio parahaemolyticus,China,feces,clinical,NA,VP20046,PDT002814499.1,H,"? feces, type clinical"
+V0414,Aeromonas salmonicida,Canada,sick fish,NA,NA,M16474-11,PDT000505566.2,A,
+V0415,Vibrio parahaemolyticus,China,shrimp pond,environmental/other,NA,NA,PDT001318063.1,F,
+V0416,Aeromonas veronii,China,stool,clinical,NA,CN18A081,PDT002566964.1,H,
+V0417,Vibrio cholerae,India,NA,NA,NA,RIMD 2214384,PDT001299078.1,U,"? vague, no usable info"
+V0418,Aeromonas salmonicida,Chile,Aeromonas salmonicida J223 after thermal Shock,NA,NA,J231,PDT000131268.2,U,"? vague, no usable info"
+V0419,Streptococcus pneumoniae,USA,blood,clinical,NA,LACPHL-SPEC-2025-00052,PDT002610709.1,H,
+V0420,Streptococcus pneumoniae,USA,sterile site,clinical,NA,NA,PDT002193325.1,H,
+V0421,Aeromonas hydrophila,USA,Perirectal swab,clinical,NA,AHNIH1,PDT000139885.1,H,
+V0422,Aeromonas veronii,China,River Prawn,NA,NA,AE23ZT065,PDT002537740.1,A,
+V0423,Streptococcus suis,China,tonsil,clinical,NA,2018WUSS060,PDT001848637.1,H,
+V0424,Vibrio vulnificus,China,marine shellfish,environmental/other,NA,Z-213,PDT002081322.1,A,
+V0425,Edwardsiella ictaluri,USA,"brain, kidney",environmental/other,NA,AQ-24-VL-NY-MS-0022,PDT002822105.1,U,"? tissue only, no animal named (rule)"
+V0426,Vibrio cholerae,Zambia,stool swab,clinical,NA,NA,PDT002565147.1,H,
+V0427,Vibrio parahaemolyticus,China,seafood,NA,NA,NTVP39,PDT002845965.1,A,"? ""seafood"" alone treated like ""aquatic products"""
+V0428,Aeromonas veronii,China,stool,clinical,NA,CN18A369,PDT002566887.1,H,
+V0429,Streptococcus pneumoniae,USA,sterile site,clinical,NA,NA,PDT002191364.1,H,
+V0430,Vibrio cholerae,USA,NA,clinical,NA,PNUSAV000258,PDT000356089.2,U,"? blank source, type clinical (rule: blank=U)"
+V0431,Vibrio parahaemolyticus,China,patient,clinical,NA,VP12182,PDT001334247.1,H,
+V0432,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002229674.1,O,
+V0433,Vibrio vulnificus,USA,oyster,environmental/other,USA:NJ,V22042715,PDT001780752.1,A,
+V0434,Aeromonas veronii,China,stool,clinical,NA,CN18A434,PDT002566909.1,H,
+V0435,Vibrio cholerae,United Kingdom,feces,clinical,NA,25,PDT000636526.1,H,"? feces, type clinical"
+V0436,Streptococcus agalactiae,Kenya,recto-vaginal,clinical,NA,K59710,PDT001812308.1,H,
+V0437,Streptococcus agalactiae,Thailand,fish,NA,NA,NA,PDT001738798.1,A,
+V0438,Streptococcus suis,Canada,Farm,NA,NA,NA,PDT001844202.1,O,"? ""farm"" only, S. suis = swine"
+V0439,Aeromonas veronii,China,bodies,NA,NA,B5,PDT002942989.1,U,"? vague, no usable info"
+V0440,Vibrio parahaemolyticus,USA,Seawater from oyster bed,environmental/other,USA:Rhode Island,RISHL23000017,PDT001821788.1,W,"? ""oyster bed"" seawater, no farm word"
+V0441,Aeromonas hydrophila,USA,patient wound associated with leech therapy,clinical,NA,NA,PDT000583270.1,H,
+V0442,Vibrio parahaemolyticus,China,stool,clinical,NA,HZ17-194,PDT000621162.1,H,
+V0443,Streptococcus agalactiae,USA,sterile site,clinical,NA,NA,PDT001796975.1,H,
+V0444,Aeromonas salmonicida,France,NA,NA,NA,BBCC2887,PDT000975032.2,U,"? vague, no usable info"
+V0445,Aeromonas veronii,China,stool,clinical,NA,CN18A378,PDT002566881.1,H,
+V0446,Vibrio vulnificus,USA,blood,clinical,NA,PNUSAV007100,PDT002899044.1,H,
+V0447,Edwardsiella ictaluri,Japan,kidney,clinical,NA,KB20921,PDT001785243.2,U,"? tissue only, type clinical (rule says U)"
+V0448,Vibrio parahaemolyticus,China,hepatopancreas,NA,NA,B2,PDT001549694.1,A,
+V0449,Streptococcus pneumoniae,USA,sterile site,clinical,NA,NA,PDT001027522.1,H,
+V0450,Aeromonas hydrophila,USA,Tilapia,NA,NA,AL97-91,PDT000145468.1,A,
+V0451,Aeromonas veronii,Greece,Kidney of diseased fish,clinical,NA,NS,PDT000362011.2,A,
+V0452,Vibrio vulnificus,China,sea fish,environmental/other,NA,NA,PDT001811373.3,A,"? species name only, ""marine/sea"" is not ""wild-caught"""
+V0453,Vibrio parahaemolyticus,China,shrimp,NA,NA,VP19HZX-27,PDT002667359.1,A,
+V0454,Aeromonas hydrophila,USA,kidney,environmental/other,NA,AQ-20-VL-WA-NY-0042,PDT001377661.1,U,"? tissue only, no animal named (rule)"
+V0455,Vibrio parahaemolyticus,USA,Marine Oyster,environmental/other,USA:WA,PHLUSAVBR00339,PDT001287747.1,A,
+V0456,Streptococcus suis,China,NA,NA,NA,SZWUSS011,PDT002983092.1,U,"? vague, no usable info"
+V0457,Vibrio parahaemolyticus,Malaysia,Aquaculture pond water,NA,NA,NA4,PDT000278796.1,F,
+V0458,Aeromonas veronii,France,zebrafish larva,NA,NA,NA,PDT001585915.1,A,? lab model fish
+V0459,Aeromonas veronii,Taiwan,plasma,clinical,NA,ANYA 15694,PDT001694115.1,H,
+V0460,Streptococcus agalactiae,Canada,fish farm,NA,NA,14-107,PDT000236789.2,F,
+V0461,Aeromonas veronii,China,aquatic products,NA,NA,D_16,PDT002775518.1,A,
+V0462,Streptococcus agalactiae,Malaysia,Red hybrid tilapia,environmental/other,NA,SG-M1092,PDT001878779.1,A,
+V0463,Aeromonas veronii,China,Grass Carp,NA,NA,JX23SC033,PDT002537661.1,A,
+V0464,Vibrio parahaemolyticus,China,Squid,environmental/other,NA,Vp55,PDT000865054.1,A,
+V0465,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:NJ,V21010052,PDT001232018.1,A,
+V0466,Streptococcus suis,Canada,Farm,NA,NA,NA,PDT001844223.1,O,"? ""farm"" only, S. suis = swine"
+V0467,Vibrio parahaemolyticus,China,food,environmental/other,NA,S2022168,PDT002940088.1,U,"? vague, no usable info"
+V0468,Vibrio cholerae,USA,Shellfish,NA,NA,NA,PDT002594359.1,A,
+V0469,Aeromonas veronii,China,intestines of sick fish,NA,NA,WB12,PDT000560271.2,A,
+V0470,Vibrio parahaemolyticus,China,patient,clinical,NA,VP12070,PDT001333789.1,H,
+V0471,Vibrio parahaemolyticus,China,seafood,NA,NA,NTVP79,PDT002845927.1,A,"? ""seafood"" alone treated like ""aquatic products"""
+V0472,Aeromonas veronii,China,stool,clinical,NA,CN18A256,PDT002566864.1,H,
+V0473,Edwardsiella piscicida,Korea,eel pond water,NA,NA,ETW41,PDT000200718.2,F,
+V0474,Aeromonas veronii,Greece,Kidney of diseased fish,environmental/other,NA,VCK_1,PDT000362009.2,A,
+V0475,Aeromonas veronii,Bangladesh,stool,clinical,NA,602240,PDT002694937.1,H,
+V0476,Streptococcus pyogenes,Japan,NA,clinical,NA,NA,PDT001912614.1,U,"? blank source, type clinical (rule: blank=U)"
+V0477,Aeromonas hydrophila,Japan,water,NA,NA,GR597,PDT002795597.1,U,? water only
+V0478,Aeromonas hydrophila,Viet Nam,Pangasianodon hypophthalmus,NA,NA,NA,PDT002336259.1,A,
+V0479,Edwardsiella ictaluri,USA,Brain and kidney,environmental/other,NA,AQ-22-VL-NY-MS-0028,PDT002325220.1,U,"? tissue only, no animal named (rule)"
+V0480,Aeromonas veronii,USA,kidney of diseased catfish,environmental/other,NA,ML-10-202,PDT001490770.1,A,
+V0481,Vibrio parahaemolyticus,USA,Oyster,environmental/other,NA,PNUSAV007424,PDT002995218.1,A,
+V0482,Aeromonas hydrophila,China,Marsh Shrimp,NA,NA,JX22ZX014,PDT002536619.1,A,
+V0483,Aeromonas veronii,China,Razor Clam,NA,NA,AE23HZZT062,PDT002537794.1,A,
+V0484,Vibrio parahaemolyticus,China,hepatopancreas,NA,NA,A15,PDT001549702.1,A,
+V0485,Vibrio vulnificus,USA,Oyster,environmental/other,NA,PNUSAV007422,PDT002994762.1,A,
+V0486,Vibrio cholerae,Germany,Mussels,environmental/other,NA,16-VB00077,PDT002074366.1,A,
+V0487,Aeromonas veronii,China,aquatic products,NA,NA,D_79,PDT002775483.1,A,
+V0488,Aeromonas hydrophila,China,Marsh Shrimp,NA,NA,NB22ZX05,PDT002536612.1,A,
+V0489,Vibrio cholerae,South Africa,shrimp,environmental/other,NA,YA00224848-VCH,PDT002662931.1,A,
+V0490,Vibrio parahaemolyticus,New Zealand,clinical,clinical,NA,NA,PDT003017327.1,H,"? ""clinical"" only, text vague"
+V0491,Streptococcus agalactiae,Viet Nam,fish,NA,NA,NA,PDT001738774.1,A,
+V0492,Vibrio parahaemolyticus,USA,Oyster,environmental/other,NA,PNUSAV007452,PDT002995302.1,A,
+V0493,Vibrio parahaemolyticus,New Zealand,NA,NA,NA,21ER0825,PDT002158240.1,U,"? vague, no usable info"
+V0494,Aeromonas hydrophila,China,NA,NA,NA,D4,PDT000103212.1,U,"? vague, no usable info"
+V0495,Vibrio cholerae,China,Aquatic products,environmental/other,NA,CFSAVC_451,PDT001609034.1,A,
+V0496,Edwardsiella ictaluri,USA,"brain, kidney",environmental/other,NA,AQ-24-VL-NY-MS-0027,PDT002680119.1,U,"? tissue only, no animal named (rule)"
+V0497,Aeromonas hydrophila,Norway,Retail sushi,NA,NA,A533,PDT001808893.1,R,
+V0498,Vibrio cholerae,USA,pond water,NA,NA,YB4F05,PDT000092073.1,F,
+V0499,Vibrio cholerae,Haiti,"Water, Environmental",NA,NA,2012Env-326,PDT000045061.1,U,? environmental water only
+V0500,Aeromonas salmonicida,Canada,sick fish,NA,NA,2009-144K3,PDT000044592.2,A,
+V0501,Vibrio parahaemolyticus,China,feces,NA,NA,41-1,PDT001618314.1,H,"? feces, type clinical"
+V0502,Vibrio vulnificus,China,blood,clinical,NA,30896,PDT001139198.1,H,
+V0503,Vibrio vulnificus,USA,oyster,environmental/other,USA:NJ,V23017857,PDT002100891.1,A,
+V0504,Aeromonas veronii,India,NA,NA,NA,NA,PDT002999705.1,U,"? vague, no usable info"
+V0505,Vibrio vulnificus,Spain,Sewage,environmental/other,NA,ATCC 51183,PDT000040513.1,O,
+V0506,Streptococcus agalactiae,USA,sterile site,clinical,NA,NA,PDT002214269.1,H,
+V0507,Aeromonas veronii,USA,crop of Hirudo verbana leech from FDA-approved distributor,NA,NA,NA,PDT000583274.1,O,
+V0508,Vibrio parahaemolyticus,USA,salt water,environmental/other,NA,S23-061B,PDT002084908.1,W,
+V0509,Aeromonas veronii,China,catfish,NA,NA,HU23SC045,PDT002537701.1,A,
+V0510,Aeromonas hydrophila,USA,Toilet/hopper water,environmental/other,NA,CAV6620,PDT000870297.2,O,
+V0511,Edwardsiella tarda,China,Asian swamp eel,clinical,NA,ASE201307,PDT000163857.2,A,
+V0512,Vibrio cholerae,Democratic Republic of the Congo,fecal sample,clinical,NA,CTMA_1858,PDT002233168.1,H,"? feces, type clinical"
+V0513,Aeromonas salmonicida,China,Duck meat,NA,NA,AS1,PDT001585335.1,O,
+V0514,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002230067.1,O,
+V0515,Vibrio owensii,Mexico,hepatopancreas,NA,NA,M250108,PDT002076224.2,A,
+V0516,Vibrio cholerae,China,Aquatic products,environmental/other,NA,CFSAVC_029,PDT001609011.1,A,
+V0517,Vibrio parahaemolyticus,China,seawater,environmental/other,NA,XMO1804,PDT000924880.1,W,
+V0518,Aeromonas salmonicida,China,The RAS Atlantic Salmon facility,environmental/other,NA,NA,PDT001160891.1,F,
+V0519,Streptococcus agalactiae,Singapore,Water for holding live freshwater fish,environmental/other,NA,LG08,PDT001879364.1,O,"? holding water, treated like aquarium water"
+V0520,Vibrio alginolyticus,USA,wound,clinical,NA,PNUSAV005409,PDT002827540.1,H,
+V0521,Streptococcus agalactiae,Bangladesh,Nile Tilapia (Oreochromis niloticus),NA,NA,Alim_agalac_1000,PDT001891170.1,A,
+V0522,Vibrio parahaemolyticus,China,food,environmental/other,NA,Vb0826,PDT001668913.1,U,"? vague, no usable info"
+V0523,Aeromonas hydrophila,USA,brain and kidney,environmental/other,NA,AQ-20-VL-NY-MS-0075,PDT001641340.1,U,"? tissue only, no animal named (rule)"
+V0524,Aeromonas veronii,China,aquatic products,NA,NA,D_73,PDT002775487.1,A,
+V0525,Aeromonas hydrophila,Brazil,kidney,NA,NA,Aer_On22M,PDT001097574.1,U,"? tissue only, no animal named (rule)"
+V0526,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002229939.1,O,
+V0527,Vibrio cholerae,China,Aquatic products,environmental/other,NA,CFSAVC_018,PDT001609017.1,A,
+V0528,Aeromonas veronii,China,NA,NA,NA,A17,PDT002626353.1,U,"? vague, no usable info"
+V0529,Vibrio cholerae,India,shrimp,environmental/other,NA,ISF 180-4,PDT002652376.1,A,
+V0530,Vibrio parahaemolyticus,China,seafood,environmental/other,NA,VP53,PDT000951497.1,A,"? ""seafood"" alone treated like ""aquatic products"""
+V0531,Vibrio parahaemolyticus,USA,shrimp homogenized tissue dilution,environmental/other,NA,PNUSAV006745,PDT002689735.1,A,
+V0532,Vibrio vulnificus,China,freshwater fish,environmental/other,NA,NA,PDT001811296.1,A,
+V0533,Aeromonas hydrophila,Japan,Hospital sewage,environmental/other,NA,AS12,PDT001639838.1,O,
+V0534,Aeromonas salmonicida,Canada,gill,environmental/other,NA,AQ-24-VL-ON-ON-0014,PDT002557931.1,A,"? gill alone (examples say A, tissue rule says U)"
+V0535,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,PHLUSAVBR00196,PDT000628140.1,A,
+V0536,Streptococcus agalactiae,Singapore,Whole fish sold as black tilapia; Organs,environmental/other,NA,SGEHI2015-114,PDT001879339.1,R,"? ""sold as""/market = retail"
+V0537,Vibrio parahaemolyticus,China,Freshwater fish,environmental/other,NA,2020FR132,PDT002193714.1,A,
+V0538,Streptococcus pneumoniae,United Kingdom,hospital,clinical,NA,GPSC44,PDT002569355.1,H,
+V0539,Vibrio cholerae,China,Aquatic products,environmental/other,NA,CFSAVC_454,PDT001609219.1,A,
+V0540,Vibrio cholerae,Democratic Republic of the Congo,stool swab,clinical,NA,NA,PDT002565470.1,H,
+V0541,Aeromonas veronii,Bangladesh,stool,clinical,NA,601125,PDT002694944.1,H,
+V0542,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,PHLUSAVBR00022,PDT000323898.1,A,
+V0543,Aeromonas hydrophila,India,NA,NA,NA,NA,PDT003001305.1,U,"? vague, no usable info"
+V0544,Vibrio cholerae,Lebanon,NA,NA,NA,NA,PDT002009664.1,U,"? vague, no usable info"
+V0545,Vibrio vulnificus,Taiwan,bullae,clinical,NA,Z-254,PDT002081283.1,H,
+V0546,Vibrio parahaemolyticus,China,Environment,clinical,NA,SPVP160010,PDT001333999.1,U,"? vague ""environment"" but type clinical"
+V0547,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,WAPHLVBRA00173,PDT000318486.1,A,
+V0548,Streptococcus pyogenes,USA,sterile site,clinical,NA,NA,PDT002206559.1,H,
+V0549,Aeromonas salmonicida,USA,retail store,environmental/other,NA,SFG-46,PDT001486235.1,R,"? retail store, seafood not named"
+V0550,Aeromonas veronii,USA,Gills (Lepomis auritus),environmental/other,NA,AQ-21-VL-NY-FL-0043,PDT002319177.1,A,
+V0551,Vibrio parahaemolyticus,USA,Marine Oyster,environmental/other,USA:WA,PHLUSAVBR00331,PDT001287755.1,A,
+V0552,Aeromonas veronii,Canada,Lake Wilcox,environmental/other,NA,NB-178,PDT002168226.1,W,? named river/lake/fjord = natural water
+V0553,Streptococcus agalactiae,Singapore,Sliced fish sold as tuna; Muscle,environmental/other,NA,SGEHI2015-IV89_3,PDT001879375.1,R,"? ""sold as""/market = retail"
+V0554,Vibrio parahaemolyticus,Korea,Clam in the southern coast of Korea,environmental/other,NA,VP2011082,PDT002655310.1,A,"? clam, coast named but not stated wild"
+V0555,Vibrio vulnificus,China,marine shellfish,environmental/other,NA,Z-115,PDT001815663.1,A,
+V0556,Aeromonas hydrophila,Japan,bile,clinical,NA,FUJ01896,PDT002050217.1,H,"? bile = fluid, type clinical breaks tie"
+V0557,Vibrio cholerae,United Kingdom,other,environmental/other,NA,1689079,PDT001910052.1,U,"? vague, no usable info"
+V0558,Vibrio cholerae,USA,NA,clinical,NA,2015V-1034,PDT001517795.1,U,"? blank source, type clinical (rule: blank=U)"
+V0559,Aeromonas hydrophila,Viet Nam,"Kidney, liver",NA,NA,NA,PDT001899037.1,U,"? tissue only, no animal named (rule)"
+V0560,Aeromonas veronii,China,Crucian Carp,NA,NA,HZSC23JY041,PDT002537673.1,A,
+V0561,Streptococcus suis,Belgium,Farm animal isolate,clinical,NA,NSUI00590,PDT002453724.1,O,"? farm animal, S. suis"
+V0562,Aeromonas hydrophila,United Kingdom,River Don,NA,NA,NA,PDT000522864.1,W,? named river/lake/fjord = natural water
+V0563,Vibrio parahaemolyticus,China,patient,clinical,NA,VP06190,PDT001331664.1,H,
+V0564,Aeromonas hydrophila,Japan,wound,clinical,NA,FUJ01279,PDT002050235.1,H,
+V0565,Aeromonas salmonicida,Germany,wound swab,NA,NA,21-AL00096,PDT002429672.1,H,"? swab, type NA"
+V0566,Aeromonas veronii,Bangladesh,stool,clinical,NA,600360,PDT002694962.1,H,
+V0567,Vibrio parahaemolyticus,China,fish,clinical,NA,B1_1,PDT000526903.1,A,
+V0568,Aeromonas veronii,China,aquatic products,NA,NA,D_77,PDT002775484.1,A,
+V0569,Edwardsiella tarda,Viet Nam,diseased striped catfish,environmental/other,NA,E24.9,PDT003019872.1,A,
+V0570,Aeromonas hydrophila,Viet Nam,Pangasianodon hypophthalmus,NA,NA,NA,PDT002336263.1,A,
+V0571,Aeromonas hydrophila,Canada,moribund fish,NA,NA,AH-1,PDT000138038.1,A,
+V0572,Vibrio cholerae,Germany,Shrimps,environmental/other,NA,16-VB00246,PDT002088932.1,A,
+V0573,Aeromonas veronii,USA,gut of diseased catfish,environmental/other,NA,ALH17-19,PDT001490767.1,A,
+V0574,Streptococcus agalactiae,USA,sterile site,clinical,NA,NA,PDT002224057.1,H,
+V0575,Aeromonas veronii,China,aquatic products,NA,NA,D_132,PDT002775544.1,A,
+V0576,Vibrio cholerae,Australia,Environment,clinical,NA,NA,PDT001229615.1,U,"? vague ""environment"" but type clinical"
+V0577,Streptococcus pyogenes,United Kingdom,throat,clinical,NA,NA,PDT002318862.1,H,
+V0578,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,PHLUSAVBR00192,PDT000628129.1,A,
+V0579,Vibrio parahaemolyticus,China,NA,environmental/other,NA,VP153,PDT000952725.1,U,"? vague, no usable info"
+V0580,Vibrio parahaemolyticus,USA,stool,clinical,NA,PNUSAV005185,PDT002086702.1,H,
+V0581,Vibrio vulnificus,China,sea fish,environmental/other,NA,NA,PDT001811318.1,A,"? species name only, ""marine/sea"" is not ""wild-caught"""
+V0582,Vibrio parahaemolyticus,China,seafood,environmental/other,NA,VP316,PDT000952588.1,A,"? ""seafood"" alone treated like ""aquatic products"""
+V0583,Aeromonas veronii,China,aquatic products,NA,NA,D_165,PDT002775520.1,A,
+V0584,Aeromonas veronii,China,aquatic products,NA,NA,D_111,PDT002775558.1,A,
+V0585,Vibrio vulnificus,China,freshwater fish,environmental/other,NA,NA,PDT001811210.1,A,
+V0586,Vibrio parahaemolyticus,China,shrimp,NA,NA,VP19HZX-44,PDT002667344.1,A,
+V0587,Vibrio parahaemolyticus,China,patient,clinical,NA,VP06024,PDT001331677.1,H,
+V0588,Vibrio parahaemolyticus,China,patient,clinical,NA,VP10256,PDT001332799.1,H,
+V0589,Streptococcus agalactiae,Thailand,fish,NA,NA,NA,PDT001738804.1,A,
+V0590,Aeromonas hydrophila,Viet Nam,"Kidney, liver",NA,NA,NA,PDT001912276.1,U,"? tissue only, no animal named (rule)"
+V0591,Aeromonas veronii,Bangladesh,stool,clinical,NA,602650,PDT002694931.1,H,
+V0592,Aeromonas salmonicida,Peru,fresh water,clinical,NA,JNO-7,PDT001726224.1,W,"? freshwater, no farm word"
+V0593,Streptococcus agalactiae,Malaysia,Red hybrid tilapia,environmental/other,NA,SG-M1090,PDT001878780.1,A,
+V0594,Aeromonas hydrophila,Viet Nam,"Kidney, liver",NA,NA,NA,PDT001899001.1,U,"? tissue only, no animal named (rule)"
+V0595,Vibrio cholerae,Germany,Shrimps,environmental/other,NA,16-VB00247,PDT002085577.1,A,
+V0596,Vibrio alginolyticus,China,sea water,NA,NA,EPGS,PDT000082491.2,W,
+V0597,Aeromonas veronii,China,stool,clinical,NA,CN18A163,PDT002566875.1,H,
+V0598,Streptococcus pyogenes,USA,sterile site,clinical,NA,NA,PDT001630265.1,H,
+V0599,Vibrio cholerae,Germany,food,NA,NA,22-VB00037-2,PDT001913371.1,U,"? vague, no usable info"
+V0600,Aeromonas veronii,China,pork raw meat,NA,NA,12-27LHP10-2,PDT002099028.1,O,
+V0601,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,PHLUSAVBR00018,PDT000350374.1,A,
+V0602,Streptococcus agalactiae,Malaysia,tilapia (Oreochromis sp.),environmental/other,NA,TP545B,PDT001879451.1,A,
+V0603,Aeromonas salmonicida,China,The RAS Atlantic Salmon facility,environmental/other,NA,S121,PDT000223664.2,F,
+V0604,Edwardsiella ictaluri,USA,Brain and kidney (Ictalurus punctatus),environmental/other,NA,AQ-22-VL-NY-MS-0021,PDT002260664.1,A,
+V0605,Vibrio vulnificus,USA,Venous Blood,clinical,NA,PNUSAV007215,PDT002920573.1,H,
+V0606,Vibrio cholerae,Australia,clinical,clinical,NA,NA,PDT001589075.1,H,"? ""clinical"" only, text vague"
+V0607,Streptococcus mutans,Japan,oral cavity,clinical,NA,KSM18,PDT001160115.2,H,
+V0608,Vibrio cholerae,South Africa,shrimp,environmental/other,NA,YA00224846-VCH,PDT002662928.1,A,
+V0609,Streptococcus pneumoniae,Malawi,cerebrospinal fluid,clinical,NA,GPSC2,PDT000512084.2,H,
+V0610,Aeromonas hydrophila,Viet Nam,blood,clinical,NA,NA,PDT001899006.1,H,
+V0611,Aeromonas hydrophila,South Korea,NA,NA,NA,NA,PDT002102217.1,U,"? vague, no usable info"
+V0612,Aeromonas hydrophila,China,stool,clinical,NA,CN18A303,PDT002566760.1,H,
+V0613,Aeromonas salmonicida,China,The RAS Atlantic Salmon facility,environmental/other,NA,NA,PDT001160919.1,F,
+V0614,Vibrio cholerae,Tanzania,NA,NA,NA,NA,PDT002108528.1,U,"? vague, no usable info"
+V0615,Streptococcus agalactiae,Malaysia,tilapia (Oreochromis sp.),environmental/other,NA,TCT979E,PDT001879467.1,A,
+V0616,Vibrio parahaemolyticus,China,fish,clinical,NA,E1_5,PDT000526695.1,A,
+V0617,Vibrio parahaemolyticus,China,shrimp,environmental/other,NA,V120,PDT000866872.1,A,
+V0618,Aeromonas hydrophila,Peru,kidney/liver,clinical,NA,CAPA004,PDT001497922.1,U,"? tissue only, type clinical (rule says U)"
+V0619,Aeromonas veronii,Taiwan,plasma,clinical,NA,ANYA 18263,PDT001694112.1,H,
+V0620,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,WAPHLVBRA00147,PDT000314457.2,A,
+V0621,Vibrio parahaemolyticus,China,Freshwater fish,environmental/other,NA,2020FR208,PDT002193655.1,A,
+V0622,Aeromonas veronii,China,Green Prawn,NA,NA,HU20QX06,PDT002537708.1,A,
+V0623,Aeromonas veronii,Pakistan,stool,clinical,NA,703427,PDT002694893.1,H,
+V0624,Vibrio alginolyticus,Israel,Fish farm,NA,NA,TBV025,PDT002560746.1,F,
+V0625,Vibrio parahaemolyticus,China,fish,clinical,NA,D2_8,PDT000526726.1,A,
+V0626,Aeromonas veronii,USA,crop of Hirudo verbana leech from FDA-approved distributor,NA,NA,NA,PDT000583277.1,O,
+V0627,Aeromonas veronii,United Kingdom,River Don,NA,NA,NA,PDT000523665.2,W,? named river/lake/fjord = natural water
+V0628,Aeromonas salmonicida,USA,kidney,environmental/other,NA,AQ-21-VL-OH-WA-0070,PDT002167968.1,U,"? tissue only, no animal named (rule)"
+V0629,Vibrio vulnificus,China,tissue,clinical,NA,S9,PDT002216033.1,U,"? tissue only, type clinical (rule says U)"
+V0630,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:NJ,210043,PDT000991504.1,A,
+V0631,Vibrio vulnificus,China,sea shrimp,environmental/other,NA,Z-204,PDT002081330.1,A,"? species name only, ""marine/sea"" is not ""wild-caught"""
+V0632,Vibrio cholerae,Russia,patient,clinical,NA,20377,PDT001203017.1,H,
+V0633,Edwardsiella ictaluri,China,brain,clinical,NA,HSY221213B,PDT002275296.1,U,"? tissue only, type clinical (rule says U)"
+V0634,Edwardsiella ictaluri,USA,brain (Ictalurus punctatus x Ictalurus furcatus),environmental/other,NA,AQ-20-VL-NY-MS-0068,PDT001640755.1,A,
+V0635,Edwardsiella piscicida,USA,Brain and kidney,environmental/other,NA,AQ-21-VL-NY-MS-0068,PDT002325605.1,U,"? tissue only, no animal named (rule)"
+V0636,Aeromonas hydrophila,China,Crucian Carp,NA,NA,HZSC23JY02,PDT002536621.1,A,
+V0637,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002230037.1,O,
+V0638,Aeromonas hydrophila,China,aquatic products,NA,NA,D_76,PDT002775132.1,A,
+V0639,Vibrio cholerae,Zambia,stool swab,clinical,NA,NA,PDT002565252.1,H,
+V0640,Aeromonas veronii,Russia,NA,NA,NA,120055,PDT002863117.1,U,"? vague, no usable info"
+V0641,Aeromonas veronii,China,stool,clinical,NA,CN18A190,PDT002566863.1,H,
+V0642,Aeromonas hydrophila,China,liver of intussusception fish,NA,NA,Ah27,PDT001338457.1,A,
+V0643,Streptococcus agalactiae,Thailand,fish,NA,NA,NA,PDT001738796.1,A,
+V0644,Vibrio parahaemolyticus,USA,feces,clinical,NA,NHVP-3,PDT002127316.1,H,"? feces, type clinical"
+V0645,Vibrio cholerae,Philippines,NA,NA,NA,RIMD 2214269,PDT001299172.1,U,"? vague, no usable info"
+V0646,Aeromonas salmonicida,China,fish,environmental/other,NA,AS17,PDT000648403.1,A,
+V0647,Aeromonas hydrophila,Japan,water,NA,NA,RWCTX8,PDT002795625.1,U,? water only
+V0648,Vibrio parahaemolyticus,Spain,oyster,NA,NA,VP160CADSPAIN,PDT001742354.1,A,
+V0649,Streptococcus agalactiae,Malaysia,tilapia (Oreochromis sp.),environmental/other,NA,TCT358K,PDT001879475.1,A,
+V0650,Vibrio cholerae,Bangladesh,NA,NA,NA,NA,PDT002102461.1,U,"? vague, no usable info"
+V0651,Vibrio parahaemolyticus,USA,shrimp,environmental/other,NA,19MO10SH05-V1,PDT000640134.1,A,
+V0652,Vibrio parahaemolyticus,China,Frozen shrimp,environmental/other,NA,Vp486,PDT000865060.1,R,"? frozen = food product, no retail word"
+V0653,Aeromonas salmonicida,China,The RAS Atlantic Salmon facility,environmental/other,NA,NA,PDT001160909.1,F,
+V0654,Aeromonas hydrophila,China,Shang Hai,NA,NA,MaAh001,PDT002050239.1,U,? place name only
+V0655,Aeromonas veronii,China,Water(Aquaculture),NA,NA,HZ23S025,PDT002537694.1,F,
+V0656,Vibrio parahaemolyticus,China,Freshwater fish,environmental/other,NA,2020FR137,PDT002193711.1,A,
+V0657,Vibrio cholerae,China,Aquatic products,environmental/other,NA,CFSAVC_074,PDT001608975.1,A,
+V0658,Vibrio vulnificus,China,sea shrimp,environmental/other,NA,Z-301,PDT002081237.1,A,"? species name only, ""marine/sea"" is not ""wild-caught"""
+V0659,Vibrio parahaemolyticus,China,patient,clinical,NA,VP18104,PDT001334806.1,H,
+V0660,Streptococcus agalactiae,Malaysia,tilapia (Oreochromis sp.),environmental/other,NA,TSK246B,PDT001879443.1,A,
+V0661,Vibrio parahaemolyticus,China,human,clinical,NA,NA,PDT001590412.1,H,
+V0662,Vibrio fluvialis,Bangladesh,stool,clinical,NA,GCCln43,PDT000945108.2,H,
+V0663,Aeromonas veronii,Bangladesh,stool,clinical,NA,604273,PDT002694911.1,H,
+V0664,Aeromonas veronii,Japan,pond water,NA,NA,ARB3,PDT000039340.2,F,
+V0665,Aeromonas hydrophila,Taiwan,plasma,clinical,NA,BOND 19077,PDT001691736.1,H,
+V0666,Vibrio vulnificus,USA,environmental swab,environmental/other,USA:WA,WAPHLVBRA00009,PDT000238974.1,U,"? vague, no usable info"
+V0667,Vibrio harveyi,Japan,NA,NA,NA,823TEZ1,PDT000048094.2,U,"? vague, no usable info"
+V0668,Vibrio vulnificus,USA,Oyster,environmental/other,NA,PNUSAV003694,PDT001717053.1,A,
+V0669,Vibrio parahaemolyticus,China,shrimp,environmental/other,NA,V33,PDT000866836.1,A,
+V0670,Vibrio parahaemolyticus,USA,NA,clinical,NA,PNUSAV007295,PDT002943651.1,U,"? blank source, type clinical (rule: blank=U)"
+V0671,Aeromonas veronii,China,catfish,NA,NA,HZ23BY013,PDT002537698.1,A,
+V0672,Aeromonas veronii,China,catfish,NA,NA,HU23SC046,PDT002537700.1,A,
+V0673,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,PHLUSAVBR00165,PDT000625993.1,A,
+V0674,Aeromonas veronii,China,Crucian Carp,NA,NA,HZSC23JY014,PDT002537683.1,A,
+V0675,Streptococcus pyogenes,USA,sterile site,clinical,NA,633,PDT001626532.1,H,
+V0676,Aeromonas hydrophila,Peru,kidney/liver,clinical,NA,CAPA009,PDT001497921.1,U,"? tissue only, type clinical (rule says U)"
+V0677,Aeromonas hydrophila,China,NA,clinical,NA,K533,PDT001654029.1,U,"? blank source, type clinical (rule: blank=U)"
+V0678,Vibrio cholerae,Kenya,stool,clinical,NA,MLK072,PDT002922974.1,H,
+V0679,Vibrio cholerae,Germany,Black tiger shrimps,environmental/other,NA,17-VB00119,PDT002085583.1,A,
+V0680,Streptococcus pneumoniae,USA,sterile site,clinical,NA,NA,PDT002194113.1,H,
+V0681,Aeromonas hydrophila,China,aquatic products,NA,NA,D_120,PDT002775160.1,A,
+V0682,Vibrio cholerae,Germany,shrimp,environmental/other,Vietnam,17-VB00124,PDT002963325.1,R,"? food_origin foreign, collected in Germany = imported"
+V0683,Vibrio parahaemolyticus,USA,shrimp homogenized tissue dilution,environmental/other,NA,PNUSAV006732,PDT002680171.1,A,
+V0684,Vibrio vulnificus,China,NA,environmental/other,NA,Z-172,PDT001846053.1,U,"? vague, no usable info"
+V0685,Streptococcus suis,China,lung,NA,NA,E1974,PDT002691198.1,U,"? tissue only, no animal named (rule)"
+V0686,Streptococcus pneumoniae,Ireland,human,clinical,NA,NA,PDT002952047.1,H,
+V0687,Vibrio parahaemolyticus,China,fish,clinical,NA,A1_1,PDT000526914.1,A,
+V0688,Vibrio parahaemolyticus,China,Environment,clinical,NA,VP08140,PDT001331817.1,U,"? vague ""environment"" but type clinical"
+V0689,Aeromonas hydrophila,Pakistan,stool,clinical,NA,700698,PDT002694837.1,H,
+V0690,Vibrio parahaemolyticus,USA,Oysters,environmental/other,NA,PNUSAV006106,PDT002325492.1,A,
+V0691,Aeromonas hydrophila,China,stool,clinical,NA,CN18A113,PDT002566776.1,H,
+V0692,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,WAPHLVBRA00121,PDT000312670.2,A,
+V0693,Vibrio parahaemolyticus,USA,stool,clinical,NA,PNUSAV006317,PDT002381010.1,H,
+V0694,Vibrio parahaemolyticus,China,patient,clinical,NA,VP12108,PDT001333661.3,H,
+V0695,Aeromonas veronii,China,Marsh Shrimp,NA,NA,HZ22ZX015,PDT002537699.1,A,
+V0696,Vibrio vulnificus,China,marine shellfish,environmental/other,NA,NA,PDT001811342.1,A,
+V0697,Aeromonas sobria,USA,brain and kidney,environmental/other,NA,AQ-19-VL-NY-MS-0041,PDT001167885.1,U,"? tissue only, no animal named (rule)"
+V0698,Aeromonas hydrophila,Viet Nam,"Kidney, liver",NA,NA,NA,PDT001899008.1,U,"? tissue only, no animal named (rule)"
+V0699,Edwardsiella tarda,China,liver,NA,NA,GDYR5,PDT002783302.1,U,"? tissue only, no animal named (rule)"
+V0700,Vibrio alginolyticus,China,fish,environmental/other,NA,VA78,PDT001047763.2,A,
+V0701,Vibrio parahaemolyticus,Germany,shrimp,environmental/other,Ecuador,17-VB00093,PDT002963287.1,R,"? food_origin foreign, collected in Germany = imported"
+V0702,Vibrio parahaemolyticus,China,food,environmental/other,NA,S20241020,PDT002940280.1,U,"? vague, no usable info"
+V0703,Streptococcus pneumoniae,United Kingdom,hospital,clinical,NA,GPSC49,PDT002579605.1,H,
+V0704,Vibrio parahaemolyticus,China,Frozen Shrimp,environmental/other,NA,V177,PDT000866848.1,R,"? frozen = food product, no retail word"
+V0705,Streptococcus pneumoniae,Gambia,NP swab,clinical,NA,GPSC274,PDT000507687.2,H,? NP = nasopharyngeal
+V0706,Vibrio parahaemolyticus,Cuba,raw shrimp,environmental/other,NA,ISF-221-5,PDT001400579.1,R,"? ""raw"" food sample, no retail word"
+V0707,Aeromonas hydrophila,China,Marsh Shrimp,NA,NA,JX21ZX05,PDT002536620.1,A,
+V0708,Vibrio parahaemolyticus,USA,Marine Oyster,environmental/other,USA:WA,PHLUSAVBR00304,PDT001287806.1,A,
+V0709,Streptococcus pneumoniae,USA,sterile site,clinical,NA,NA,PDT001027043.1,H,
+V0710,Vibrio parahaemolyticus,China,patient,clinical,NA,VP12061,PDT001332674.1,H,
+V0711,Streptococcus pyogenes,USA,sterile site,clinical,NA,NA,PDT001619133.1,H,
+V0712,Vibrio cholerae,Bangladesh,NA,NA,NA,NA,PDT002108683.1,U,"? vague, no usable info"
+V0713,Aeromonas veronii,India,NA,NA,NA,NA,PDT003001145.1,U,"? vague, no usable info"
+V0714,Streptococcus agalactiae,Singapore,Water for holding live freshwater fish,environmental/other,NA,LG12,PDT001879360.1,O,"? holding water, treated like aquarium water"
+V0715,Streptococcus agalactiae,United Kingdom,NA,NA,NA,NA,PDT002621733.1,U,"? vague, no usable info"
+V0716,Aeromonas veronii,China,Marsh Shrimp,NA,NA,JX22ZX09,PDT002537667.1,A,
+V0717,Vibrio cholerae,Cameroon,stool swab,clinical,NA,NA,PDT002564950.1,H,
+V0718,Aeromonas salmonicida,USA,Kidney and spleen,environmental/other,NA,AQ-21-VL-OH-WA-0071,PDT002167967.1,U,"? tissue only, no animal named (rule)"
+V0719,Aeromonas veronii,China,Marsh Shrimp,NA,NA,NB22ZX03,PDT002537660.1,A,
+V0720,Vibrio cholerae,Germany,Black tiger shrimps,environmental/other,NA,17-VB00089,PDT002085582.1,A,
+V0721,Vibrio cholerae,USA,pond water,NA,NA,YB4G05,PDT000092089.1,F,
+V0722,Vibrio parahaemolyticus,USA,Oyster,environmental/other,NA,PNUSAV002810,PDT001306719.1,A,
+V0723,Aeromonas salmonicida,Norway,fish,NA,NA,7-Bac151-92,PDT002122867.1,A,
+V0724,Aeromonas veronii,Australia,feces,clinical,NA,A9,PDT001232222.1,H,"? feces, type clinical"
+V0725,Vibrio parahaemolyticus,China,patient,clinical,NA,VP10281,PDT001332721.1,H,
+V0726,Aeromonas veronii,Brazil,kidney,NA,NA,Pi 23.1 MC,PDT001100033.2,U,"? tissue only, no animal named (rule)"
+V0727,Aeromonas veronii,India,NA,NA,NA,NA,PDT003001123.1,U,"? vague, no usable info"
+V0728,Streptococcus suis,Myanmar,Pig farm,clinical,NA,NA,PDT002229518.1,O,
+V0729,Streptococcus agalactiae,Singapore,Water for holding live freshwater fish,environmental/other,NA,LG10,PDT001879358.1,O,"? holding water, treated like aquarium water"
+V0730,Aeromonas hydrophila,Brazil,kidney,NA,NA,On9M,PDT001010164.1,U,"? tissue only, no animal named (rule)"
+V0731,Vibrio vulnificus,China,environmental,environmental/other,NA,Vv23,PDT000982315.1,U,"? vague, no usable info"
+V0732,Vibrio cholerae,Bangladesh,stool,clinical,NA,105Vc07,PDT002758950.1,H,
+V0733,Streptococcus agalactiae,Hong Kong,"Freshwater fish spleen, Wet market stall",environmental/other,NA,CUHK_fGBS1098_21,PDT002936191.1,R,? wet market stall
+V0734,Vibrio parahaemolyticus,USA,oyster,environmental/other,USA:WA,WAPHLVBRA00028,PDT000278619.2,A,
+V0735,Aeromonas hydrophila,Viet Nam,liver,NA,NA,NA,PDT001899014.1,U,"? tissue only, no animal named (rule)"
+V0736,Vibrio parahaemolyticus,China,shrimp,environmental/other,NA,Vp407,PDT000867330.1,A,
+V0737,Vibrio cholerae,Australia,human,clinical,NA,AUSMDU00094083,PDT002144346.1,H,
+V0738,Aeromonas hydrophila,Japan,gill,NA,NA,RF13,PDT002795619.1,A,"? gill alone (examples say A, tissue rule says U)"
+V0739,Aeromonas salmonicida,China,The RAS Atlantic Salmon facility,environmental/other,NA,NA,PDT001160902.1,F,
+V0740,Aeromonas hydrophila,Japan,gill,NA,NA,RF24,PDT002795624.1,A,"? gill alone (examples say A, tissue rule says U)"

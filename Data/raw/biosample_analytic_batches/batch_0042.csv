@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN28101339,Vibrio alginolyticus,2020-06,USA,shrimp,missing,PNUSAV002759,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:25:20.290,2022-05-05T00:00:00.000
+SAMN28101338,Vibrio alginolyticus,2020-01,Ecuador,shrimp,missing,PNUSAV002790,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:25:19.940,2022-05-05T00:00:00.000
+SAMN28101337,Vibrio alginolyticus,2019-11,Argentina,shrimp,missing,PNUSAV002784,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:25:19.560,2022-05-05T00:00:00.000
+SAMN28767340,Vibrio alginolyticus,2015,Mexico,raw shrimp,NA,ISF-189-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.416,2022-08-24T00:00:00.000
+SAMN28767339,Vibrio alginolyticus,2015,Mexico,raw shrimp,NA,ISF-189-4,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.403,2022-08-24T00:00:00.000
+SAMN28767325,Vibrio alginolyticus,2012,Bangladesh,raw shrimp,NA,ISF-94-4,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.220,2022-08-24T00:00:00.000
+SAMN28767317,Vibrio alginolyticus,2012,India,raw shrimp,NA,ISF-74-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.130,2022-08-24T00:00:00.000
+SAMN28767313,Vibrio alginolyticus,2011,USA,raw shrimp,NA,ISF-61-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.086,2022-08-24T00:00:00.000
+SAMN28767301,Vibrio alginolyticus,2010,Thailand,raw shrimp,NA,ISF-38-2,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:03.960,2022-08-24T00:00:00.000
+SAMN28767294,Vibrio alginolyticus,2009,Viet Nam,raw shrimp,NA,ISF-10-3,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:03.886,2022-08-24T00:00:00.000
+SAMN28161896,Vibrio alginolyticus,2014,China: Henan,Stale fish,NA,Va34,not applicable,China CDC,PRJNA836558,2022-05-09T12:25:04.203,2022-05-09T00:00:00.000
+SAMN28161895,Vibrio alginolyticus,2014,China: Henan,Fresh fish,NA,Va33,not applicable,China CDC,PRJNA836558,2022-05-09T12:25:04.190,2022-05-09T00:00:00.000
+SAMN28161894,Vibrio alginolyticus,2014,China: Henan,Stale sea fish,NA,Va32,not applicable,China CDC,PRJNA836558,2022-05-09T12:25:04.176,2022-05-09T00:00:00.000
+SAMN28161892,Vibrio alginolyticus,2014,China: Henan,Fresh fish,NA,Va24,not applicable,China CDC,PRJNA836558,2022-05-09T12:25:04.146,2022-05-09T00:00:00.000
+SAMN28161891,Vibrio alginolyticus,2014,China: Henan,Stale sea fish,NA,Va23,not applicable,China CDC,PRJNA836558,2022-05-09T12:25:04.133,2022-05-09T00:00:00.000
+SAMN27297342,Vibrio alginolyticus,2021,USA:MO,shrimp,NA,21MO12SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2022-04-04T17:26:04.953,2022-04-04T00:00:00.000
+SAMN19918906,Vibrio alginolyticus,2021,USA:MO,shrimp,NA,21MO05SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-06-28T14:43:14.257,2021-06-28T00:00:00.000
+SAMN18298711,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA128,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.537,2021-04-30T00:50:41.533
+SAMN18298709,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA126,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.513,2021-04-30T00:50:41.503
+SAMN18298708,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA125,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.500,2021-04-30T00:50:41.503
+SAMN18298707,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA124,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.490,2021-04-30T00:50:41.487
+SAMN18298705,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA120,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.447,2021-04-30T00:50:41.470
+SAMN18298701,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA114,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.400,2021-04-30T00:50:41.440
+SAMN18298700,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA112,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.387,2021-04-30T00:50:41.423
+SAMN18298699,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA110,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.373,2021-04-30T00:50:41.423
+SAMN18298698,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA108,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.363,2021-04-30T00:50:41.410
+SAMN18298697,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA105,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.350,2021-04-30T00:50:41.410
+SAMN18298696,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA104,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.337,2021-04-30T00:50:39.770
+SAMN18298695,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA103,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.323,2021-04-30T00:50:39.753
+SAMN18298694,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA98,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.310,2021-04-30T00:50:39.737
+SAMN18298693,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA92,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.300,2021-04-30T00:50:39.737
+SAMN18298692,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA89,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.283,2021-04-30T00:50:39.720
+SAMN18298690,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA81,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.257,2021-04-30T00:50:39.707
+SAMN18298689,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA80,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.240,2021-04-30T00:50:39.690
+SAMN18298688,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA78,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.227,2021-04-30T00:50:39.690
+SAMN18298685,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA36,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.180,2021-04-30T00:50:39.660
+SAMN18298684,Vibrio alginolyticus,2014,China:Hubei,shrimp,NA,VA35,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.167,2021-04-30T00:50:39.660
+SAMN18298683,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA34,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.150,2021-04-30T00:50:39.643
+SAMN18298682,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA31,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.117,2021-04-30T00:50:39.627
+SAMN18298681,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA28,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.103,2021-04-30T00:50:39.627
+SAMN18298680,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA26,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.087,2021-04-30T00:50:39.613
+SAMN18298679,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA24,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.073,2021-04-30T00:50:39.613
+SAMN18298678,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA22,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.050,2021-04-30T00:50:39.597
+SAMN18298677,Vibrio alginolyticus,2014,China:Hubei,shrimp,NA,VA20,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.037,2021-04-30T00:50:39.580
+SAMN18298676,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA18,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.023,2021-04-30T00:50:39.580
+SAMN18298675,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA17,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.007,2021-04-30T00:50:39.567
+SAMN18298674,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA15,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:06.927,2021-04-30T00:50:39.567
+SAMN18298673,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA14,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:06.917,2021-04-30T00:50:39.550
+SAMN18298672,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA11,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:06.900,2021-04-30T00:50:39.550
+SAMN18298671,Vibrio alginolyticus,2014,China:Hubei,fish,NA,VA9,30.35 N 114.19 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:06.837,2021-04-30T00:50:39.533

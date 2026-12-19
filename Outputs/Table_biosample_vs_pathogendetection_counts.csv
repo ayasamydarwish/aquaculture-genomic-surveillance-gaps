@@ -1,0 +1,15 @@
+country,iso3,biosample_all,biosample_fish,pd_d2_isolates,pd_d2_aquaculture
+Bangladesh,BGD,26132,56,135,3
+Brazil,BRA,1980,140,127,3
+Chile,CHL,205,32,36,2
+China,CHN,26995,3064,9668,1309
+Egypt,EGY,134,1,NA,NA
+Indonesia,IDN,392,49,11,10
+India,IND,6108,362,609,29
+South Korea,KOR,837,61,98,6
+Mexico,MEX,1170,114,85,24
+Nigeria,NGA,221,0,29,0
+Norway,NOR,270,43,27,7
+Philippines,PHL,455,30,16,7
+Thailand,THA,2193,228,302,69
+Vietnam,VNM,2159,314,338,38

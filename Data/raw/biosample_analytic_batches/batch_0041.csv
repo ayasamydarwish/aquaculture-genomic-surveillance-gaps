@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN26631324,Vibrio metschnikovii,2019,USA:CO,Tilapia (TI),NA,20CO01TI02,not collected,National Antimicrobial Resistance Monitoring System,PRJNA590891,2022-03-12T14:16:03.590,2022-03-12T00:00:00.000
+SAMN26631323,Vibrio metschnikovii,2019,USA:GA,SHRIMP (SH),NA,19GA03SH07,not collected,National Antimicrobial Resistance Monitoring System,PRJNA590891,2022-03-12T14:16:03.576,2022-03-12T00:00:00.000
+SAMN26198771,Vibrio metschnikovii,2019,USA:KS,SHRIMP (SH),NA,19KS04SH03,not collected,FDA-CVM,PRJNA590891,2022-02-23T13:47:09.896,2022-03-29T00:00:00.000
+SAMN30879602,Vibrio metschnikovii,2019-09,Argentina,shrimp,missing,PNUSAV002780,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-09-15T21:31:06.770,2022-09-15T00:00:00.000
+SAMN30879600,Vibrio metschnikovii,2019-09,Thailand,shrimp,missing,PNUSAV002786,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-09-15T21:31:05.770,2022-09-15T00:00:00.000
+SAMN30879599,Vibrio metschnikovii,2020-05,Saudi Arabia,shrimp,missing,PNUSAV002779,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-09-15T21:31:05.440,2022-09-15T00:00:00.000
+SAMN30879598,Vibrio metschnikovii,2019-10,USA,shrimp,missing,PNUSAV002788,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-09-15T21:31:05.110,2022-09-15T00:00:00.000
+SAMN28101340,Vibrio fluvialis,2019-12,Thailand,shrimp,missing,PNUSAV002778,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2022-05-05T11:25:20.693,2022-05-05T00:00:00.000
+SAMN39832058,Vibrio mimicus,1998,Brazil: Para,fish,NA,VM532,NA,Oswaldo Cruz Institute,PRJNA1073530,2024-02-05T13:33:03.913,2024-02-05T00:00:00.000
+SAMN38736038,Vibrio fluvialis,2022-09,Germany,Aquaculture,Prawn,22-VB00250-44,NA,German Federal Institute for Risk Assessment,PRJNA1050406,2023-12-09T02:45:07.417,2023-12-09T00:00:00.000
+SAMN38672683,Vibrio metschnikovii,2023-11,USA:MO,shrimp,NA,23MO10SH01-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-12-05T15:41:04.987,2023-12-05T00:00:00.000
+SAMN36294848,Vibrio metoecus,2023-05-08,USA,zebrafish,Zebrafish,ZF102,34.271167 N 91.924831 W,NCTR/FDA,PRJNA991495,2023-07-05T10:46:04.783,2023-08-02T12:40:27.923
+SAMN33900911,Vibrio metschnikovii,2022,USA:MO,shrimp,NA,22MO11SH01-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-03-24T11:26:06.113,2023-03-24T00:00:00.000
+SAMN32519781,Vibrio metschnikovii,2022,USA:MO,shrimp,NA,22MO10SH01-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2022-12-31T12:31:05.083,2022-12-31T00:00:00.000
+SAMN10711988,Vibrio mimicus,2018,USA:WA,frozen tilapia,NA,CFSAN090163,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:56:17.063,2019-01-07T00:00:00.000
+SAMN10711973,Vibrio mimicus,2018,USA:WA,fresh water tilapia tank,NA,CFSAN090136,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:56:10.920,2019-01-07T00:00:00.000
+SAMN10711955,Vibrio mimicus,2018,USA:WA,fresh water tilapia tank,NA,CFSAN090166,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:46:30.860,2019-01-07T00:00:00.000
+SAMN10711921,Vibrio mimicus,2018,USA:WA,fresh water tilapia tank,NA,CFSAN090194,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:46:14.273,2019-01-07T00:00:00.000
+SAMN10711905,Vibrio mimicus,2018,USA:WA,tilapia,NA,CFSAN090200,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:46:05.150,2019-01-07T00:00:00.000
+SAMN18298736,Vibrio alginolyticus,2014,China:Guangxi,fish,NA,VA197,24.18 N 109.45 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.830,2021-04-30T00:50:43.410
+SAMN18298733,Vibrio alginolyticus,2014,China:Sichuan,fish,NA,VA181,30.37 N 104.06 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.793,2021-04-30T00:50:43.380
+SAMN18298732,Vibrio alginolyticus,2014,China:Sichuan,fish,NA,VA177,30.37 N 104.06 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.783,2021-04-30T00:50:43.363
+SAMN18298731,Vibrio alginolyticus,2014,China:Sichuan,fish,NA,VA174,30.37 N 104.06 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.770,2021-04-30T00:50:43.363
+SAMN18298730,Vibrio alginolyticus,2014,China:Sichuan,fish,NA,VA172,30.37 N 104.06 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.760,2021-04-30T00:50:43.347
+SAMN18298729,Vibrio alginolyticus,2014,China:Sichuan,fish,NA,VA171,30.37 N 104.06 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.747,2021-04-30T00:50:43.347
+SAMN18298728,Vibrio alginolyticus,2014,China:Sichuan,fish,NA,VA170,30.37 N 104.06 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.737,2021-04-30T00:50:41.690
+SAMN18298727,Vibrio alginolyticus,2014,China:Sichuan,fish,NA,VA169,30.37 N 104.06 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.723,2021-04-30T00:50:41.673
+SAMN18298726,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA161,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.713,2021-04-30T00:50:41.660
+SAMN18298725,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA159,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.700,2021-04-30T00:50:41.660
+SAMN18298724,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA154,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.690,2021-04-30T00:50:41.643
+SAMN18298723,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA150,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.677,2021-04-30T00:50:41.643
+SAMN18298722,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA146,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.667,2021-04-30T00:50:41.627
+SAMN18298721,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA144,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.653,2021-04-30T00:50:41.627
+SAMN18298720,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA142,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.643,2021-04-30T00:50:41.613
+SAMN18298719,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA141,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.630,2021-04-30T00:50:41.597
+SAMN18298718,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA136,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.617,2021-04-30T00:50:41.597
+SAMN18298717,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA135,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.607,2021-04-30T00:50:41.580
+SAMN18298716,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA134,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.597,2021-04-30T00:50:41.567
+SAMN18298713,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA131,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.560,2021-04-30T00:50:41.550
+SAMN18298712,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA129,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.547,2021-04-30T00:50:41.533
+SAMN18298710,Vibrio alginolyticus,2014,China:Shandong,fish,NA,VA127,36.05 N 117.00 E,Beijing Institute of Microbiology and Epidemiology,PRJNA714277,2021-03-14T01:12:07.527,2021-04-30T00:50:41.520
+SAMN12668395,Vibrio alginolyticus,2016-06,"USA: Oregon, Netarts Bay",Shellfish hatchery tank,NA,062916C,NA,Oregon State University,PRJNA563078,2019-08-30T18:43:05.480,2020-05-20T00:00:00.000
+SAMN12668392,Vibrio alginolyticus,2016-08,"USA: Oregon, Netarts Bay",Shellfish Hatchery,NA,081416A,NA,Oregon State University,PRJNA563078,2019-08-30T18:43:05.430,2020-05-20T00:00:00.000
+SAMN15829766,Vibrio alginolyticus,2016-09-26,China: Shenzhen,shrimp,NA,Vb1833,22 N 114 E,City University of Hong Kong,,2020-08-17T00:59:09.426,2020-08-17T00:00:00.000
+SAMN10233604,Vibrio mimicus,2017-10,China: Anshan,fish,NA,VM14,40.28 N 123.28 E,Dalian Ocean University,PRJNA496566,2018-10-12T04:14:05.100,2019-10-01T00:00:00.000
+SAMN14524720,Vibrio alginolyticus,2016-08-22,China:Shenzhen,shrimp,NA,Vb1636,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.760,2020-04-02T00:00:00.000
+SAMN03488027,Vibrio metoecus,2009-09-01,"USA: Oyster Pond, MA",pond water,NA,YB9D03,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:25.083,2015-09-01T00:51:26.050
+SAMN03488026,Vibrio metoecus,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB5B06,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:24.990,2015-09-01T00:51:26.007
+SAMN03488025,Vibrio metoecus,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB5B04,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:24.867,2015-09-01T00:51:25.973
+SAMN03488024,Vibrio metoecus,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB4D01,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:24.750,2015-09-01T00:51:25.940

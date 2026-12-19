@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN52853347,Vibrio cholerae,2023,Germany,shrimp,NA,23-VB01212,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.513,2025-10-21T00:00:00.000
+SAMN52853346,Vibrio cholerae,2023,Germany,shrimp,NA,23-VB00980,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.500,2025-10-21T00:00:00.000
+SAMN52853344,Vibrio cholerae,2023,Germany,shrimp,NA,23-VB00832,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.483,2025-10-21T00:00:00.000
+SAMN52853342,Vibrio cholerae,2023,Germany,shrimp,NA,23-VB00644,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.453,2025-10-21T00:00:00.000
+SAMN52853338,Vibrio cholerae,2022,Germany,shrimp,NA,22-VB00238,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.403,2025-10-21T00:00:00.000
+SAMN52853337,Vibrio cholerae,2022,Germany,shrimp,NA,22-VB00112,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.393,2025-10-21T00:00:00.000
+SAMN52853333,Vibrio cholerae,2020,Germany,shrimp,NA,20-VB00004,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.333,2025-10-21T00:00:00.000
+SAMN52853326,Vibrio cholerae,2018,Germany,shrimp,NA,18-VB00641,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.246,2025-10-21T00:00:00.000
+SAMN52853323,Vibrio cholerae,2018,Germany,shrimp,NA,18-VB00062,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.206,2025-10-21T00:00:00.000
+SAMN52853309,Vibrio cholerae,2017,Germany,shrimp,NA,17-VB00352,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.040,2025-10-21T00:00:00.000
+SAMN52853290,Vibrio cholerae,2017,Germany,shrimp,NA,17-VB00124,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.810,2025-10-21T00:00:00.000
+SAMN52853277,Vibrio cholerae,2017,Germany,shrimp,NA,17-VB00089,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.640,2025-10-21T00:00:00.000
+SAMN47817186,Vibrio cholerae,2023,Canada,fish,Homo sapiens,PNCV000130,missing,Public Health Agency of Canada,PRJNA1230206,2025-04-07T14:25:05.100,2025-04-07T00:00:00.000
+SAMN47300438,Vibrio cholerae,2017,Canada,fish,missing,PNCV000008,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-11T10:06:04.363,2025-03-11T00:00:00.000
+SAMN47202289,Vibrio cholerae,2020,India,shrimp,NA,ISF-406-7,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.163,2025-03-03T00:00:00.000
+SAMN47202288,Vibrio cholerae,2020,India,shrimp,NA,ISF-406-2,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.153,2025-03-03T00:00:00.000
+SAMN47202287,Vibrio cholerae,2019,India,shrimp,NA,ISF-360-1,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.143,2025-03-03T00:00:00.000
+SAMN47202286,Vibrio cholerae,2019,Ecuador,shrimp,NA,ISF-347-2,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.133,2025-03-03T00:00:00.000
+SAMN47202285,Vibrio cholerae,2019,India,shrimp,NA,ISF-346-5,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.123,2025-03-03T00:00:00.000
+SAMN47202284,Vibrio cholerae,2019,Bangladesh,shrimp,NA,ISF-331-2B,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.113,2025-03-03T00:00:00.000
+SAMN47202283,Vibrio cholerae,2016,India,shrimp,NA,ISF-237-3,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.103,2025-03-03T00:00:00.000
+SAMN47202282,Vibrio cholerae,2016,Thailand,shrimp,NA,ISF-208-6,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.093,2025-03-03T00:00:00.000
+SAMN47202281,Vibrio cholerae,2015,India,shrimp,NA,ISF-191-9,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.083,2025-03-03T00:00:00.000
+SAMN47202280,Vibrio cholerae,2015,India,shrimp,NA,ISF-191-11,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.073,2025-03-03T00:00:00.000
+SAMN47202279,Vibrio cholerae,2014,India,shrimp,NA,ISF 180-4,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.060,2025-03-03T00:00:00.000
+SAMN47202278,Vibrio cholerae,2014,India,shrimp,NA,ISF 170-3,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.050,2025-03-03T00:00:00.000
+SAMN47202277,Vibrio cholerae,2014,India,shrimp,NA,ISF 168-6,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.040,2025-03-03T00:00:00.000
+SAMN47202276,Vibrio cholerae,2014,India,shrimp,NA,ISF 168-5,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.030,2025-03-03T00:00:00.000
+SAMN47202275,Vibrio cholerae,2014,India,shrimp,NA,ISF 168-11,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.020,2025-03-03T00:00:00.000
+SAMN47202274,Vibrio cholerae,2014,India,shrimp,NA,ISF 168-10,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T15:10:05.006,2025-03-03T00:00:00.000
+SAMN47200130,Vibrio cholerae,2020,South Africa,shrimp,NA,YA00224848-VCH,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T11:10:04.273,2025-03-03T00:00:00.000
+SAMN47200129,Vibrio cholerae,2020,South Africa,shrimp,NA,YA00224846-VCH,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T11:10:04.263,2025-03-03T00:00:00.000
+SAMN47200128,Vibrio cholerae,2020,South Africa,shrimp,NA,YA00222092-VCH,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T11:10:04.253,2025-03-03T00:00:00.000
+SAMN47200127,Vibrio cholerae,2020,South Africa,shrimp,NA,YA00222091-VCH,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T11:10:04.243,2025-03-03T00:00:00.000
+SAMN47200126,Vibrio cholerae,2020,South Africa,shrimp,NA,YA00222090-VCH,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T11:10:04.236,2025-03-03T00:00:00.000
+SAMN47200125,Vibrio cholerae,2020,South Africa,shrimp,NA,YA00222089-VCH,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T11:10:04.226,2025-03-03T00:00:00.000
+SAMN47200124,Vibrio cholerae,2020,South Africa,shrimp,NA,YA00222088-VCH,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T11:10:04.216,2025-03-03T00:00:00.000
+SAMN47200121,Vibrio cholerae,2019,South Africa,shrimp,NA,YA00155149-VCH,missing,Public Health Agency of Canada,PRJNA1230206,2025-03-03T11:10:04.186,2025-03-03T00:00:00.000
+SAMN26198548,Vibrio cholerae,2019,USA:MO,SHRIMP (SH),NA,19MO03SH03-1,not collected,FDA-CVM,PRJNA590891,2022-02-23T13:47:06.480,2022-03-29T00:00:00.000
+SAMN46944551,Vibrio cholerae,2025-02,USA:MA,shrimp,missing,25MA02SH01-V2,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA800017,2025-02-21T14:46:09.676,2025-02-21T00:00:00.000
+SAMN50432006,Vibrio cholerae,2021-04-20,Malaysia,Cooked Prawns,NA,AUSMDU00060186,NA,RMIT University,PRJNA1300975,2025-08-03T17:36:04.680,2025-08-03T00:00:00.000
+SAMN43457733,Vibrio cholerae,2019-09-30,United Kingdom: Norfolk,Prawns,NA,VB18PR-0261-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.253,2025-03-03T00:50:34.717
+SAMN43457721,Vibrio cholerae,2019-08-05,United Kingdom: Norfolk,Prawns,NA,VB18PR-0247-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.133,2025-03-03T00:50:34.610
+SAMN43457720,Vibrio cholerae,2019-07-22,United Kingdom: Norfolk,Prawns,NA,VB18PR-0243-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.123,2025-03-03T00:50:34.600
+SAMN43457710,Vibrio cholerae,2019-06-10,United Kingdom: Norfolk,Prawns,NA,VB18PR-0228-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:04.027,2025-03-03T00:50:28.947
+SAMN43457705,Vibrio cholerae,2019-04-29,United Kingdom: Norfolk,Prawns,NA,VB18PR-0215-1,NA,Quadram Institute Bioscience,PRJNA1155317,2024-09-02T06:23:03.977,2025-03-03T00:50:28.903
+SAMN40178738,Vibrio cholerae,2001-10-15,USA:California,Shellfish,Mytilus sp.,NA,36.80 N 121.79 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.767,2024-07-29T00:00:00.000
+SAMN40178737,Vibrio cholerae,2001-10-15,USA:California,Shellfish,Mytilus sp.,NA,36.80 N 121.79 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.757,2024-07-29T00:00:00.000
+SAMN40178729,Vibrio cholerae,2002-02-26,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.667,2024-07-29T00:00:00.000
+SAMN40178725,Vibrio cholerae,2002-02-26,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.627,2024-07-29T00:00:00.000

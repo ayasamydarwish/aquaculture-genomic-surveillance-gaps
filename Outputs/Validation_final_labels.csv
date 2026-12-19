@@ -1,0 +1,741 @@
+record_id,tax_group,stratum,strict_hit,candidate_hit,informative,weight,organism_group,isolation_source,food_origin,code_Aya,code_Shimaa,consensus_core,source_core,consensus_extended,source_extended
+V0001,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,freshwater fish,NA,A,A,A,agreement,A,agreement
+V0002,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Whole fish sold as black tilapia; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0003,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio alginolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0004,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio harveyi,farm,NA,F,F,F,override:FARM_ALONE_AQUATIC_TAXON,F,override:FARM_ALONE_AQUATIC_TAXON
+V0005,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster homogenized tissue dilution,NA,A,A,A,agreement,A,agreement
+V0006,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0007,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,human,NA,H,H,H,agreement,H,agreement
+V0008,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Oysters,NA,A,A,A,agreement,A,agreement
+V0009,Streptococcus,A,TRUE,TRUE,TRUE,5,Streptococcus agalactiae,Sliced fish sold as salmon; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0010,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio metschnikovii,shrimp,NA,A,A,A,agreement,A,agreement
+V0011,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0012,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0013,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0014,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:NJ,A,A,A,agreement,A,agreement
+V0015,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,sterile site,NA,H,H,H,agreement,H,agreement
+V0016,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,plasma,NA,H,H,H,agreement,H,agreement
+V0017,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,wastewater,NA,O,O,O,agreement,O,agreement
+V0018,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,shellfish,NA,A,A,A,agreement,A,agreement
+V0019,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,clinical,NA,H,H,H,agreement,H,agreement
+V0020,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,bile,NA,H,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0021,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas salmonicida,Infected tissue,NA,U,U,U,agreement,U,agreement
+V0022,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Green Prawn,NA,A,A,A,agreement,A,agreement
+V0023,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Fish part (slab) sold as snakehead-toman; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0024,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Marsh Shrimp,NA,A,A,A,agreement,A,agreement
+V0025,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0026,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella piscicida,kidney,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0027,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,"Kidney, liver",NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0028,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,Oyster,NA,A,A,A,agreement,A,agreement
+V0029,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,Yellow Croaker,NA,A,A,A,agreement,A,agreement
+V0030,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Marine Oyster,USA:WA,A,A,A,agreement,A,agreement
+V0031,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio alginolyticus,seawater,NA,W,W,W,agreement,W,agreement
+V0032,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,Environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0033,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,organic kale,NA,O,O,O,agreement,O,agreement
+V0034,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio alginolyticus,Imported/domestic retail Oyster,NA,R,R,R,agreement,R,agreement
+V0035,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,fecal sample,NA,H,H,H,agreement,H,agreement
+V0036,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Oyster Pond,NA,F,F,F,agreement,F,agreement
+V0037,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,fish,NA,A,A,A,agreement,A,agreement
+V0038,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,catfish,NA,A,A,A,agreement,A,agreement
+V0039,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0040,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0041,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,spleen,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0042,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,fecal sample,NA,H,H,H,agreement,H,agreement
+V0043,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,eye/heart/kidney,NA,U,U,U,agreement,U,agreement
+V0044,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,sterile site,NA,H,H,H,agreement,H,agreement
+V0045,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,Oyster,NA,A,A,A,agreement,A,agreement
+V0046,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Shrimp (Surface),NA,A,A,A,agreement,A,agreement
+V0047,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0048,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Water(Aquaculture),NA,F,F,F,agreement,F,agreement
+V0049,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0050,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,sea shrimp,NA,A,A,A,agreement,A,agreement
+V0051,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0052,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool swab,NA,H,H,H,agreement,H,agreement
+V0053,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,blood,NA,H,H,H,agreement,H,agreement
+V0054,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,cultured from catfish,NA,A,A,A,agreement,A,agreement
+V0055,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,sterile site,NA,H,H,H,agreement,H,agreement
+V0056,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio parahaemolyticus,hepatopancreas; aquaculture farm,NA,F,F,F,agreement,F,agreement
+V0057,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,sea fish,NA,A,A,A,agreement,A,agreement
+V0058,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,abalone,NA,A,A,A,agreement,A,agreement
+V0059,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,China:Shenzhen,NA,U,U,U,agreement,U,agreement
+V0060,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,"Kidney, liver",NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0061,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,Kidney of diseased fish,NA,A,A,A,agreement,A,agreement
+V0062,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0063,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0064,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,shrimp,NA,A,A,A,agreement,A,agreement
+V0065,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,fish,NA,A,A,A,agreement,A,agreement
+V0066,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0067,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas salmonicida,NA,NA,U,U,U,agreement,U,agreement
+V0068,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,Prawns,NA,A,A,A,agreement,A,agreement
+V0069,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0070,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Crucian Carp,NA,A,A,A,agreement,A,agreement
+V0071,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,blood,NA,H,H,H,agreement,H,agreement
+V0072,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,fecal sample,NA,H,H,H,agreement,H,agreement
+V0073,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,nasopharynx,NA,H,H,H,agreement,H,agreement
+V0074,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas sobria,gills,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS
+V0075,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,oyster,USA:NJ,A,A,A,agreement,A,agreement
+V0076,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio harveyi,squirrelfish gut,NA,A,A,A,agreement,A,agreement
+V0077,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio alginolyticus,Oyster,NA,A,A,A,agreement,A,agreement
+V0078,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas salmonicida,NA,NA,U,U,U,agreement,U,agreement
+V0079,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool,NA,H,H,H,agreement,H,agreement
+V0080,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella ictaluri,Brain and kidney (Ictalurus punctatus),NA,A,A,A,agreement,A,agreement
+V0081,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio alginolyticus,Kiel Fjord,NA,W,W,W,agreement,W,agreement
+V0082,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,"liver, kidney, spleen, gills, and intestines",NA,A,A,A,agreement,A,agreement
+V0083,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,clinic,NA,H,H,H,agreement,H,agreement
+V0084,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,stool sample,NA,H,H,H,agreement,H,agreement
+V0085,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,clinical,NA,H,H,H,agreement,H,agreement
+V0086,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,blood,NA,H,H,H,agreement,H,agreement
+V0087,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0088,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0089,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0090,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,Oysters,NA,A,A,A,agreement,A,agreement
+V0091,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0092,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,River Prawn,NA,A,A,A,agreement,A,agreement
+V0093,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,oyster,USA:NJ,A,A,A,agreement,A,agreement
+V0094,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool swab,NA,H,H,H,agreement,H,agreement
+V0095,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,patient,NA,H,H,H,agreement,H,agreement
+V0096,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,catfish,NA,A,A,A,agreement,A,agreement
+V0097,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,kidney of diseased catfish,NA,A,A,A,agreement,A,agreement
+V0098,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,sterile site,NA,H,H,H,agreement,H,agreement
+V0099,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,Environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0100,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Edwardsiella tarda,liver,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0101,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,Environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0102,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,abalone,NA,A,A,A,agreement,A,agreement
+V0103,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,raw shrimp,NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0104,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,NA,A,A,A,agreement,A,agreement
+V0105,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool,NA,H,H,H,agreement,H,agreement
+V0106,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,Not Provided,Bangladesh,U,U,U,agreement,U,agreement
+V0107,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio alginolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0108,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,sterile site,NA,H,H,H,agreement,H,agreement
+V0109,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,pork raw meat,NA,O,O,O,agreement,O,agreement
+V0110,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0111,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool swab,NA,H,H,H,agreement,H,agreement
+V0112,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,food,NA,U,O,N,non-target disagreement,N,non-target disagreement
+V0113,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,catfish,NA,A,A,A,agreement,A,agreement
+V0114,Streptococcus,D,FALSE,FALSE,FALSE,2159.6,Streptococcus pyogenes,NA,NA,U,U,U,agreement,U,agreement
+V0115,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,abalone,NA,A,A,A,agreement,A,agreement
+V0116,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,clinical,NA,H,H,H,agreement,H,agreement
+V0117,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Edwardsiella piscicida,brain,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0118,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,sterile site,NA,H,H,H,agreement,H,agreement
+V0119,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,blood,NA,H,H,H,agreement,H,agreement
+V0120,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0121,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio diabolicus,vibriosis episode,NA,U,U,U,agreement,U,agreement
+V0122,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,clinical,NA,H,H,H,agreement,H,agreement
+V0123,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,China:Shenzhen,NA,U,U,U,agreement,U,agreement
+V0124,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0125,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,seafood,NA,A,R,R,override:SEAFOOD_ALONE,R,override:SEAFOOD_ALONE
+V0126,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Green Prawn,NA,A,A,A,agreement,A,agreement
+V0127,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,sterile site,NA,H,H,H,agreement,H,agreement
+V0128,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool,NA,H,H,H,agreement,H,agreement
+V0129,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,spleen of prussian carp,NA,A,A,A,agreement,A,agreement
+V0130,Streptococcus,D,FALSE,FALSE,FALSE,2159.6,Streptococcus suis,NA,NA,U,U,U,agreement,U,agreement
+V0131,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0132,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Oyster Pond,NA,F,F,F,agreement,F,agreement
+V0133,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,Sauces,NA,O,O,O,agreement,O,agreement
+V0134,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Edwardsiella piscicida,NA,NA,U,U,U,agreement,U,agreement
+V0135,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,NA,A,A,A,agreement,A,agreement
+V0136,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0137,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,stool,NA,H,H,H,agreement,H,agreement
+V0138,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0139,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Marsh Shrimp,NA,A,A,A,agreement,A,agreement
+V0140,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,shellfish,NA,A,A,A,agreement,A,agreement
+V0141,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Blackfish,NA,A,A,A,agreement,A,agreement
+V0142,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,fish,NA,A,A,A,agreement,A,agreement
+V0143,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0144,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,gill,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS
+V0145,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Crucian Carp,NA,A,A,A,agreement,A,agreement
+V0146,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0147,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio mimicus,tilapia,NA,A,A,A,agreement,A,agreement
+V0148,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,whole table shrimp,NA,A,R,R,override:TABLE_SHRIMP,R,override:TABLE_SHRIMP
+V0149,Streptococcus,A,TRUE,TRUE,TRUE,5,Streptococcus agalactiae,Whole fish sold as mackerel tuna; Surface swab,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0150,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,The RAS Atlantic Salmon facility,NA,F,F,F,override:RAS_FACILITY,F,override:RAS_FACILITY
+V0151,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,pig farm,NA,O,O,O,agreement,O,agreement
+V0152,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0153,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,Imported/domestic retail mollusks (unspecified),NA,R,R,R,agreement,R,agreement
+V0154,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0155,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Edwardsiella tarda,diseased striped catfish,NA,A,A,A,agreement,A,agreement
+V0156,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas hydrophila,NA,NA,U,U,U,agreement,U,agreement
+V0157,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,crop of Hirudo verbana leech from FDA-approved distributor,NA,O,O,O,agreement,O,agreement
+V0158,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Whole fish sold as Asian bighead carp; Surface swab,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0159,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Whole fish sold as red tilapia; Organs,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0160,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0161,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0162,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0163,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,diseased catfish,NA,A,A,A,agreement,A,agreement
+V0164,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,Raw sewage,NA,O,O,O,agreement,O,agreement
+V0165,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas salmonicida,NA,NA,U,U,U,agreement,U,agreement
+V0166,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio alginolyticus,seawater,NA,W,W,W,agreement,W,agreement
+V0167,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0168,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,freshwater shellfish,NA,A,A,A,agreement,A,agreement
+V0169,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,kidney,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0170,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Water(Aquaculture),NA,F,F,F,agreement,F,agreement
+V0171,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Oyster,NA,A,A,A,agreement,A,agreement
+V0172,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,Black tiger shrimps,NA,A,A,A,agreement,A,agreement
+V0173,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,Marine Oyster,USA:WA,A,A,A,agreement,A,agreement
+V0174,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0175,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,Clam (Internal),NA,A,A,A,agreement,A,agreement
+V0176,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0177,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,clinical,NA,H,H,H,agreement,H,agreement
+V0178,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,gill,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS
+V0179,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,Not Provided,USA,U,U,U,agreement,U,agreement
+V0180,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,laboratory,NA,U,U,U,agreement,U,agreement
+V0181,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,hospital,NA,H,H,H,agreement,H,agreement
+V0182,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella ictaluri,kidney,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0183,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,blood,NA,H,H,H,agreement,H,agreement
+V0184,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,throat swab,NA,H,H,H,agreement,H,agreement
+V0185,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,NA,NA,U,U,U,agreement,U,agreement
+V0186,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio vulnificus,marine shellfish,NA,A,A,A,agreement,A,agreement
+V0187,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Water(Aquaculture),NA,F,F,F,agreement,F,agreement
+V0188,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,kidney,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0189,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,raw shrimp,NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0190,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Edwardsiella tarda,diseased striped catfish,NA,A,A,A,agreement,A,agreement
+V0191,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0192,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Oyster,NA,A,A,A,agreement,A,agreement
+V0193,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,stool,NA,H,H,H,agreement,H,agreement
+V0194,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Crucian Carp,NA,A,A,A,agreement,A,agreement
+V0195,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio fluvialis,Seawater from oyster bed,USA:Rhode Island,W,W,W,agreement,W,agreement
+V0196,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,Sewer,NA,O,O,O,agreement,O,agreement
+V0197,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio metschnikovii,Migratory birds,NA,O,O,O,agreement,O,agreement
+V0198,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0199,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,The RAS Atlantic Salmon facility,NA,F,F,F,override:RAS_FACILITY,F,override:RAS_FACILITY
+V0200,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,pharynx,NA,H,H,H,agreement,H,agreement
+V0201,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,gill,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS
+V0202,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool,NA,H,H,H,agreement,H,agreement
+V0203,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0204,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Sliced fish sold as tai [tilapia]3; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0205,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,NA,NA,U,U,U,agreement,U,agreement
+V0206,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,Pangasianodon hypophthalmus,NA,A,A,A,agreement,A,agreement
+V0207,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,clinical,NA,H,H,H,agreement,H,agreement
+V0208,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus agalactiae,sterile site,NA,H,H,H,agreement,H,agreement
+V0209,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,Environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0210,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,digestive tract,NA,U,U,U,agreement,U,agreement
+V0211,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0212,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,nasopharyngeal,NA,H,H,H,agreement,H,agreement
+V0213,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,hospital,NA,H,H,H,agreement,H,agreement
+V0214,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,Digestive tract,NA,U,U,U,agreement,U,agreement
+V0215,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,human,NA,H,H,H,agreement,H,agreement
+V0216,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,blood,NA,H,H,H,agreement,H,agreement
+V0217,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Fish part (slab) sold as snakehead-toman; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0218,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Marine Oyster,USA:WA,A,A,A,agreement,A,agreement
+V0219,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,crop of Hirudo verbana leech from FDA-approved distributor,NA,O,O,O,agreement,O,agreement
+V0220,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0221,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0222,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:NJ,A,A,A,agreement,A,agreement
+V0223,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,sterile site,NA,H,H,H,agreement,H,agreement
+V0224,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,NP,NA,H,U,N,non-target disagreement,N,non-target disagreement
+V0225,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio alginolyticus,seawater,NA,W,W,W,agreement,W,agreement
+V0226,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,kidney,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0227,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,Oyster,NA,A,A,A,agreement,A,agreement
+V0228,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Crucian Carp,NA,A,A,A,agreement,A,agreement
+V0229,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,spleen,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0230,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,blood,NA,H,H,H,agreement,H,agreement
+V0231,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0232,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,spleen,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0233,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Oyster Pond,NA,F,F,F,agreement,F,agreement
+V0234,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,blood,NA,H,H,H,agreement,H,agreement
+V0235,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0236,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0237,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas salmonicida,NA,NA,U,U,U,agreement,U,agreement
+V0238,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Raw Oyster,NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0239,Streptococcus,D,FALSE,FALSE,FALSE,2159.6,Streptococcus pyogenes,NA,NA,U,U,U,agreement,U,agreement
+V0240,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,kidney,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0241,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,environmental,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0242,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,CSF,NA,H,H,H,agreement,H,agreement
+V0243,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,freshwater,NA,W,W,W,agreement,W,agreement
+V0244,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0245,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0246,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,"Food, Prawns",NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0247,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,tissue,NA,U,U,U,agreement,U,agreement
+V0248,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Green Prawn,NA,A,A,A,agreement,A,agreement
+V0249,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Aquatic products,NA,A,A,A,agreement,A,agreement
+V0250,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio parahaemolyticus,shrimp pond,NA,F,F,F,agreement,F,agreement
+V0251,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio parahaemolyticus,hepatopancreas; aquaculture farm,NA,F,F,F,agreement,F,agreement
+V0252,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,fish,NA,A,A,A,agreement,A,agreement
+V0253,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0254,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool,NA,H,H,H,agreement,H,agreement
+V0255,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,Poultry food,NA,O,O,O,agreement,O,agreement
+V0256,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0257,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Edwardsiella ictaluri,Organ (Brain),NA,U,U,U,agreement,U,agreement
+V0258,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,CSF & Blood,NA,H,H,H,agreement,H,agreement
+V0259,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0260,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0261,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0262,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,"Kidney, liver",NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0263,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,not collected,NA,U,U,U,agreement,U,agreement
+V0264,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus iniae,fish,NA,A,A,A,agreement,A,agreement
+V0265,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,fish,NA,A,A,A,agreement,A,agreement
+V0266,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0267,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0268,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,"Water/River, Aquatic Animal, Water",NA,W,W,W,agreement,W,agreement
+V0269,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,Environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0270,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,sea fish,NA,A,A,A,agreement,A,agreement
+V0271,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas salmonicida,liver,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0272,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,NA,NA,U,U,U,agreement,U,agreement
+V0273,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella ictaluri,brain (Ictalurus punctatus x Ictalurus furcatus),NA,A,A,A,agreement,A,agreement
+V0274,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,hospital,NA,H,H,H,agreement,H,agreement
+V0275,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio alginolyticus,raw shrimp,NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0276,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Edwardsiella ictaluri,NA,NA,U,U,U,agreement,U,agreement
+V0277,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0278,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,"liver, kidney, spleen, gills, and intestines",NA,A,A,A,agreement,A,agreement
+V0279,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool,NA,H,H,H,agreement,H,agreement
+V0280,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,seafood,NA,A,R,R,override:SEAFOOD_ALONE,R,override:SEAFOOD_ALONE
+V0281,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,Environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0282,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0283,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Aquatic products,NA,A,A,A,agreement,A,agreement
+V0284,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,rectal swab,NA,H,H,H,agreement,H,agreement
+V0285,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,throat,NA,H,H,H,agreement,H,agreement
+V0286,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,Lobster,NA,A,A,A,agreement,A,agreement
+V0287,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,sterile site,NA,H,H,H,agreement,H,agreement
+V0288,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas salmonicida,kidneys from trout at fish farm,NA,F,F,F,agreement,F,agreement
+V0289,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Diseased Nile tilapia,NA,A,A,A,agreement,A,agreement
+V0290,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,live shrimp bait,Not Provided,A,A,A,agreement,A,agreement
+V0291,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Oyster,NA,A,A,A,agreement,A,agreement
+V0292,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,"Human, Stool",NA,H,H,H,agreement,H,agreement
+V0293,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,blood,NA,H,H,H,agreement,H,agreement
+V0294,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0295,Streptococcus,D,FALSE,FALSE,FALSE,2159.6,Streptococcus pneumoniae,NA,NA,U,U,U,agreement,U,agreement
+V0296,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio parahaemolyticus,shrimp pond,NA,F,F,F,agreement,F,agreement
+V0297,Streptococcus,D,FALSE,FALSE,FALSE,2159.6,Streptococcus pyogenes,Not collected,NA,U,U,U,agreement,U,agreement
+V0298,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas hydrophila,Grass carp farm,NA,F,F,F,agreement,F,agreement
+V0299,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,Avian,NA,O,O,O,agreement,O,agreement
+V0300,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0301,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,stool,NA,H,H,H,agreement,H,agreement
+V0302,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,Shellfish,NA,A,A,A,agreement,A,agreement
+V0303,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio alginolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0304,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Farm,NA,O,F,O,override:FARM_ALONE_OTHER,O,override:FARM_ALONE_OTHER
+V0305,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Water(Aquaculture),NA,F,F,F,agreement,F,agreement
+V0306,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Aquatic products,NA,A,A,A,agreement,A,agreement
+V0307,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,oyster,USA:NJ,A,A,A,agreement,A,agreement
+V0308,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0309,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas salmonicida,fish,NA,A,A,A,agreement,A,agreement
+V0310,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool,NA,H,H,H,agreement,H,agreement
+V0311,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0312,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Crucian Carp,NA,A,A,A,agreement,A,agreement
+V0313,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,sea shrimp,NA,A,A,A,agreement,A,agreement
+V0314,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0315,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,clinical,NA,H,H,H,agreement,H,agreement
+V0316,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas hydrophila,NA,NA,U,U,U,agreement,U,agreement
+V0317,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Raw oyster tissue enriched in Alkaline Peptone Water,NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0318,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0319,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,hepatopancreas,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS
+V0320,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,NA,NA,U,U,U,agreement,U,agreement
+V0321,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Blue Point Oysters,USA,A,A,A,agreement,A,agreement
+V0322,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio metschnikovii,shrimp,NA,A,A,A,agreement,A,agreement
+V0323,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,single cell,NA,U,U,U,agreement,U,agreement
+V0324,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,diseased silver carp,NA,A,A,A,agreement,A,agreement
+V0325,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Raw oyster tissue enriched in Alkaline Peptone Water,NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0326,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,human,NA,H,H,H,agreement,H,agreement
+V0327,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,feces,NA,H,H,H,agreement,H,agreement
+V0328,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,Kidney of diseased fish,NA,A,A,A,agreement,A,agreement
+V0329,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0330,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,Large Yellow Croaker,NA,A,A,A,agreement,A,agreement
+V0331,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,catfish,NA,A,A,A,agreement,A,agreement
+V0332,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,aquaculture sediment of freshwater fish,NA,F,F,F,agreement,F,agreement
+V0333,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Oyster,NA,A,A,A,agreement,A,agreement
+V0334,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0335,Streptococcus,A,TRUE,TRUE,TRUE,5,Streptococcus agalactiae,Sliced fish sold as salmon; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0336,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,oyster,USA:NJ,A,A,A,agreement,A,agreement
+V0337,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio vulnificus,marine shellfish,NA,A,A,A,agreement,A,agreement
+V0338,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,wound,NA,H,H,H,agreement,H,agreement
+V0339,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,Razor Clam,NA,A,A,A,agreement,A,agreement
+V0340,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,stool,NA,H,H,H,agreement,H,agreement
+V0341,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio vulnificus,marine shellfish,NA,A,A,A,agreement,A,agreement
+V0342,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,NA,NA,U,U,U,agreement,U,agreement
+V0343,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,NP,NA,H,U,N,non-target disagreement,N,non-target disagreement
+V0344,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,fish,NA,A,A,A,agreement,A,agreement
+V0345,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,wound,NA,H,H,H,agreement,H,agreement
+V0346,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,freshwater,NA,W,W,W,agreement,W,agreement
+V0347,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,blood,NA,H,H,H,agreement,H,agreement
+V0348,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0349,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,human,NA,H,H,H,agreement,H,agreement
+V0350,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio owensii,mucus,NA,U,U,U,agreement,U,agreement
+V0351,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus agalactiae,sterile site,NA,H,H,H,agreement,H,agreement
+V0352,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0353,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Edwardsiella ictaluri,NA,NA,U,U,U,agreement,U,agreement
+V0354,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp homogenized tissue dilution,NA,A,A,A,agreement,A,agreement
+V0355,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,Shellfish,NA,A,A,A,agreement,A,agreement
+V0356,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas salmonicida,sick fish,NA,A,A,A,agreement,A,agreement
+V0357,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0358,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Whole fish sold as black tilapia; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0359,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,clinical,NA,H,H,H,agreement,H,agreement
+V0360,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Edwardsiella ictaluri,Brain and kidney (channel catfish),NA,A,A,A,agreement,A,agreement
+V0361,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus agalactiae,sterile site,NA,H,H,H,agreement,H,agreement
+V0362,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Fish part (head) sold as Asian bighead carp; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0363,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio alginolyticus,NA,NA,U,U,U,agreement,U,agreement
+V0364,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas salmonicida,fish,NA,A,A,A,agreement,A,agreement
+V0365,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Green Prawn,NA,A,A,A,agreement,A,agreement
+V0366,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Marine Oyster,USA:WA,A,A,A,agreement,A,agreement
+V0367,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,Not Provided,USA,U,U,U,agreement,U,agreement
+V0368,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Farm,NA,O,F,O,override:FARM_ALONE_OTHER,O,override:FARM_ALONE_OTHER
+V0369,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,NA,NA,U,U,U,agreement,U,agreement
+V0370,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas salmonicida,fish,NA,A,A,A,agreement,A,agreement
+V0371,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Arctic surf clams,NA,A,A,A,agreement,A,agreement
+V0372,Streptococcus,D,FALSE,FALSE,FALSE,2159.6,Streptococcus pyogenes,not collected,NA,U,U,U,agreement,U,agreement
+V0373,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0374,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Farm,NA,O,F,O,override:FARM_ALONE_OTHER,O,override:FARM_ALONE_OTHER
+V0375,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,seafood,NA,A,R,R,override:SEAFOOD_ALONE,R,override:SEAFOOD_ALONE
+V0376,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,freshwater fish,NA,A,A,A,agreement,A,agreement
+V0377,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,water,NA,U,U,U,agreement,U,agreement
+V0378,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,throat,NA,H,H,H,agreement,H,agreement
+V0379,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster homogenized tissue dilution,NA,A,A,A,agreement,A,agreement
+V0380,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas salmonicida,water,NA,U,U,U,agreement,U,agreement
+V0381,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio alginolyticus,Frozen shrimp,NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0382,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,"Freshwater fish flesh, Wet market stall",NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0383,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,sterile site,NA,H,H,H,agreement,H,agreement
+V0384,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Fish part (tail) sold as Asian bighead carp; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0385,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,hospital,NA,H,H,H,agreement,H,agreement
+V0386,Streptococcus,D,FALSE,FALSE,FALSE,2159.6,Streptococcus pyogenes,Not collected,NA,U,U,U,agreement,U,agreement
+V0387,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio alginolyticus,Bronchial,NA,H,H,H,agreement,H,agreement
+V0388,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella piscicida,Brain and Kidney (Ictalurus punctatus x Ictalurus furcatus),NA,A,A,A,agreement,A,agreement
+V0389,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0390,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Marsh seawater,NA,W,W,W,agreement,W,agreement
+V0391,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,"Kidney, liver",NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0392,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,fish,NA,A,A,A,agreement,A,agreement
+V0393,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0394,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Water(Aquaculture),NA,F,F,F,agreement,F,agreement
+V0395,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,aquatic products,NA,A,A,A,agreement,A,agreement
+V0396,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,fecal sample,NA,H,H,H,agreement,H,agreement
+V0397,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Grass Carp,NA,A,A,A,agreement,A,agreement
+V0398,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,stool,NA,H,H,H,agreement,H,agreement
+V0399,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,"Freshwater fish heart, Wet market stall",NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0400,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,spleen,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0401,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,Environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0402,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas hydrophila,NA,NA,U,U,U,agreement,U,agreement
+V0403,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Oysters,NA,A,A,A,agreement,A,agreement
+V0404,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,aquatic products,NA,A,A,A,agreement,A,agreement
+V0405,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Aquatic products,NA,A,A,A,agreement,A,agreement
+V0406,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Crucian Carp,NA,A,A,A,agreement,A,agreement
+V0407,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,sterile site,NA,H,H,H,agreement,H,agreement
+V0408,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,human,NA,H,H,H,agreement,H,agreement
+V0409,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,blood,NA,H,H,H,agreement,H,agreement
+V0410,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0411,Streptococcus,A,TRUE,TRUE,TRUE,5,Streptococcus agalactiae,Sliced fish sold as tuna; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0412,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,aquarium tank where leeches were housed prior to leech therapy,NA,O,O,O,agreement,O,agreement
+V0413,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,feces,NA,H,H,H,agreement,H,agreement
+V0414,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas salmonicida,sick fish,NA,A,A,A,agreement,A,agreement
+V0415,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio parahaemolyticus,shrimp pond,NA,F,F,F,agreement,F,agreement
+V0416,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0417,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0418,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,Aeromonas salmonicida J223 after thermal Shock,NA,U,U,U,agreement,U,agreement
+V0419,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,blood,NA,H,H,H,agreement,H,agreement
+V0420,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,sterile site,NA,H,H,H,agreement,H,agreement
+V0421,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,Perirectal swab,NA,H,H,H,agreement,H,agreement
+V0422,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,River Prawn,NA,A,A,A,agreement,A,agreement
+V0423,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus suis,tonsil,NA,H,H,H,agreement,H,agreement
+V0424,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio vulnificus,marine shellfish,NA,A,A,A,agreement,A,agreement
+V0425,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella ictaluri,"brain, kidney",NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0426,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool swab,NA,H,H,H,agreement,H,agreement
+V0427,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,seafood,NA,A,R,R,override:SEAFOOD_ALONE,R,override:SEAFOOD_ALONE
+V0428,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0429,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,sterile site,NA,H,H,H,agreement,H,agreement
+V0430,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0431,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0432,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0433,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,oyster,USA:NJ,A,A,A,agreement,A,agreement
+V0434,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0435,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,feces,NA,H,H,H,agreement,H,agreement
+V0436,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus agalactiae,recto-vaginal,NA,H,H,H,agreement,H,agreement
+V0437,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,fish,NA,A,A,A,agreement,A,agreement
+V0438,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Farm,NA,O,F,O,override:FARM_ALONE_OTHER,O,override:FARM_ALONE_OTHER
+V0439,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,bodies,NA,U,U,U,agreement,U,agreement
+V0440,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Seawater from oyster bed,USA:Rhode Island,W,W,W,agreement,W,agreement
+V0441,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,patient wound associated with leech therapy,NA,H,H,H,agreement,H,agreement
+V0442,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,stool,NA,H,H,H,agreement,H,agreement
+V0443,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus agalactiae,sterile site,NA,H,H,H,agreement,H,agreement
+V0444,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas salmonicida,NA,NA,U,U,U,agreement,U,agreement
+V0445,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0446,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,blood,NA,H,H,H,agreement,H,agreement
+V0447,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella ictaluri,kidney,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0448,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,hepatopancreas,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS
+V0449,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,sterile site,NA,H,H,H,agreement,H,agreement
+V0450,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Tilapia,NA,A,A,A,agreement,A,agreement
+V0451,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,Kidney of diseased fish,NA,A,A,A,agreement,A,agreement
+V0452,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,sea fish,NA,A,A,A,agreement,A,agreement
+V0453,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0454,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,kidney,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0455,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Marine Oyster,USA:WA,A,A,A,agreement,A,agreement
+V0456,Streptococcus,D,FALSE,FALSE,FALSE,2159.6,Streptococcus suis,NA,NA,U,U,U,agreement,U,agreement
+V0457,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio parahaemolyticus,Aquaculture pond water,NA,F,F,F,agreement,F,agreement
+V0458,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,zebrafish larva,NA,A,A,A,agreement,A,agreement
+V0459,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,plasma,NA,H,H,H,agreement,H,agreement
+V0460,Streptococcus,A,TRUE,TRUE,TRUE,5,Streptococcus agalactiae,fish farm,NA,F,F,F,agreement,F,agreement
+V0461,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0462,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Red hybrid tilapia,NA,A,A,A,agreement,A,agreement
+V0463,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Grass Carp,NA,A,A,A,agreement,A,agreement
+V0464,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Squid,NA,A,A,A,agreement,A,agreement
+V0465,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:NJ,A,A,A,agreement,A,agreement
+V0466,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Farm,NA,O,F,O,override:FARM_ALONE_OTHER,O,override:FARM_ALONE_OTHER
+V0467,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,food,NA,U,O,N,non-target disagreement,N,non-target disagreement
+V0468,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,Shellfish,NA,A,A,A,agreement,A,agreement
+V0469,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,intestines of sick fish,NA,A,A,A,agreement,A,agreement
+V0470,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0471,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,seafood,NA,A,R,R,override:SEAFOOD_ALONE,R,override:SEAFOOD_ALONE
+V0472,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0473,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Edwardsiella piscicida,eel pond water,NA,F,F,F,agreement,F,agreement
+V0474,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,Kidney of diseased fish,NA,A,A,A,agreement,A,agreement
+V0475,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0476,Streptococcus,D,FALSE,FALSE,FALSE,2159.6,Streptococcus pyogenes,NA,NA,U,U,U,agreement,U,agreement
+V0477,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,water,NA,U,U,U,agreement,U,agreement
+V0478,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,Pangasianodon hypophthalmus,NA,A,A,A,agreement,A,agreement
+V0479,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella ictaluri,Brain and kidney,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0480,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,kidney of diseased catfish,NA,A,A,A,agreement,A,agreement
+V0481,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Oyster,NA,A,A,A,agreement,A,agreement
+V0482,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Marsh Shrimp,NA,A,A,A,agreement,A,agreement
+V0483,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,Razor Clam,NA,A,A,A,agreement,A,agreement
+V0484,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,hepatopancreas,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS
+V0485,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,Oyster,NA,A,A,A,agreement,A,agreement
+V0486,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Mussels,NA,A,A,A,agreement,A,agreement
+V0487,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0488,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Marsh Shrimp,NA,A,A,A,agreement,A,agreement
+V0489,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,shrimp,NA,A,A,A,agreement,A,agreement
+V0490,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,clinical,NA,H,H,H,agreement,H,agreement
+V0491,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,fish,NA,A,A,A,agreement,A,agreement
+V0492,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Oyster,NA,A,A,A,agreement,A,agreement
+V0493,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,NA,NA,U,U,U,agreement,U,agreement
+V0494,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas hydrophila,NA,NA,U,U,U,agreement,U,agreement
+V0495,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Aquatic products,NA,A,A,A,agreement,A,agreement
+V0496,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella ictaluri,"brain, kidney",NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0497,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,Retail sushi,NA,R,R,R,agreement,R,agreement
+V0498,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio cholerae,pond water,NA,F,F,F,agreement,F,agreement
+V0499,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,"Water, Environmental",NA,U,U,U,agreement,U,agreement
+V0500,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas salmonicida,sick fish,NA,A,A,A,agreement,A,agreement
+V0501,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,feces,NA,H,U,N,non-target disagreement,N,non-target disagreement
+V0502,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,blood,NA,H,H,H,agreement,H,agreement
+V0503,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,oyster,USA:NJ,A,A,A,agreement,A,agreement
+V0504,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas veronii,NA,NA,U,U,U,agreement,U,agreement
+V0505,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,Sewage,NA,O,O,O,agreement,O,agreement
+V0506,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus agalactiae,sterile site,NA,H,H,H,agreement,H,agreement
+V0507,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,crop of Hirudo verbana leech from FDA-approved distributor,NA,O,O,O,agreement,O,agreement
+V0508,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,salt water,NA,W,W,W,agreement,W,agreement
+V0509,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,catfish,NA,A,A,A,agreement,A,agreement
+V0510,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,Toilet/hopper water,NA,O,O,O,agreement,O,agreement
+V0511,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella tarda,Asian swamp eel,NA,A,A,A,agreement,A,agreement
+V0512,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,fecal sample,NA,H,H,H,agreement,H,agreement
+V0513,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas salmonicida,Duck meat,NA,O,O,O,agreement,O,agreement
+V0514,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0515,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio owensii,hepatopancreas,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS
+V0516,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Aquatic products,NA,A,A,A,agreement,A,agreement
+V0517,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,seawater,NA,W,W,W,agreement,W,agreement
+V0518,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,The RAS Atlantic Salmon facility,NA,F,F,F,override:RAS_FACILITY,F,override:RAS_FACILITY
+V0519,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Water for holding live freshwater fish,NA,O,O,O,override:HOLDING_WATER,O,override:HOLDING_WATER
+V0520,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio alginolyticus,wound,NA,H,H,H,agreement,H,agreement
+V0521,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Nile Tilapia (Oreochromis niloticus),NA,A,A,A,agreement,A,agreement
+V0522,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,food,NA,U,O,N,non-target disagreement,N,non-target disagreement
+V0523,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,brain and kidney,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0524,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0525,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,kidney,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0526,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0527,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Aquatic products,NA,A,A,A,agreement,A,agreement
+V0528,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas veronii,NA,NA,U,U,U,agreement,U,agreement
+V0529,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,shrimp,NA,A,A,A,agreement,A,agreement
+V0530,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,seafood,NA,A,R,R,override:SEAFOOD_ALONE,R,override:SEAFOOD_ALONE
+V0531,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp homogenized tissue dilution,NA,A,A,A,agreement,A,agreement
+V0532,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,freshwater fish,NA,A,A,A,agreement,A,agreement
+V0533,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,Hospital sewage,NA,O,O,O,agreement,O,agreement
+V0534,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,gill,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS
+V0535,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0536,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Whole fish sold as black tilapia; Organs,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0537,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,Freshwater fish,NA,A,A,A,agreement,A,agreement
+V0538,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,hospital,NA,H,H,H,agreement,H,agreement
+V0539,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Aquatic products,NA,A,A,A,agreement,A,agreement
+V0540,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool swab,NA,H,H,H,agreement,H,agreement
+V0541,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0542,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0543,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas hydrophila,NA,NA,U,U,U,agreement,U,agreement
+V0544,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0545,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,bullae,NA,H,H,H,agreement,H,agreement
+V0546,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,Environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0547,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0548,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,sterile site,NA,H,H,H,agreement,H,agreement
+V0549,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas salmonicida,retail store,NA,R,R,R,agreement,R,agreement
+V0550,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,Gills (Lepomis auritus),NA,A,A,A,agreement,A,agreement
+V0551,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Marine Oyster,USA:WA,A,A,A,agreement,A,agreement
+V0552,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,Lake Wilcox,NA,W,W,W,agreement,W,agreement
+V0553,Streptococcus,A,TRUE,TRUE,TRUE,5,Streptococcus agalactiae,Sliced fish sold as tuna; Muscle,NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0554,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Clam in the southern coast of Korea,NA,A,A,A,agreement,A,agreement
+V0555,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio vulnificus,marine shellfish,NA,A,A,A,agreement,A,agreement
+V0556,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,bile,NA,H,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0557,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,other,NA,U,U,U,agreement,U,agreement
+V0558,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0559,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,"Kidney, liver",NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0560,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Crucian Carp,NA,A,A,A,agreement,A,agreement
+V0561,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Farm animal isolate,NA,O,O,O,override:FARM_ALONE_OTHER,O,override:FARM_ALONE_OTHER
+V0562,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,River Don,NA,W,W,W,agreement,W,agreement
+V0563,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0564,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,wound,NA,H,H,H,agreement,H,agreement
+V0565,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas salmonicida,wound swab,NA,H,H,H,agreement,H,agreement
+V0566,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0567,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0568,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0569,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Edwardsiella tarda,diseased striped catfish,NA,A,A,A,agreement,A,agreement
+V0570,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,Pangasianodon hypophthalmus,NA,A,A,A,agreement,A,agreement
+V0571,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,moribund fish,NA,A,A,A,agreement,A,agreement
+V0572,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,Shrimps,NA,A,A,A,agreement,A,agreement
+V0573,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,gut of diseased catfish,NA,A,A,A,agreement,A,agreement
+V0574,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus agalactiae,sterile site,NA,H,H,H,agreement,H,agreement
+V0575,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0576,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,Environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0577,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,throat,NA,H,H,H,agreement,H,agreement
+V0578,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0579,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,NA,NA,U,U,U,agreement,U,agreement
+V0580,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,stool,NA,H,H,H,agreement,H,agreement
+V0581,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,sea fish,NA,A,A,A,agreement,A,agreement
+V0582,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,seafood,NA,A,R,R,override:SEAFOOD_ALONE,R,override:SEAFOOD_ALONE
+V0583,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0584,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,aquatic products,NA,A,A,A,agreement,A,agreement
+V0585,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,freshwater fish,NA,A,A,A,agreement,A,agreement
+V0586,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0587,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0588,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0589,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,fish,NA,A,A,A,agreement,A,agreement
+V0590,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,"Kidney, liver",NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0591,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0592,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas salmonicida,fresh water,NA,W,W,W,agreement,W,agreement
+V0593,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Red hybrid tilapia,NA,A,A,A,agreement,A,agreement
+V0594,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,"Kidney, liver",NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0595,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,Shrimps,NA,A,A,A,agreement,A,agreement
+V0596,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio alginolyticus,sea water,NA,W,W,W,agreement,W,agreement
+V0597,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0598,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,sterile site,NA,H,H,H,agreement,H,agreement
+V0599,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,food,NA,U,O,N,non-target disagreement,N,non-target disagreement
+V0600,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,pork raw meat,NA,O,O,O,agreement,O,agreement
+V0601,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0602,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,tilapia (Oreochromis sp.),NA,A,A,A,agreement,A,agreement
+V0603,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,The RAS Atlantic Salmon facility,NA,F,F,F,override:RAS_FACILITY,F,override:RAS_FACILITY
+V0604,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella ictaluri,Brain and kidney (Ictalurus punctatus),NA,A,A,A,agreement,A,agreement
+V0605,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,Venous Blood,NA,H,H,H,agreement,H,agreement
+V0606,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,clinical,NA,H,H,H,agreement,H,agreement
+V0607,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus mutans,oral cavity,NA,H,H,H,agreement,H,agreement
+V0608,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,shrimp,NA,A,A,A,agreement,A,agreement
+V0609,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,cerebrospinal fluid,NA,H,H,H,agreement,H,agreement
+V0610,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,blood,NA,H,H,H,agreement,H,agreement
+V0611,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas hydrophila,NA,NA,U,U,U,agreement,U,agreement
+V0612,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,stool,NA,H,H,H,agreement,H,agreement
+V0613,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,The RAS Atlantic Salmon facility,NA,F,F,F,override:RAS_FACILITY,F,override:RAS_FACILITY
+V0614,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0615,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,tilapia (Oreochromis sp.),NA,A,A,A,agreement,A,agreement
+V0616,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0617,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0618,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,kidney/liver,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0619,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,plasma,NA,H,H,H,agreement,H,agreement
+V0620,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0621,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,Freshwater fish,NA,A,A,A,agreement,A,agreement
+V0622,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Green Prawn,NA,A,A,A,agreement,A,agreement
+V0623,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0624,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio alginolyticus,Fish farm,NA,F,F,F,agreement,F,agreement
+V0625,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0626,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,crop of Hirudo verbana leech from FDA-approved distributor,NA,O,O,O,agreement,O,agreement
+V0627,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,River Don,NA,W,W,W,agreement,W,agreement
+V0628,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,kidney,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0629,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,tissue,NA,U,U,U,agreement,U,agreement
+V0630,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:NJ,A,A,A,agreement,A,agreement
+V0631,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,sea shrimp,NA,A,A,A,agreement,A,agreement
+V0632,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,patient,NA,H,H,H,agreement,H,agreement
+V0633,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Edwardsiella ictaluri,brain,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0634,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella ictaluri,brain (Ictalurus punctatus x Ictalurus furcatus),NA,A,A,A,agreement,A,agreement
+V0635,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Edwardsiella piscicida,Brain and kidney,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0636,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Crucian Carp,NA,A,A,A,agreement,A,agreement
+V0637,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0638,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,aquatic products,NA,A,A,A,agreement,A,agreement
+V0639,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool swab,NA,H,H,H,agreement,H,agreement
+V0640,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas veronii,NA,NA,U,U,U,agreement,U,agreement
+V0641,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0642,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,liver of intussusception fish,NA,A,A,A,agreement,A,agreement
+V0643,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,fish,NA,A,A,A,agreement,A,agreement
+V0644,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,feces,NA,H,H,H,agreement,H,agreement
+V0645,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0646,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas salmonicida,fish,NA,A,A,A,agreement,A,agreement
+V0647,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,water,NA,U,U,U,agreement,U,agreement
+V0648,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,NA,A,A,A,agreement,A,agreement
+V0649,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,tilapia (Oreochromis sp.),NA,A,A,A,agreement,A,agreement
+V0650,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0651,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0652,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,Frozen shrimp,NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0653,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,The RAS Atlantic Salmon facility,NA,F,F,F,override:RAS_FACILITY,F,override:RAS_FACILITY
+V0654,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,Shang Hai,NA,U,U,U,agreement,U,agreement
+V0655,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Water(Aquaculture),NA,F,F,F,agreement,F,agreement
+V0656,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,Freshwater fish,NA,A,A,A,agreement,A,agreement
+V0657,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio cholerae,Aquatic products,NA,A,A,A,agreement,A,agreement
+V0658,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio vulnificus,sea shrimp,NA,A,A,A,agreement,A,agreement
+V0659,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0660,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,tilapia (Oreochromis sp.),NA,A,A,A,agreement,A,agreement
+V0661,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,human,NA,H,H,H,agreement,H,agreement
+V0662,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio fluvialis,stool,NA,H,H,H,agreement,H,agreement
+V0663,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,stool,NA,H,H,H,agreement,H,agreement
+V0664,Aeromonas_Edwardsiella,A,TRUE,TRUE,TRUE,2.1,Aeromonas veronii,pond water,NA,F,F,F,agreement,F,agreement
+V0665,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,plasma,NA,H,H,H,agreement,H,agreement
+V0666,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,environmental swab,USA:WA,U,U,U,agreement,U,agreement
+V0667,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio harveyi,NA,NA,U,U,U,agreement,U,agreement
+V0668,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio vulnificus,Oyster,NA,A,A,A,agreement,A,agreement
+V0669,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0670,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio parahaemolyticus,NA,NA,U,U,U,agreement,U,agreement
+V0671,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,catfish,NA,A,A,A,agreement,A,agreement
+V0672,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,catfish,NA,A,A,A,agreement,A,agreement
+V0673,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0674,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Crucian Carp,NA,A,A,A,agreement,A,agreement
+V0675,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,sterile site,NA,H,H,H,agreement,H,agreement
+V0676,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,kidney/liver,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0677,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas hydrophila,NA,NA,U,U,U,agreement,U,agreement
+V0678,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool,NA,H,H,H,agreement,H,agreement
+V0679,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,Black tiger shrimps,NA,A,A,A,agreement,A,agreement
+V0680,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,sterile site,NA,H,H,H,agreement,H,agreement
+V0681,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,aquatic products,NA,A,A,A,agreement,A,agreement
+V0682,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,shrimp,Vietnam,R,A,R,tiebreak:TB_IMPORTED_FOOD_ORIGIN,R,tiebreak:TB_IMPORTED_FOOD_ORIGIN
+V0683,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp homogenized tissue dilution,NA,A,A,A,agreement,A,agreement
+V0684,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio vulnificus,NA,NA,U,U,U,agreement,U,agreement
+V0685,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus suis,lung,NA,U,U,U,agreement,U,agreement
+V0686,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,human,NA,H,H,H,agreement,H,agreement
+V0687,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0688,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,Environment,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0689,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,stool,NA,H,H,H,agreement,H,agreement
+V0690,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Oysters,NA,A,A,A,agreement,A,agreement
+V0691,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,stool,NA,H,H,H,agreement,H,agreement
+V0692,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0693,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,stool,NA,H,H,H,agreement,H,agreement
+V0694,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0695,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Marsh Shrimp,NA,A,A,A,agreement,A,agreement
+V0696,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio vulnificus,marine shellfish,NA,A,A,A,agreement,A,agreement
+V0697,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas sobria,brain and kidney,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0698,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,"Kidney, liver",NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0699,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Edwardsiella tarda,liver,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0700,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio alginolyticus,fish,NA,A,A,A,agreement,A,agreement
+V0701,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,Ecuador,R,A,R,tiebreak:TB_IMPORTED_FOOD_ORIGIN,R,tiebreak:TB_IMPORTED_FOOD_ORIGIN
+V0702,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,food,NA,U,O,N,non-target disagreement,N,non-target disagreement
+V0703,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,hospital,NA,H,H,H,agreement,H,agreement
+V0704,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,Frozen Shrimp,NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0705,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,NP swab,NA,H,H,H,agreement,H,agreement
+V0706,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,raw shrimp,NA,R,R,R,override:FROZEN_RAW_SEAFOOD,R,override:FROZEN_RAW_SEAFOOD
+V0707,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas hydrophila,Marsh Shrimp,NA,A,A,A,agreement,A,agreement
+V0708,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Marine Oyster,USA:WA,A,A,A,agreement,A,agreement
+V0709,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pneumoniae,sterile site,NA,H,H,H,agreement,H,agreement
+V0710,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0711,Streptococcus,C,FALSE,FALSE,TRUE,2615.5,Streptococcus pyogenes,sterile site,NA,H,H,H,agreement,H,agreement
+V0712,Vibrio,D,FALSE,FALSE,FALSE,329.2,Vibrio cholerae,NA,NA,U,U,U,agreement,U,agreement
+V0713,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas veronii,NA,NA,U,U,U,agreement,U,agreement
+V0714,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Water for holding live freshwater fish,NA,O,O,O,override:HOLDING_WATER,O,override:HOLDING_WATER
+V0715,Streptococcus,D,FALSE,FALSE,FALSE,2159.6,Streptococcus agalactiae,NA,NA,U,U,U,agreement,U,agreement
+V0716,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Marsh Shrimp,NA,A,A,A,agreement,A,agreement
+V0717,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool swab,NA,H,H,H,agreement,H,agreement
+V0718,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,Kidney and spleen,NA,U,U,U,override:TISSUE_ALONE,A,override:TISSUE_FISH_PATHOGEN
+V0719,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas veronii,Marsh Shrimp,NA,A,A,A,agreement,A,agreement
+V0720,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio cholerae,Black tiger shrimps,NA,A,A,A,agreement,A,agreement
+V0721,Vibrio,A,TRUE,TRUE,TRUE,19.93,Vibrio cholerae,pond water,NA,F,F,F,agreement,F,agreement
+V0722,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,Oyster,NA,A,A,A,agreement,A,agreement
+V0723,Aeromonas_Edwardsiella,A,TRUE,FALSE,TRUE,2.1,Aeromonas salmonicida,fish,NA,A,A,A,agreement,A,agreement
+V0724,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas veronii,feces,NA,H,H,H,agreement,H,agreement
+V0725,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio parahaemolyticus,patient,NA,H,H,H,agreement,H,agreement
+V0726,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas veronii,kidney,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0727,Aeromonas_Edwardsiella,D,FALSE,FALSE,FALSE,55.95,Aeromonas veronii,NA,NA,U,U,U,agreement,U,agreement
+V0728,Streptococcus,B,FALSE,TRUE,TRUE,61,Streptococcus suis,Pig farm,NA,O,O,O,agreement,O,agreement
+V0729,Streptococcus,A,TRUE,FALSE,TRUE,5,Streptococcus agalactiae,Water for holding live freshwater fish,NA,O,O,O,override:HOLDING_WATER,O,override:HOLDING_WATER
+V0730,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,kidney,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0731,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio vulnificus,environmental,NA,U,U,U,override:ENVIRONMENT_ALONE,U,override:ENVIRONMENT_ALONE
+V0732,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,stool,NA,H,H,H,agreement,H,agreement
+V0733,Streptococcus,A,TRUE,TRUE,TRUE,5,Streptococcus agalactiae,"Freshwater fish spleen, Wet market stall",NA,R,R,R,override:WET_MARKET_SOLD_AS,R,override:WET_MARKET_SOLD_AS
+V0734,Vibrio,B,FALSE,TRUE,TRUE,33.35,Vibrio parahaemolyticus,oyster,USA:WA,A,A,A,agreement,A,agreement
+V0735,Aeromonas_Edwardsiella,C,FALSE,FALSE,TRUE,15.375,Aeromonas hydrophila,liver,NA,U,U,U,override:TISSUE_ALONE,U,override:TISSUE_ALONE
+V0736,Vibrio,A,TRUE,FALSE,TRUE,19.93,Vibrio parahaemolyticus,shrimp,NA,A,A,A,agreement,A,agreement
+V0737,Vibrio,C,FALSE,FALSE,TRUE,137.99166666666667,Vibrio cholerae,human,NA,H,H,H,agreement,H,agreement
+V0738,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,gill,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS
+V0739,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas salmonicida,The RAS Atlantic Salmon facility,NA,F,F,F,override:RAS_FACILITY,F,override:RAS_FACILITY
+V0740,Aeromonas_Edwardsiella,B,FALSE,TRUE,TRUE,6.575,Aeromonas hydrophila,gill,NA,A,A,A,override:GILL_HEPATOPANCREAS,A,override:GILL_HEPATOPANCREAS

@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN32136211,Vibrio parahaemolyticus,2015-06,Philippines: Bacolod City,shrimp pond,Penaeus vannamei,PH1273,10.596667 N 122.931111 E,University of Santo Tomas,PRJNA910658,2022-12-10T01:39:04.660,2023-05-20T00:00:00.000
+SAMN32136210,Vibrio parahaemolyticus,2015-06,Philippines: Iloilo,shrimp pond,Penaeus vannamei,PH1339,10.7202 N 122.5621 E,National Fisheries Research and Development Institute - Philippines,PRJNA910658,2022-12-10T01:27:04.820,2023-05-20T00:00:00.000
+SAMN39105911,Vibrio parahaemolyticus,2022-12-25,China: Guangdong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP328,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.173,2023-12-25T00:00:00.000
+SAMN39281209,Vibrio parahaemolyticus,2023-12,USA:MO,shrimp,NA,23MO12SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2024-01-06T11:51:04.617,2024-01-06T00:00:00.000
+SAMN39105921,Vibrio parahaemolyticus,2023-02-14,China: Shandong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP341,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.273,2023-12-25T00:00:00.000
+SAMN39105920,Vibrio parahaemolyticus,2023-02-13,China: Shandong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP340,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.263,2023-12-25T00:00:00.000
+SAMN39105919,Vibrio parahaemolyticus,2023-02-09,China: Shandong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP339,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.253,2023-12-25T00:00:00.000
+SAMN39105918,Vibrio parahaemolyticus,2023-02-03,China: Shandong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP338,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.243,2023-12-25T00:00:00.000
+SAMN39105917,Vibrio parahaemolyticus,2023-01-10,China: Shandong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP336,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.230,2023-12-25T00:00:00.000
+SAMN39105916,Vibrio parahaemolyticus,2023-01-06,China: Shandong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP334,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.223,2023-12-25T00:00:00.000
+SAMN39105915,Vibrio parahaemolyticus,2023-01-03,China: Shandong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP333,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.213,2023-12-25T00:00:00.000
+SAMN39105914,Vibrio parahaemolyticus,2022-11-16,China: Shandong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP332,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.203,2023-12-25T00:00:00.000
+SAMN39105913,Vibrio parahaemolyticus,2022-11-06,China: Shandong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP331,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.193,2023-12-25T00:00:00.000
+SAMN39105912,Vibrio parahaemolyticus,2023-02-11,China: Fujian,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP329,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.183,2023-12-25T00:00:00.000
+SAMN39105910,Vibrio parahaemolyticus,2022-12-21,China: Fujian,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP327,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.163,2023-12-25T00:00:00.000
+SAMN39105909,Vibrio parahaemolyticus,2022-12-15,China: Fujian,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP325,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.153,2023-12-25T00:00:00.000
+SAMN39105908,Vibrio parahaemolyticus,2022-12-05,China: Fujian,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP324,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.143,2023-12-25T00:00:00.000
+SAMN39105907,Vibrio parahaemolyticus,2022-11-20,China: Guangdong,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP323,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.136,2023-12-25T00:00:00.000
+SAMN39105906,Vibrio parahaemolyticus,2022-11-12,China: Fujian,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP322,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.126,2023-12-25T00:00:00.000
+SAMN39105905,Vibrio parahaemolyticus,2023-02-12,China: Jiangsu,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP319,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.116,2023-12-25T00:00:00.000
+SAMN39105904,Vibrio parahaemolyticus,2023-02-09,China: Jiangsu Lianyungang City,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP318,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.106,2023-12-25T00:00:00.000
+SAMN39105903,Vibrio parahaemolyticus,2022-10-07,China: Jiangsu,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP316,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.096,2023-12-25T00:00:00.000
+SAMN39105902,Vibrio parahaemolyticus,2023-02-09,China: Jiangsu Nantong City,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP314,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.090,2023-12-25T00:00:00.000
+SAMN39105901,Vibrio parahaemolyticus,2022-11-21,China: Jiangsu,hepatopancreas; aquaculture farm,Penaeus vannamei,LCU-VP312,NA,Liaocheng University,PRJNA1056764,2023-12-25T22:45:06.076,2023-12-25T00:00:00.000
+SAMN39105731,Vibrio parahaemolyticus,2022-11-16,China: Jiangsu,aquaculture farm; hepatopancreas,Penaeus vannamei,LCU-VP311,NA,Liaocheng University,PRJNA1056693,2023-12-25T22:01:03.476,2023-12-25T00:00:00.000
+SAMN39105730,Vibrio parahaemolyticus,2022-10-11,China: Jiangsu,aquaculture farm; hepatopancreas,Penaeus vannamei,LCU-VP307,NA,Liaocheng University,PRJNA1056693,2023-12-25T22:01:03.463,2023-12-25T00:00:00.000
+SAMN14087148,Vibrio parahaemolyticus,2017-05-12,Malaysia: Terengganu,shrimp farm,shrimp,C4B,NA,Universiti Putra Malaysia,,2020-02-12T07:52:11.230,2023-12-18T00:50:12.430
+SAMN38672689,Vibrio parahaemolyticus,2023-11,USA:MO,shrimp,NA,23MO11SH01-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-12-05T15:46:04.667,2023-12-05T00:00:00.000
+SAMN38672684,Vibrio parahaemolyticus,2023-11,USA:MO,shrimp,NA,23MO10SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-12-05T15:41:05.437,2023-12-05T00:00:00.000
+SAMN37260051,Vibrio parahaemolyticus,2010,China:Hainan,shrimp,Penaeus vannamei,PV1,NA,Universiteit Gent,PRJNA1012477,2023-09-03T12:26:05.677,2023-11-17T12:40:43.897
+SAMN37260052,Vibrio parahaemolyticus,2013,Thailand,shrimp,Penaeus vannamei,TW01,NA,Universiteit Gent,PRJNA1012477,2023-09-03T12:26:05.687,2023-11-09T12:43:52.140
+SAMN37260050,Vibrio parahaemolyticus,2013,Mexico,Shrimp hepatopancreas,Penaeus vannamei,M0904,NA,Universiteit Gent,PRJNA1012477,2023-09-03T12:26:05.660,2023-11-09T12:43:52.130
+SAMN38081860,Vibrio parahaemolyticus,2023-09,USA:MO,shrimp,NA,23MO09SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-11-02T14:01:05.537,2023-11-02T00:00:00.000
+SAMN37672055,Vibrio parahaemolyticus,2023-01,Mexico: Mazatlan,shrimp hepatopancreas,shrimp,T13P,23.2302 N 106.4132 W,CIBNOR,PRJNA1023839,2023-10-04T07:57:04.530,2023-10-04T00:00:00.000
+SAMN36982781,Vibrio parahaemolyticus,2023,USA:MO,shrimp,NA,23MO07SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-08-14T15:06:07.247,2023-08-14T00:00:00.000
+SAMN35714668,Vibrio parahaemolyticus,2023,USA:MO,shrimp,NA,23MO05SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-06-12T13:41:07.620,2023-06-12T00:00:00.000
+SAMN35714666,Vibrio parahaemolyticus,2023,USA:MO,shrimp,NA,23MO05SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-06-12T13:41:06.987,2023-06-12T00:00:00.000
+SAMN35714665,Vibrio parahaemolyticus,2023,USA:MO,shrimp,NA,23MO05SH02-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-06-12T13:41:06.637,2023-06-12T00:00:00.000
+SAMN35549258,Vibrio parahaemolyticus,2017,Thailand: Songkhla,shrimp farm,Penaeus vannamei,VPS2,NA,Prince of Songkla University,PRJNA978341,2023-06-01T00:33:03.586,2023-06-01T00:00:00.000
+SAMN35549257,Vibrio parahaemolyticus,2017,Thailand: Songkhla,shrimp farm,Penaeus vannamei,SG091,NA,Prince of Songkla University,PRJNA978341,2023-06-01T00:33:03.573,2023-06-01T00:00:00.000
+SAMN35549256,Vibrio parahaemolyticus,2017,Thailand: Songkhla,shrimp farm,Penaeus vannamei,7B,NA,Prince of Songkla University,PRJNA978341,2023-06-01T00:33:03.563,2023-06-01T00:00:00.000
+SAMN35549254,Vibrio parahaemolyticus,2017,Thailand: Songkhla,shrimp farm,Penaeus vannamei,J39,NA,Prince of Songkla University,PRJNA978341,2023-06-01T00:33:03.540,2023-06-01T00:00:00.000
+SAMN35549253,Vibrio parahaemolyticus,2017,Thailand: Songkhla,shrimp farm,Penaeus vannamei,J36,NA,Prince of Songkla University,PRJNA978341,2023-06-01T00:33:03.523,2023-06-01T00:00:00.000
+SAMN34588312,Vibrio parahaemolyticus,2023,USA:MO,shrimp,NA,23MO04SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-05-04T15:36:07.860,2023-05-04T00:00:00.000
+SAMEA112324433,Vibrio parahaemolyticus,2016,China,shell fish,NA,NA,NA,EBI,,2023-01-16T08:14:39.336,2023-01-13T00:00:00.000
+SAMN33901084,Vibrio parahaemolyticus,2023,USA:MO,shrimp,NA,23MO01SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-03-24T11:36:07.183,2023-03-24T00:00:00.000
+SAMN33900895,Vibrio parahaemolyticus,2023,USA:MO,shrimp,NA,23MO02SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2023-03-24T11:21:04.997,2023-03-24T00:00:00.000
+SAMN17136215,Vibrio parahaemolyticus,2014-05-16,Philippines: Negros,Shrimp Culture Pond,Penaeus vannamei,PH05,NA,Philippine Genome Center,PRJNA557610,2020-12-22T05:57:14.697,2023-01-31T18:44:22.367
+SAMN20499206,Vibrio parahaemolyticus,2015-09-19,China:Liaoning Province,shellfish,NA,Vp2015094,NA,"Yellow Sea Fisheries Research Institute, Chinese Academy of Fishery Sciences",PRJNA750876,2021-07-30T02:51:04.237,2022-12-30T00:50:48.347
+SAMN13706869,Vibrio parahaemolyticus,2016-09-01,China: Hangzhou,shrimp,NA,HZ-52,30.20 N 120.21 E,Ghent University,PRJNA503785,2020-01-01T20:39:06.873,2021-12-31T00:54:48.883

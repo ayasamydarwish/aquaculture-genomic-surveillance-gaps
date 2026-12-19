@@ -1,0 +1,9 @@
+{
+  "title": "Code and data for: Global Gaps in Public Genomic Surveillance of Fish and Shrimp Associated Bacteria",
+  "upload_type": "software",
+  "description": "Scripts, accession lists, keyword lists, validation labels, gene classification rules and result tables for a study of public NCBI Pathogen Detection genomes of Aeromonas, Edwardsiella, Streptococcus and Vibrio from fish and shrimp associated sources.",
+  "creators": [{"name": "Darwish, Aya", "affiliation": "Pathfinder Epidemiology Academy, Al-Obour City, Egypt"}, {"name": "Sami, Shimaa", "affiliation": "Central Clinical Pathology Labs, Egyptian Ministry of Health, Benha, Egypt"}, {"name": "Sherif, Moustafa", "affiliation": "Faculty of Veterinary Medicine, Benha University, Toukh, Egypt"}],
+  "keywords": ["antimicrobial resistance", "aquaculture", "genomic surveillance", "carbapenemase", "metadata"],
+  "access_right": "open",
+  "license": "mit"
+}

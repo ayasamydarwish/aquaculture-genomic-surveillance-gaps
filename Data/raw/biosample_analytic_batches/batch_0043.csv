@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN46944719,Vibrio alginolyticus,2025-02,USA:MA,shrimp,missing,25MA02SH02-V1,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA800017,2025-02-21T15:11:04.980,2025-02-21T00:00:00.000
+SAMN53829445,Vibrio diabolicus,2023-09,USA,Zebrafish tank,NA,ZF102,NA,NCTR/FDA,PRJNA1378177,2025-12-09T12:26:04.460,2025-12-09T00:00:00.000
+SAMN40717408,Vibrio diabolicus,2023-07-16,Israel: Ma'agan Michael,Fish farm,NA,TBV026,NA,Tel Aviv University,PRJNA1095381,2024-04-02T09:01:06.413,2024-11-12T00:00:00.000
+SAMN40717407,Vibrio alginolyticus,2023-07-16,Israel: Ma'agan Michael,Fish farm,NA,TBV025,NA,Tel Aviv University,PRJNA1095381,2024-04-02T09:01:06.403,2024-11-12T00:00:00.000
+SAMN43417505,Vibrio alginolyticus,2018,Greece: Thessaloniki,fish of aquaculture origin,NA,NA,39.68 N 20.06 E,Centre for Research and Technology Hellas,PRJNA1154470,2024-08-30T06:37:06.330,2024-08-30T00:00:00.000
+SAMN43045067,Vibrio alginolyticus,2024-07,USA:MO,shrimp,NA,24MO07SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA800017,2024-08-06T11:01:04.500,2024-08-06T00:00:00.000
+SAMN40178756,Vibrio diabolicus,2002-10-08,USA:California,Shellfish,Tivela stultorum,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.967,2024-07-29T00:00:00.000
+SAMN40178752,Vibrio diabolicus,2002-08-27,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.923,2024-07-29T00:00:00.000
+SAMN40178741,Vibrio diabolicus,2003-03-23,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.800,2024-07-29T00:00:00.000
+SAMN40178736,Vibrio diabolicus,2001-11-11,USA:California,Shellfish,Mytilus sp.,NA,35.35 N 120.85 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.740,2024-07-29T00:00:00.000
+SAMN40178735,Vibrio diabolicus,2001-11-11,USA:California,Shellfish,Mytilus sp.,NA,35.35 N 120.85 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.730,2024-07-29T00:00:00.000
+SAMN40178734,Vibrio diabolicus,2001-11-11,USA:California,Shellfish,Mytilus sp.,NA,35.35 N 120.85 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.720,2024-07-29T00:00:00.000
+SAMN40178733,Vibrio diabolicus,2001-11-11,USA:California,Shellfish,Mytilus sp.,NA,35.35 N 120.85 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.710,2024-07-29T00:00:00.000
+SAMN40178732,Vibrio diabolicus,2001-11-11,USA:California,Shellfish,Mytilus sp.,NA,35.37 N 120.86 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.700,2024-07-29T00:00:00.000
+SAMN40178731,Vibrio diabolicus,2002-01-30,USA:California,Shellfish,Mytilus sp.,NA,35.35 N 120.85 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.690,2024-07-29T00:00:00.000
+SAMN40178730,Vibrio diabolicus,2002-02-26,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.677,2024-07-29T00:00:00.000
+SAMN40178728,Vibrio alginolyticus,2002-02-26,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.657,2024-07-29T00:00:00.000
+SAMN40178727,Vibrio alginolyticus,2002-02-26,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.647,2024-07-29T00:00:00.000
+SAMN40178726,Vibrio diabolicus,2002-02-26,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.637,2024-07-29T00:00:00.000
+SAMN40178724,Vibrio alginolyticus,2002-02-26,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.617,2024-07-29T00:00:00.000
+SAMN40178723,Vibrio diabolicus,2002-02-26,USA:California,Shellfish,Mytilus sp.,NA,not collected,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:10.607,2024-07-29T00:00:00.000
+SAMN40178626,Vibrio diabolicus,2001-10-15,USA:California,Shellfish,Mytilus sp.,NA,36.80 N 121.79 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:09.443,2024-07-29T00:00:00.000
+SAMN40178611,Vibrio alginolyticus,2001-10-15,USA:California,Shellfish,Mytilus sp.,NA,36.81 N 121.78 W,Bart C Weimer,PRJNA1071196,2024-02-27T21:01:09.277,2024-07-29T00:00:00.000
+SAMN36517496,Vibrio alginolyticus,2023-04-25,USA:RI,Eastern oyster larvae from hatchery,Crassostrea virginica,RISHL23000082,NA,Rhode Island State Health Laboratories,PRJNA758975,2023-07-18T13:27:31.676,2023-07-18T00:00:00.000
+SAMN39524511,Vibrio alginolyticus,2023,China: Shenzhen,shrimp,NA,va-CIS7-2,not applicable,City University of Hong Kong,PRJNA1067347,2024-01-21T21:43:04.963,2024-01-21T00:00:00.000
+SAMN37830366,Vibrio diabolicus,2023-01,Mexico: Mazatlan,shrimp hepatopancreas,shrimp,T63N,23.2302 N 106.4132 W,CIBNOR,PRJNA1028488,2023-10-16T08:17:04.926,2023-10-16T00:00:00.000
+SAMN37672058,Vibrio diabolicus,2023-01,Mexico: Mazatlan,shrimp hepatopancreas,shrimp,T63,23.2302 N 106.4132 W,CIBNOR,PRJNA1023839,2023-10-04T07:57:04.563,2023-10-04T00:00:00.000
+SAMN37672057,Vibrio diabolicus,2023-01,Mexico: Mazatlan,shrimp hepatopancreas,shrimp,T35,23.2302 N 106.4132 W,CIBNOR,PRJNA1023839,2023-10-04T07:57:04.553,2023-10-04T00:00:00.000
+SAMN37672056,Vibrio diabolicus,2023-01,Mexico: Mazatlan,shrimp hepatopancreas,shrimp,T25P,23.2302 N 106.4132 W,CIBNOR,PRJNA1023839,2023-10-04T07:57:04.540,2023-10-04T00:00:00.000
+SAMN35628445,Vibrio alginolyticus,2020-03-21,China: Dalian,Aquaculture farm,Apostichopus japonicus,ZVA,NA,Fudan University,PRJNA980396,2023-06-06T01:29:03.110,2023-06-06T00:00:00.000
+SAMN32359190,Vibrio alginolyticus,2022-08,China:Jiangsu,seawater from white shrimp (Litopenaeus vannamei) tank,NA,B15,NA,Liaocheng University,PRJNA914858,2022-12-22T00:57:03.220,2022-12-22T00:00:00.000
+SAMN32359188,Vibrio alginolyticus,2022-08,China:Jiangsu,seawater from white shrimp (Litopenaeus vannamei) tank,NA,B14,NA,Liaocheng University,PRJNA914857,2022-12-22T00:53:03.010,2022-12-22T00:00:00.000
+SAMN28767381,Vibrio antiquarius,2019,Mexico,raw shrimp,NA,ISF-328-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.836,2022-08-24T00:00:00.000
+SAMN28767329,Vibrio antiquarius,2013,Mexico,raw shrimp,NA,ISF-113-9,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.260,2022-08-24T00:00:00.000
+SAMN28767328,Vibrio antiquarius,2013,Mexico,raw shrimp,NA,ISF-113-8,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.250,2022-08-24T00:00:00.000
+SAMN28767323,Vibrio antiquarius,2012,Viet Nam,raw shrimp,NA,ISF-93-4,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.200,2022-08-24T00:00:00.000
+SAMN28767321,Vibrio antiquarius,2012,India,raw shrimp,NA,ISF-85-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.170,2022-08-24T00:00:00.000
+SAMN28767320,Vibrio antiquarius,2012,Indonesia,raw shrimp,NA,ISF-82-2,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.160,2022-08-24T00:00:00.000
+SAMN28767312,Vibrio antiquarius,2011,Viet Nam,raw shrimp,NA,ISF-57-5,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.073,2022-08-24T00:00:00.000
+SAMN28767300,Vibrio antiquarius,2010,Peru,raw shrimp,NA,ISF-36-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:03.950,2022-08-24T00:00:00.000
+SAMN28767295,Vibrio antiquarius,2009,Mexico,raw shrimp,NA,ISF-15-1,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:03.896,2022-08-24T00:00:00.000
+SAMN28161890,Vibrio alginolyticus,2014,China: Henan,Fresh sea fish,NA,Va19,not applicable,China CDC,PRJNA836558,2022-05-09T12:25:04.120,2022-05-09T00:00:00.000
+SAMN28161887,Vibrio alginolyticus,2012,China: Liaoning,"Ribbonfish, seafood",NA,Va12,not applicable,China CDC,PRJNA836558,2022-05-09T12:25:04.073,2022-05-09T00:00:00.000
+SAMN28161886,Vibrio alginolyticus,2013,China: Liaoning,Frozen shrimp,NA,Va11,not applicable,China CDC,PRJNA836558,2022-05-09T12:25:04.060,2022-05-09T00:00:00.000
+SAMN28161885,Vibrio alginolyticus,2011,China: Liaoning,Frozen shrimp,NA,Va7,not applicable,China CDC,PRJNA836558,2022-05-09T12:25:04.043,2022-05-09T00:00:00.000
+SAMN06628700,Vibrio alginolyticus,2013-11-14,"Thailand: Southern part, Karabi province",diseased fish,Epinephelus fuscoguttatus,KF 2.4,NA,Prince of Songkla University,,2017-03-22T23:28:02.363,2017-03-22T00:00:00.000
+SAMN14845524,Vibrio diabolicus,2019-07-15,Mexico: Jalisco,shrimp,NA,InDRE_ALI210_2019,20.34 N 103.4 W,InDRE,PRJNA630816,2020-05-06T22:40:04.976,2020-05-06T00:00:00.000
+SAMN12668384,Vibrio owensii,2000,USA: Hawaii,Aquaculture pipe,NA,00-18-3-1,NA,Oregon State University,PRJNA563078,2019-08-30T18:43:05.300,2020-05-20T18:38:14.910
+SAMN09878769,Vibrio owensii,2018-04-15,China: Zhejiang,shrimp,Penaeus vannamei,V180403,missing,Zhejiang Mariculture Research Institute,PRJNA487170,2018-08-22T09:40:02.987,2018-08-22T00:00:00.000
+SAMN09874178,Vibrio owensii,2017-03-18,China: Zhejiang,shrimp,Penaeus vannamei,1700302,missing,Zhejiang Mariculture Research Institute,PRJNA487143,2018-08-22T05:03:03.083,2018-08-22T00:00:00.000

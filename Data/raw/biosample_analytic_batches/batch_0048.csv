@@ -1,0 +1,12 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN38505007,Streptococcus agalactiae,2021,Hong Kong,"Environment site, wholesale fresh fish market",NA,MC21002438,22.3 N 114 E,The Chinese University of Hong Kong,PRJNA999453,2023-11-30T00:09:06.996,2025-09-24T00:00:00.000
+SAMN38505004,Streptococcus agalactiae,2021,Hong Kong,"Fish tank water, 31.8 degrees Celsius",NA,MC21002408,22.3 N 114 E,The Chinese University of Hong Kong,PRJNA999453,2023-11-30T00:09:06.970,2025-09-24T00:00:00.000
+SAMN38505003,Streptococcus agalactiae,2021,Hong Kong,"Fish pieces, Wet market stall",fish,MC21002406,22.3 N 114 E,The Chinese University of Hong Kong,PRJNA999453,2023-11-30T00:09:06.960,2025-09-24T00:00:00.000
+SAMN38505002,Streptococcus agalactiae,2021,Hong Kong,"Freshwater fish heart, Wet market stall",fish,CUHK_fGBS1099_21,22.3 N 114 E,The Chinese University of Hong Kong,PRJNA999453,2023-11-30T00:09:06.950,2025-09-24T00:00:00.000
+SAMN38505001,Streptococcus agalactiae,2021,Hong Kong,"Freshwater fish spleen, Wet market stall",fish,CUHK_fGBS1098_21,22.3 N 114 E,The Chinese University of Hong Kong,PRJNA999453,2023-11-30T00:09:06.940,2025-09-24T00:00:00.000
+SAMN38505000,Streptococcus agalactiae,2021,Hong Kong,"Flesh of freshwater fish, Wet market stall",fish,CUHK_fGBS1096_21,22.3 N 114 E,The Chinese University of Hong Kong,PRJNA999453,2023-11-30T00:09:06.930,2025-09-24T00:00:00.000
+SAMN38504999,Streptococcus agalactiae,2021,Hong Kong,"Freshwater fish flesh, Wet market stall",fish,CUHK_fGBS1093_21,22.3 N 114 E,The Chinese University of Hong Kong,PRJNA999453,2023-11-30T00:09:06.920,2025-09-24T00:00:00.000
+SAMN38504998,Streptococcus agalactiae,2021,Hong Kong,"Tilapia flesh, Wet market stall",fish,CUHK_fGBS1090_21,22.3 N 114 E,The Chinese University of Hong Kong,PRJNA999453,2023-11-30T00:09:06.910,2025-09-24T00:00:00.000
+SAMN38504997,Streptococcus agalactiae,2021,Hong Kong,"Fish mince, Wet market stall",fish,CUHK_fGBS1088_21,22.3 N 114 E,The Chinese University of Hong Kong,PRJNA999453,2023-11-30T00:09:06.896,2025-09-24T00:00:00.000
+SAMN45107185,Streptococcus agalactiae,2019-04-04,Thailand: Phitsanulok,fish,NA,PLK4,NA,Khon Kaen University,PRJNA1192395,2024-11-30T00:56:04.467,2024-12-19T00:50:21.610
+SAMN28462640,Streptococcus suis,2021-06,Thailand,Head kidney of the diseased fish,Trichopodus pectoralis,3112,not collected,National Science and Technology Development Agency (NSTDA),PRJNA838757,2022-05-17T04:16:04.400,2022-05-17T00:00:00.000

@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN52853334,Vibrio parahaemolyticus,2020,Germany,shrimp,NA,20-VB00007,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.346,2025-10-21T00:00:00.000
+SAMN52853332,Vibrio parahaemolyticus,2020,Germany,shrimp,NA,20-VB00003,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.320,2025-10-21T00:00:00.000
+SAMN52853331,Vibrio parahaemolyticus,2019,Germany,shrimp,NA,19-VB00991,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.306,2025-10-21T00:00:00.000
+SAMN52853330,Vibrio parahaemolyticus,2019,Germany,shrimp,NA,19-VB00916,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.296,2025-10-21T00:00:00.000
+SAMN52853329,Vibrio parahaemolyticus,2019,Germany,shrimp,NA,19-VB00142,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.283,2025-10-21T00:00:00.000
+SAMN52853328,Vibrio parahaemolyticus,2019,Germany,shrimp,NA,19-VB00138,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.270,2025-10-21T00:00:00.000
+SAMN52853327,Vibrio parahaemolyticus,2019,Germany,shrimp,NA,19-VB00050,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.256,2025-10-21T00:00:00.000
+SAMN52853325,Vibrio parahaemolyticus,2018,Germany,shrimp,NA,18-VB00069,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.233,2025-10-21T00:00:00.000
+SAMN52853324,Vibrio parahaemolyticus,2018,Germany,shrimp,NA,18-VB00063,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.220,2025-10-21T00:00:00.000
+SAMN52853322,Vibrio parahaemolyticus,2018,Germany,shrimp,NA,18-VB00060,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.196,2025-10-21T00:00:00.000
+SAMN52853321,Vibrio parahaemolyticus,2018,Germany,shrimp,NA,18-VB00043,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.183,2025-10-21T00:00:00.000
+SAMN52853320,Vibrio parahaemolyticus,2018,Germany,shrimp,NA,18-VB00036,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.170,2025-10-21T00:00:00.000
+SAMN52853319,Vibrio parahaemolyticus,2018,Germany,shrimp,NA,18-VB00033,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.156,2025-10-21T00:00:00.000
+SAMN52853318,Vibrio parahaemolyticus,2018,Germany,shrimp,NA,18-VB00027,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.143,2025-10-21T00:00:00.000
+SAMN52853317,Vibrio parahaemolyticus,2018,Germany,shrimp,NA,18-VB00020,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.133,2025-10-21T00:00:00.000
+SAMN52853316,Vibrio parahaemolyticus,2018,Germany,shrimp,NA,18-VB00015,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.120,2025-10-21T00:00:00.000
+SAMN52853315,Vibrio parahaemolyticus,2018,Germany,shrimp,NA,18-VB00007,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.110,2025-10-21T00:00:00.000
+SAMN52853313,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00367,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.090,2025-10-21T00:00:00.000
+SAMN52853312,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00361,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.076,2025-10-21T00:00:00.000
+SAMN52853311,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00359,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.066,2025-10-21T00:00:00.000
+SAMN52853310,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00356,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.050,2025-10-21T00:00:00.000
+SAMN52853308,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00338,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.030,2025-10-21T00:00:00.000
+SAMN52853307,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00279,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:05.020,2025-10-21T00:00:00.000
+SAMN52853306,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00276,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.993,2025-10-21T00:00:00.000
+SAMN52853305,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00266,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.980,2025-10-21T00:00:00.000
+SAMN52853304,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00264,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.963,2025-10-21T00:00:00.000
+SAMN52853303,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00260,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.953,2025-10-21T00:00:00.000
+SAMN52853302,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00259,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.943,2025-10-21T00:00:00.000
+SAMN52853301,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00252,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.930,2025-10-21T00:00:00.000
+SAMN52853300,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00247,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.920,2025-10-21T00:00:00.000
+SAMN52853299,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00246,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.910,2025-10-21T00:00:00.000
+SAMN52853298,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00240,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.900,2025-10-21T00:00:00.000
+SAMN52853297,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00207,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.886,2025-10-21T00:00:00.000
+SAMN52853296,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00173,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.876,2025-10-21T00:00:00.000
+SAMN52853294,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00151,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.853,2025-10-21T00:00:00.000
+SAMN52853293,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00136,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.843,2025-10-21T00:00:00.000
+SAMN52853292,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00133,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.833,2025-10-21T00:00:00.000
+SAMN52853291,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00130,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.826,2025-10-21T00:00:00.000
+SAMN52853289,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00121,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.800,2025-10-21T00:00:00.000
+SAMN52853288,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00120,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.790,2025-10-21T00:00:00.000
+SAMN52853286,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00117,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.766,2025-10-21T00:00:00.000
+SAMN52853285,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00111,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.756,2025-10-21T00:00:00.000
+SAMN52853281,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00100,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.690,2025-10-21T00:00:00.000
+SAMN52853280,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00093,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.676,2025-10-21T00:00:00.000
+SAMN52853279,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00091,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.663,2025-10-21T00:00:00.000
+SAMN52853278,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00090,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.650,2025-10-21T00:00:00.000
+SAMN52853276,Vibrio parahaemolyticus,2017,Germany,shrimp,NA,17-VB00087,NA,National Study Centre for Sequencing in Risk Assessment,PRJNA1336475,2025-10-21T04:33:04.626,2025-10-21T00:00:00.000
+SAMN54279782,Vibrio parahaemolyticus,2024-12,USA:MO,shrimp,NA,24MO12SH02-V1,NA,Missouri State Public Health Laboratory,PRJNA800017,2025-12-23T11:05:04.787,2025-12-23T00:00:00.000
+SAMN53530752,Vibrio parahaemolyticus,2025-11,USA:MA,shrimp,NA,25MA11SH02-VI,NA,PulseNet Next Generation Subtyping Methods Unit,PRJNA800017,2025-12-01T13:11:05.360,2025-12-01T00:00:00.000
+SAMN52852906,Vibrio parahaemolyticus,2014,Viet Nam: Ninh Thuan,shrimp pond,Penaeus vannamei,XN89,11.67387670 N 108.86295720 E,"University of Science, Viet Nam National University Ho Chi Minh City",PRJNA1347230,2025-10-21T03:06:04.497,2025-10-24T11:50:15.367

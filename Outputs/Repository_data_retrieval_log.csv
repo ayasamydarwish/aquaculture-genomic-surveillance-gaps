@@ -1,0 +1,7 @@
+file,modified,size_mb,source
+ncbi_pathogendetection_Aeromonas_raw.tsv,2026-07-12T22:23:44Z,0.98,NCBI Pathogen Detection isolates browser export
+ncbi_pathogendetection_Edwardsiella_raw.tsv,2026-07-12T22:29:40Z,0.3,NCBI Pathogen Detection isolates browser export
+ncbi_pathogendetection_Plesiomonas_raw.tsv,2026-07-12T22:31:21Z,0.22,NCBI Pathogen Detection isolates browser export
+ncbi_pathogendetection_Streptococcus_raw.tsv,2026-07-12T22:30:55Z,48.1,NCBI Pathogen Detection isolates browser export
+ncbi_pathogendetection_Vibrio_raw.tsv,2026-07-12T22:27:57Z,11.01,NCBI Pathogen Detection isolates browser export
+biosample batches (48 files),2026-12-08T21:31:25Z,0.47000000000000025,NCBI BioSample E-utilities (last batch date)

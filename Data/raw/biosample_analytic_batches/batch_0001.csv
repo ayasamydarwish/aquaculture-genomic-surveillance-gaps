@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN52920141,Aeromonas hydrophila,2024-04,China: Shaanxi,Aquaculture water environment,Micropterus salmoides,MS01,NA,Central Institute of Infection Prevention,PRJNA1348731,2025-10-26T11:03:07.150,2025-10-26T00:00:00.000
+SAMN42652225,Aeromonas hydrophila,2021-08-04,USA:MS,Brain and kidney (hybrid catfish),catfish,AQ-21-VL-NY-MS-0064,NA,"Vet-LIRN: Cornell University, Ithaca, NY",PRJNA481355,2024-07-19T16:04:04.300,2024-07-19T00:00:00.000
+SAMN40478023,Aeromonas hydrophila,missing,China:Guang Dong,diseased silver carp,Hypophthalmichthys molitrix,LP-2,NA,Fujian Agriculture and Forestry University,PRJNA1075927,2024-03-15T22:56:04.630,2024-12-10T00:50:22.387
+SAMN43453323,Aeromonas hydrophila,2023,China:Zhejiang,Water(Aquaculture),NA,WZ23S012,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:08.253,2024-11-02T00:50:25.977
+SAMN43453304,Aeromonas hydrophila,2023,China:Zhejiang,Water(Aquaculture),NA,NB23S06,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:08.080,2024-11-02T00:50:25.730
+SAMN43453295,Aeromonas dhakensis,2022,China:Zhejiang,Marsh Shrimp,NA,NB22ZX05,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.997,2024-11-02T00:50:22.900
+SAMN43453285,Aeromonas hydrophila,2023,China:Zhejiang,shrimp,NA,JX23SC020,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.903,2024-11-02T00:50:22.820
+SAMN43453276,Aeromonas dhakensis,2022,China:Zhejiang,Marsh Shrimp,NA,JX22ZX08,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.820,2024-11-02T00:50:22.743
+SAMN43453275,Aeromonas dhakensis,2022,China:Zhejiang,Marsh Shrimp,NA,JX22ZX06,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.810,2024-11-02T00:50:22.713
+SAMN43453274,Aeromonas dhakensis,2022,China:Zhejiang,Marsh Shrimp,NA,JX22ZX05,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.803,2024-11-02T00:50:22.707
+SAMN43453273,Aeromonas dhakensis,2022,China:Zhejiang,Marsh Shrimp,NA,JX22ZX04,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.793,2024-11-02T00:50:22.697
+SAMN43453271,Aeromonas dhakensis,2022,China:Zhejiang,Marsh Shrimp,NA,JX22ZX019,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.777,2024-11-02T00:50:22.680
+SAMN43453270,Aeromonas dhakensis,2022,China:Zhejiang,Marsh Shrimp,NA,JX22ZX014,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.767,2024-11-02T00:50:22.670
+SAMN43453269,Aeromonas dhakensis,2022,China:Zhejiang,Marsh Shrimp,NA,JX22ZX01,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.757,2024-11-02T00:50:22.663
+SAMN43453268,Aeromonas dhakensis,2021,China:Zhejiang,Marsh Shrimp,NA,JX21ZX05,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.750,2024-11-02T00:50:22.653
+SAMN43453255,Aeromonas hydrophila,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY040,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.630,2024-11-02T00:50:19.737
+SAMN43453252,Aeromonas hydrophila,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY038,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.603,2024-11-02T00:50:19.707
+SAMN43453240,Aeromonas dhakensis,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY02,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.490,2024-11-02T00:50:19.567
+SAMN43453217,Aeromonas hydrophila,2023,China:Zhejiang,catfish,NA,HZSC23BY02,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.270,2024-11-02T00:50:15.763
+SAMN43453215,Aeromonas hydrophila,2023,China:Zhejiang,Water(Aquaculture),NA,HZ23S089,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.253,2024-11-02T00:50:15.743
+SAMN43453214,Aeromonas hydrophila,2023,China:Zhejiang,Water(Aquaculture),NA,HZ23S061,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.243,2024-11-02T00:50:15.733
+SAMN43453213,Aeromonas hydrophila,2023,China:Zhejiang,Water(Aquaculture),NA,HZ23S04,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.233,2024-11-02T00:50:15.727
+SAMN43453209,Aeromonas hydrophila,2023,China:Zhejiang,Water(Aquaculture),NA,HZ23S018,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.197,2024-11-02T00:50:15.680
+SAMN43453208,Aeromonas hydrophila,2023,China:Zhejiang,Water(Aquaculture),NA,HZ23S017,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.190,2024-11-02T00:50:15.673
+SAMN43453207,Aeromonas hydrophila,2023,China:Zhejiang,Water(Aquaculture),NA,HZ23S016,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.180,2024-11-02T00:50:15.660
+SAMN43453180,Aeromonas dhakensis,2020,China:Zhejiang,Green Prawn,NA,HU20QX09,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:06.920,2024-11-02T00:50:25.333
+SAMN43453173,Aeromonas dhakensis,2020,China:Zhejiang,Green Prawn,NA,HU20QX023,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:06.853,2024-11-02T00:50:25.240
+SAMN43453170,Aeromonas dhakensis,2020,China:Zhejiang,Green Prawn,NA,HU20QX017,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:06.823,2024-11-02T00:50:22.637
+SAMN43453169,Aeromonas dhakensis,2020,China:Zhejiang,Green Prawn,NA,HU20QX014,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:06.813,2024-11-02T00:50:22.630
+SAMN41777883,Aeromonas dhakensis,2015-08-01,"USA: Boston, Massachusetts",whole table shrimp,Penaeus vannamei,A603,NA,Harvard Medical School,PRJNA1122179,2024-06-10T15:30:10.167,2024-06-10T00:00:00.000
+SAMN39246591,Aeromonas dhakensis,2021-08,China: Nanchang city in Jiangxi Province,Grass carp farm,grass carp,202108C2,28.32 N 115.65 E,Jiangxi Fisheries Research Institute,PRJNA1060866,2024-01-04T01:04:07.493,2024-01-05T00:00:00.000
+SAMN21893820,Aeromonas hydrophila,2018-10-12,China,liver of intussusception fish,Channel Catfish,Ah27,NA,Guizhou Academy of Agricultural Sciences,PRJNA767203,2021-09-29T03:24:03.700,2022-06-22T18:42:26.640
+SAMN07430307,Aeromonas veronii,2015-09-08,Greece: Argolis,Kidney of diseased fish,Dicentrarchus labrax,NS2,37.4500 N 23.0651 E,Hellenic Centre for Marine Research,PRJNA396650,2017-08-01T02:44:05.403,2019-02-01T00:00:00.000
+SAMN07430296,Aeromonas veronii,2009,Turkey: Aegean Sea,Kidney of diseased fish,Dicentrarchus labrax,BIOO50A,37.2437 N 27.4781 E,Hellenic Centre for Marine Research,PRJNA396650,2017-08-01T02:20:06.260,2019-02-01T00:00:00.000
+SAMN07430239,Aeromonas veronii,2015-11-23,Greece: Argolis,Kidney of diseased fish,Dicentrarchus labrax,NS_6.15.2,37.4508 N 23.0657 E,Hellenic Centre for Marine Research,PRJNA396650,2017-08-01T02:08:49.943,2019-02-01T00:00:00.000
+SAMN07375275,Aeromonas veronii,2015-09-28,Greece: Kalymnos,Kidney of diseased fish,Dicentrarchus labrax,VCK_1,36.9678 N 27.0484 E,Hellenic Centre for Marine Research,,2017-07-21T07:35:05.216,2018-08-01T00:00:00.000
+SAMN07375086,Aeromonas veronii,2015-11-09,Greece: Agathonisi,Kidney of diseased fish,Dicentrarchus labrax,AG_5.28.6,37.4731 N 26.9909 E,Hellenic Centre for Marine Research,,2017-07-21T04:48:02.946,2018-08-01T00:00:00.000
+SAMN07357136,Aeromonas veronii,2009,Greece: Argolis,Kidney of diseased fish,Dicentrarchus labrax,PDB,37.4631 N 23.0473 E,Hellenic Centre for Marine Research,,2017-07-17T07:00:04.386,2018-08-01T00:00:00.000
+SAMN15915553,Aeromonas hydrophila,2009-05,Brazil: Sobradinho,aquaculture system,Oreochromis niloticus,Ah_On16M,9.471846 S 40.799612 W,UFMG,PRJNA659562,2020-08-26T19:57:05.180,2020-08-26T00:00:00.000
+SAMN15915372,Aeromonas hydrophila,2009-05,Brazil: Sobradinho,aquaculture system,Oreochromis niloticus,Ah_On23M,9.471846 S 40.799612 W,UFMG,PRJNA659551,2020-08-26T18:39:05.230,2020-08-26T00:00:00.000
+SAMN13926349,Aeromonas hydrophila,2019-02-22,USA: California,fish,NA,3019,37.88 N 122.30 W,USDA,PRJNA528964,2020-01-27T03:48:05.820,2021-02-28T00:50:24.720
+SAMN03018688,Aeromonas veronii,2013-01-09,Japan: Tondabayashi,pond water,NA,ARB3,NA,Osaka Ohtani University,,2014-09-03T22:56:25.300,2014-09-03T00:00:00.000
+SAMN10245532,Aeromonas hydrophila,2018-04,China: Anshan,fish,NA,AS11,40.28 N 123.28 E,Dalian Ocean University,PRJNA496566,2018-10-15T21:57:05.590,2019-10-01T00:00:00.000
+SAMN11533742,Aeromonas veronii,2018,China: Changsha,intestines of sick fish,Carassius auratus,WB12,28.13 N 112.55 E,Hunan Normal University,,2019-04-29T21:17:06.480,2019-04-29T00:00:00.000
+SAMN10389897,Aeromonas veronii,2018,USA:Mississippi,catfish,NA,MS-18-37,NA,College of Veterinary Medicine,PRJNA504296,2018-11-06T17:13:03.487,2018-11-06T00:00:00.000
+SAMN07357117,Aeromonas veronii,2009,Greece: Argolis,Kidney of diseased fish,Dicentrarchus labrax,NS,37.4631 N 23.0473 E,Hellenic Centre for Marine Research,,2017-07-17T05:53:05.017,2018-08-01T00:50:34.253
+SAMN05187193,Aeromonas hydrophila,1980,Canada,moribund fish,NA,AH-1,NA,Universitat de Barcelona,,2016-05-30T10:48:02.570,2016-07-20T06:44:54.510
+SAMN04967902,Aeromonas hydrophila,2010,USA,catfish,NA,Arkansas 2010,NA,Mississippi State University,,2016-05-10T14:41:02.463,2016-05-11T13:16:07.993
+SAMN04967900,Aeromonas hydrophila,1997,USA,Tilapia,NA,MN98-04,NA,Mississippi State University,,2016-05-10T14:31:02.193,2016-05-11T13:16:59.443
+SAMN04967787,Aeromonas hydrophila,1997,USA,Tilapia,NA,AL97-91,NA,Mississippi State University,,2016-05-10T13:47:02.783,2016-05-11T13:16:59.287

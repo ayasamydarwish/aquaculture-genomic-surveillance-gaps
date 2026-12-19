@@ -1,0 +1,7 @@
+dataset,outcome,year_coef,year_p,n
+raw (all isolates),carbapenemase (Firth),0.06261918256199583,1,2361
+raw (all isolates),cephalosporin_R (GLM),-0.037514301656056764,0.4699490533797085,2361
+raw (all isolates),quinolone_R (GLM),0.033790404967773545,0.3176246984073064,2361
+cluster-deduplicated,carbapenemase (Firth),0.062411920196868906,1,2295
+cluster-deduplicated,cephalosporin_R (GLM),0.08711498596432148,0.24095551940993518,2295
+cluster-deduplicated,quinolone_R (GLM),0.046915362713973376,0.22148712526800488,2295

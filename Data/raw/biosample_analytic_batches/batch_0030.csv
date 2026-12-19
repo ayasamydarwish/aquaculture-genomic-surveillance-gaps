@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN26198540,Vibrio vulnificus,2019,USA:KS,SHRIMP (SH),NA,19KS02SH04-2,not collected,FDA-CVM,PRJNA590891,2022-02-23T13:47:06.380,2022-03-29T00:00:00.000
+SAMN07515200,Vibrio vulnificus,2017-07,USA,tilapia,NA,WAPHLVBRA00020,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA355116,2017-08-17T15:41:08.826,2017-08-17T00:00:00.000
+SAMN07515196,Vibrio vulnificus,2017-07,USA,fish,NA,WAPHLVBRA00012,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA355116,2017-08-17T15:41:05.540,2017-08-17T00:00:00.000
+SAMN07515193,Vibrio vulnificus,2017-07,USA,fish,NA,WAPHLVBRA00013,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA355116,2017-08-17T15:40:08.203,2017-08-17T00:00:00.000
+SAMD00506751,Vibrio vulnificus,2020-02-03,Japan:Kanagawa,homogenised shrimp,shrimp,VV20-8B-2,NA,"Graduate School of Integrated sciences for Life, Hiroshima University",PRJDB11927,2022-07-01T14:05:53.497,2022-07-01T00:00:00.000
+SAMN28767346,Vibrio vulnificus,2015,Viet Nam,raw shrimp,NA,ISF-199-6,not collected,Health Canada,PRJNA843723,2022-05-30T15:29:04.490,2022-08-24T00:00:00.000
+SAMN20892924,Vibrio vulnificus,2012-05-10,China:Zhanjiang,prawns,NA,MCCC 1A08743,21.16 N 110.21 E,Second Military Medical University,PRJNA756581,2021-08-20T21:44:05.943,2022-03-31T00:50:47.720
+SAMN13241754,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:08.120,2019-12-01T00:50:26.673
+SAMN13241753,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:08.103,2019-12-01T00:50:26.660
+SAMN13241752,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:08.087,2019-12-01T00:50:26.660
+SAMN13241751,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:08.070,2019-12-01T00:50:26.643
+SAMN13241750,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:08.047,2019-12-01T00:50:26.627
+SAMN13241749,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:08.030,2019-12-01T00:50:26.627
+SAMN13241748,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:08.013,2019-12-01T00:50:20.503
+SAMN13241747,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:08.000,2019-12-01T00:50:20.487
+SAMN13241746,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.983,2019-12-01T00:50:20.487
+SAMN13241745,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.967,2019-12-01T00:50:20.470
+SAMN13241744,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.950,2019-12-01T00:50:20.457
+SAMN13241743,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.937,2019-12-01T00:50:20.457
+SAMN13241742,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.923,2019-12-01T00:50:20.440
+SAMN13241741,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.907,2019-12-01T00:50:20.423
+SAMN13241740,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.890,2019-12-01T00:50:20.423
+SAMN13241739,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.877,2019-12-01T00:50:20.410
+SAMN13241738,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.860,2019-12-01T00:50:20.393
+SAMN13241737,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.843,2019-12-01T00:50:20.393
+SAMN13241736,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.830,2019-12-01T00:50:20.377
+SAMN13241735,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.813,2019-12-01T00:50:20.377
+SAMN13241734,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.800,2019-12-01T00:50:20.360
+SAMN13241733,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.777,2019-12-01T00:50:20.347
+SAMN13241732,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.760,2019-12-01T00:50:20.347
+SAMN13241730,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.727,2019-12-01T00:50:20.313
+SAMN13241729,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.713,2019-12-01T00:50:20.313
+SAMN13241728,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.697,2019-12-01T00:50:20.300
+SAMN13241727,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.683,2019-12-01T00:50:20.283
+SAMN13241726,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.667,2019-12-01T00:50:20.283
+SAMN13241725,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.650,2019-12-01T00:50:20.267
+SAMN13241724,Vibrio vulnificus,2015,China:Zhoushan,shellfish,NA,NA,30.17 N 122.40 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.637,2019-12-01T00:50:20.253
+SAMN13241714,Vibrio vulnificus,2012-07-12,Japan,shrimp,NA,NA,36.28 N 139.08 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.480,2019-12-01T00:50:14.860
+SAMN13241712,Vibrio vulnificus,2016-09,China:Beijing,shellfish,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.443,2019-12-01T00:50:14.847
+SAMN13241711,Vibrio vulnificus,2016-09,China:Beijing,shrimp,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.403,2019-12-01T00:50:14.847
+SAMN13241709,Vibrio vulnificus,2016-09,China:Beijing,shellfish,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.373,2019-12-01T00:50:14.813
+SAMN13241708,Vibrio vulnificus,2016-09,China:Beijing,Mantis Shrimp,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.360,2019-12-01T00:50:14.813
+SAMN13241707,Vibrio vulnificus,2016-09,China:Beijing,shellfish,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.340,2019-12-01T00:50:14.800
+SAMN13241706,Vibrio vulnificus,2016-09,China:Beijing,shrimp,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.280,2019-12-01T00:50:14.783
+SAMN13241704,Vibrio vulnificus,2016-09,China:Beijing,shrimp,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.163,2019-12-01T00:50:14.767
+SAMN13241703,Vibrio vulnificus,2016-09,China:Beijing,shellfish,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:07.150,2019-12-01T00:50:14.753
+SAMN13241697,Vibrio vulnificus,2016-09,China:Beijing,shrimp,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:06.770,2019-12-01T00:50:14.707
+SAMN13241696,Vibrio vulnificus,2016-09,China:Beijing,shrimp,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:06.753,2019-12-01T00:50:14.690
+SAMN13241692,Vibrio vulnificus,2016-09,China:Beijing,shrimp,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:06.690,2019-12-01T00:50:14.660
+SAMN13241689,Vibrio vulnificus,2016-09,China:Beijing,shrimp,NA,NA,39.91 N 116.39 E,Anhui Medical University,PRJNA588308,2019-11-07T20:32:06.647,2019-12-01T00:50:14.627

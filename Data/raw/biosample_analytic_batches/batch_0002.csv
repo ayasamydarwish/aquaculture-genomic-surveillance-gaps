@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN43167458,Aeromonas veronii,2021-08-23,USA:FL,Gills (Lepomis auritus),Lepomis auritus,AQ-21-VL-NY-FL-0043,NA,"Vet-LIRN: Cornell University, Ithaca, NY",PRJNA481355,2024-08-13T17:17:04.556,2024-08-13T00:00:00.000
+SAMN43453326,Aeromonas veronii,2023,China:Zhejiang,Water(Aquaculture),NA,WZ23S017,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:08.280,2024-11-02T00:50:26.010
+SAMN43453325,Aeromonas veronii,2023,China:Zhejiang,Water(Aquaculture),NA,WZ23S016,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:08.270,2024-11-02T00:50:26.000
+SAMN43453300,Aeromonas veronii,2023,China:Zhejiang,Water(Aquaculture),NA,NB23S002,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:08.043,2024-11-02T00:50:25.673
+SAMN43453299,Aeromonas veronii,2023,China:Zhejiang,Water(Aquaculture),NA,NB23S001,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:08.033,2024-11-02T00:50:25.657
+SAMN43453294,Aeromonas veronii,2022,China:Zhejiang,Marsh Shrimp,NA,NB22ZX03,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.987,2024-11-02T00:50:22.893
+SAMN43453289,Aeromonas veronii,2023,China:Zhejiang,Grass Carp,NA,JX23SC034,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.940,2024-11-02T00:50:22.853
+SAMN43453288,Aeromonas veronii,2023,China:Zhejiang,Grass Carp,NA,JX23SC033,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.933,2024-11-02T00:50:22.847
+SAMN43453284,Aeromonas veronii,2023,China:Zhejiang,Grass Carp,NA,JX23SC016,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.897,2024-11-02T00:50:22.813
+SAMN43453283,Aeromonas veronii,2023,China:Zhejiang,Grass Carp,NA,JX23SC015,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.887,2024-11-02T00:50:22.803
+SAMN43453281,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,JX23SC012,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.867,2024-11-02T00:50:22.787
+SAMN43453279,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,JX23SC010,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.850,2024-11-02T00:50:22.770
+SAMN43453278,Aeromonas veronii,2022,China:Zhejiang,Marsh Shrimp,NA,JX22ZX16,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.840,2024-11-02T00:50:22.760
+SAMN43453277,Aeromonas veronii,2022,China:Zhejiang,Marsh Shrimp,NA,JX22ZX09,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.830,2024-11-02T00:50:22.753
+SAMN43453259,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY08,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.667,2024-11-02T00:50:19.783
+SAMN43453256,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY041,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.640,2024-11-02T00:50:19.750
+SAMN43453254,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY04,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.620,2024-11-02T00:50:19.730
+SAMN43453251,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY037,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.593,2024-11-02T00:50:19.693
+SAMN43453246,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY026,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.547,2024-11-02T00:50:19.630
+SAMN43453245,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY025,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.537,2024-11-02T00:50:19.620
+SAMN43453242,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY021,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.507,2024-11-02T00:50:19.583
+SAMN43453239,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY019,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.480,2024-11-02T00:50:19.550
+SAMN43453238,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY018,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.470,2024-11-02T00:50:19.543
+SAMN43453237,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY016,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.460,2024-11-02T00:50:19.530
+SAMN43453236,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY015,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.450,2024-11-02T00:50:19.517
+SAMN43453235,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY014,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.440,2024-11-02T00:50:19.500
+SAMN43453233,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY011,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.423,2024-11-02T00:50:15.943
+SAMN43453232,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23JY010,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.413,2024-11-02T00:50:15.933
+SAMN43453229,Aeromonas veronii,2023,China:Zhejiang,Blackfish,NA,HZSC23HY07,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.387,2024-11-02T00:50:15.900
+SAMN43453225,Aeromonas veronii,2023,China:Zhejiang,Crucian Carp,NA,HZSC23HSY03,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.350,2024-11-02T00:50:15.857
+SAMN43453220,Aeromonas veronii,2023,China:Zhejiang,catfish,NA,HZSC23BY07,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.300,2024-11-02T00:50:15.800
+SAMN43453216,Aeromonas veronii,2023,China:Zhejiang,catfish,NA,HZSC23BY01,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.263,2024-11-02T00:50:15.757
+SAMN43453212,Aeromonas veronii,2023,China:Zhejiang,Water(Aquaculture),NA,HZ23S03,NA,University of Chinese Academy of Sciences,PRJNA1155236,2024-09-01T22:57:07.227,2024-11-02T00:50:15.713
+SAMN43496132,Aeromonas veronii bv. sobria,2022-05,Kenya: Narok,Fish Pond,NA,A4,NA,University of Nairobi,PRJNA1156617,2024-09-04T11:14:06.920,2024-09-04T00:00:00.000
+SAMN41794270,Aeromonas veronii,2011-09,"Philippines: Binangonan, Rizal",fingerling,Oreochromis niloticus,DFR01,NA,University of the Philippines Diliman,PRJNA1122951,2024-06-12T02:39:03.856,2024-06-12T00:00:00.000
+SAMEA6623859,Aeromonas veronii,2013-05,France,zebrafish larva,Danio rerio,NA,NA,EBI,,2020-09-29T14:07:41.026,2020-09-28T00:00:00.000
+SAMEA6623852,Aeromonas veronii,2013-05,France,zebrafish larva,Danio rerio,NA,NA,EBI,,2020-09-29T14:07:40.856,2020-09-28T00:00:00.000
+SAMN37740348,Aeromonas veronii,2019-06-18,Belarus: Minsk region,spleen of prussian carp,NA,BIM B-1812,NA,The Institute of Microbiology of the National Academy of Sciences of Belarus,PRJNA1026471,2023-10-10T07:53:05.900,2023-10-10T00:00:00.000
+SAMN37015374,Aeromonas veronii,2017-09,"China: Hunan, Changsha",diseased fish,Carassius auratus,HS1906,NA,Hunan Normal University,PRJNA1006179,2023-08-17T03:56:03.456,2023-08-17T00:00:00.000
+SAMN31151475,Aeromonas veronii,2021-10-01,"USA:Auburn, Alabama",diseased catfish,Ictalurus punctatus,ALP17-18,32.59148064 N 85.50816919 W,USDA,PRJNA887054,2022-10-04T13:32:04.240,2022-11-19T18:39:37.610
+SAMN31151459,Aeromonas veronii,2021-10-01,"USA:Auburn, Alabama",diseased catfish,Ictalurus punctatus,ALP17-17,32.59137217 N 85.50837304 W,USDA,PRJNA887053,2022-10-04T13:26:17.723,2022-11-19T18:39:37.603
+SAMN31151339,Aeromonas veronii,2022-10-01,"USA:Auburn, Alabama",kidney of diseased catfish,Ictalurus punctatus,ML-10-202,32.59141737 N 85.50775076 W,USDA,PRJNA887043,2022-10-04T13:00:06.993,2022-11-19T18:39:37.593
+SAMN31151319,Aeromonas veronii,2021-10-01,"USA:Auburn, Alabama",kidney of diseased catfish,Ictalurus punctatus,ALH17-23,32.59143545 N 85.50833012 W,USDA,PRJNA887040,2022-10-04T12:54:04.780,2022-11-19T18:39:37.587
+SAMN31151302,Aeromonas veronii,2021-10-01,"USA:Auburn, Alabama",gut of diseased catfish,Ictalurus punctatus,ALH17-19,32.59143545 N 85.50825502 W,USDA,PRJNA887037,2022-10-04T12:47:05.443,2022-11-19T18:39:37.580
+SAMN31150018,Aeromonas veronii,2021-10-01,"USA:Auburn, Alabama",cultured from catfish,Ictalurus punctatus,ALG10-089,32.59149872 N 85.50843741 W,USDA,PRJNA887023,2022-10-04T12:10:05.027,2022-11-19T18:39:37.570
+SAMN31141795,Aeromonas veronii,2021-10-01,"USA: Auburn, Alabama",gut of healthy catfish,Ictalurus punctatus,ALD17-04,32.59138332 N 85.50838676 W,USDA,PRJNA886743,2022-10-03T17:43:04.410,2022-11-19T18:39:37.560
+SAMN30169654,Aeromonas veronii,2020-09,Spain,Pet fish,Astronotus ocellatus,0.14,41.07 N 1.15 E,Auburn University,PRJNA866553,2022-08-05T17:25:05.040,2022-08-05T00:00:00.000
+SAMN07488421,Aeromonas veronii,2016-09-27,Greece: Astakos,kidney of diseased fish,Dicentrarchus labrax,NS22,38.480974 N 21.037771 E,Hellenic Centre for Marine Research,PRJNA396650,2017-08-10T02:00:06.476,2019-08-29T00:00:00.000
+SAMN07488420,Aeromonas veronii,2016-09-27,Greece: Astakos,kidney of diseased fish,Dicentrarchus labrax,NS13,38.480974 N 21.037771 E,Hellenic Centre for Marine Research,PRJNA396650,2017-08-10T01:52:11.546,2019-08-29T00:00:00.000
+SAMN11445140,Aeromonas veronii,2015-01-29,Greece: Xanthi,aquaculture (freshwater),Xiphophorus helleri,XU1,NA,Hellenic Centre for Marine Research,PRJNA396650,2019-04-17T01:51:04.450,2019-04-17T00:00:00.000

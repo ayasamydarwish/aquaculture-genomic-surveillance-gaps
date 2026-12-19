@@ -1,0 +1,934 @@
+genus_file,src,n
+Aeromonas,stool,347
+Aeromonas,aquatic products,118
+Aeromonas,kidney,100
+Aeromonas,blood,73
+Aeromonas,the ras atlantic salmon facility,63
+Aeromonas,infected tissue,56
+Aeromonas,feces,51
+Aeromonas,salmon,36
+Aeromonas,"kidney, liver",34
+Aeromonas,shrimp,33
+Aeromonas,freshwater,29
+Aeromonas,pangasianodon hypophthalmus,29
+Aeromonas,water,27
+Aeromonas,plasma,26
+Aeromonas,crop of hirudo verbana leech from fda-approved distributor,24
+Aeromonas,bile,22
+Aeromonas,raw sewage,21
+Aeromonas,tilapia,20
+Aeromonas,digestive tract,19
+Aeromonas,yellow croaker,19
+Aeromonas,vegetable,18
+Aeromonas,gill,17
+Aeromonas,wastewater,16
+Aeromonas,pork raw meat,15
+Aeromonas,food,14
+Aeromonas,fresh water,14
+Aeromonas,hospital sewage,14
+Aeromonas,retail store,14
+Aeromonas,fish,13
+Aeromonas,large yellow croaker,13
+Aeromonas,rectal swab,13
+Aeromonas,spleen,13
+Aeromonas,evolutionary experiment of in vitro adaptation of pathogenic isolate from aquaculture fish,12
+Aeromonas,razor clam,12
+Aeromonas,river water,12
+Aeromonas,upper respiratory tract,12
+Aeromonas,toilet/hopper water,10
+Aeromonas,chicken raw meat,9
+Aeromonas,liver,9
+Aeromonas,wound swab,9
+Aeromonas,pond,8
+Aeromonas,sea bass,8
+Aeromonas,catfish,7
+Aeromonas,shellfish,7
+Aeromonas,wound,7
+Aeromonas,activated sludge,6
+Aeromonas,blood culture,6
+Aeromonas,diseased channel catfish (motile aeromonas septicemia),6
+Aeromonas,municipal wastewater,6
+Aeromonas,oyster,6
+Aeromonas,patient wound associated with leech therapy,6
+Aeromonas,retail sushi,6
+Aeromonas,tilapia filet,6
+Aeromonas,bodies,5
+Aeromonas,brain and kidney,5
+Aeromonas,gut,5
+Aeromonas,lake wilcox,5
+Aeromonas,meat,5
+Aeromonas,rearing water,5
+Aeromonas,river don,5
+Aeromonas,salmon filet,5
+Aeromonas,skin,5
+Aeromonas,sputum,5
+Aeromonas,tissue,5
+Aeromonas,waterfall,5
+Aeromonas,cattle farm,4
+Aeromonas,closed old iron ore mine,4
+Aeromonas,freshwater lake,4
+Aeromonas,intestine,4
+Aeromonas,kidney and spleen,4
+Aeromonas,kidney/liver,4
+Aeromonas,mosquito larval water,4
+Aeromonas,"recreational, fresh water kettle lake",4
+Aeromonas,salmon fillet,4
+Aeromonas,spinach,4
+Aeromonas,spring water,4
+Aeromonas,tissue pool,4
+Aeromonas,urine,4
+Aeromonas,wet market,4
+Aeromonas,abdomen,3
+Aeromonas,abscess,3
+Aeromonas,blood cockle (internal),3
+Aeromonas,bronchoalveolar lavage,3
+Aeromonas,clinical,3
+Aeromonas,cloacal swab,3
+Aeromonas,dog conch,3
+Aeromonas,environment,3
+Aeromonas,human gut,3
+Aeromonas,not available: to be reported later,3
+Aeromonas,pahang river,3
+Aeromonas,plumbing,3
+Aeromonas,pooled tissue,3
+Aeromonas,poultry food,3
+Aeromonas,river,3
+Aeromonas,rocket,3
+Aeromonas,salmon loins,3
+Aeromonas,sink drain swab,3
+Aeromonas,snapper,3
+Aeromonas,whelks,3
+Aeromonas,abcess fluid,2
+Aeromonas,aeromonas salmonicida j223 after thermal shock,2
+Aeromonas,ascites,2
+Aeromonas,brain,2
+Aeromonas,chicken meat,2
+Aeromonas,clam,2
+Aeromonas,coelom,2
+Aeromonas,coelomic,2
+Aeromonas,combined sewer,2
+Aeromonas,dairy industry chain cow barn bedding,2
+Aeromonas,drainage fluid,2
+Aeromonas,environmental,2
+Aeromonas,fecal sample,2
+Aeromonas,glossogobius,2
+Aeromonas,"liver, kidney, and spleen",2
+Aeromonas,microcrustacean,2
+Aeromonas,mosquito,2
+Aeromonas,myocastor coypus,2
+Aeromonas,nose,2
+Aeromonas,pork,2
+Aeromonas,pus,2
+Aeromonas,river's water,2
+Aeromonas,salmon filets,2
+Aeromonas,sediment,2
+Aeromonas,stormwater drain,2
+Aeromonas,surface water,2
+Aeromonas,swimming pool backwash,2
+Aeromonas,tialapia,2
+Aeromonas,tilapia fillet,2
+Aeromonas,ulcer,2
+Aeromonas,abdominal fluid,1
+Aeromonas,alligator water tank,1
+Aeromonas,american alligator's water tank,1
+Aeromonas,aquarium tank where leeches were housed prior to leech therapy,1
+Aeromonas,aquatic sediment,1
+Aeromonas,aquculture system,1
+Aeromonas,arctic shell (meat),1
+Aeromonas,arctic shell (shell),1
+Aeromonas,artesian well water,1
+Aeromonas,ascitic fluid,1
+Aeromonas,biodigester waste,1
+Aeromonas,bone fragment,1
+Aeromonas,"brain, kidney",1
+Aeromonas,bronchial secretion,1
+Aeromonas,brook charr,1
+Aeromonas,caatinga biome,1
+Aeromonas,cerebrospinal fluid,1
+Aeromonas,chicken,1
+Aeromonas,clam (internal),1
+Aeromonas,clam (surface),1
+Aeromonas,clinical isolate,1
+Aeromonas,clinical sample,1
+Aeromonas,clinical sample from a hospital setting,1
+Aeromonas,clocal swab,1
+Aeromonas,"colon, kidney, and liver of corn snake, beijing, china.",1
+Aeromonas,crop of hirudo leech from another distributor (biebertaler blutegelzucht),1
+Aeromonas,crystal cave,1
+Aeromonas,csf,1
+Aeromonas,cyprinids,1
+Aeromonas,dairy industry chain cow barn watering (trough),1
+Aeromonas,dairy industry chain tmr feed,1
+Aeromonas,dairyfarm,1
+Aeromonas,diarrheal snake diarrheal snake in hunan,1
+Aeromonas,diarrheic neonatal swine,1
+Aeromonas,disc,1
+Aeromonas,diseased bluegill,1
+Aeromonas,diseased frog,1
+Aeromonas,diseased striped catfish,1
+Aeromonas,distraction arm of instrument used on patient during surgery,1
+Aeromonas,drainage,1
+Aeromonas,drinking tap water,1
+Aeromonas,drinking water,1
+Aeromonas,duck meat,1
+Aeromonas,dysentery patient,1
+Aeromonas,"environment, lake water",1
+Aeromonas,epinephelus coioiaes,1
+Aeromonas,external lesions swabs,1
+Aeromonas,extremely polluted river water,1
+Aeromonas,exudate from surgical wound,1
+Aeromonas,eye/heart/kidney,1
+Aeromonas,faces,1
+Aeromonas,fish viscera,1
+Aeromonas,forehead abscess,1
+Aeromonas,gill (lepomis auritus),1
+Aeromonas,gill swab,1
+Aeromonas,grass carp,1
+Aeromonas,"greensboro, alabama",1
+Aeromonas,gut content,1
+Aeromonas,gut contents,1
+Aeromonas,gutting machine in salmon factory,1
+Aeromonas,hairtail,1
+Aeromonas,head kidney,1
+Aeromonas,"head kidney, spleen",1
+Aeromonas,healthy gut,1
+Aeromonas,heart,1
+Aeromonas,hepatopancreas,1
+Aeromonas,hepatopancreas and intestine,1
+Aeromonas,high altitude glacial lake,1
+Aeromonas,high touch surfaces,1
+Aeromonas,horse dung,1
+Aeromonas,human,1
+Aeromonas,human urine,1
+Aeromonas,imported fresh produce 1,1
+Aeromonas,imported fresh produce 2,1
+Aeromonas,imported fresh produce 3,1
+Aeromonas,imported fresh produce 4,1
+Aeromonas,influent wastewater at wwtp,1
+Aeromonas,injured eye,1
+Aeromonas,insect gut,1
+Aeromonas,intestinal biopsy,1
+Aeromonas,intestinal tract,1
+Aeromonas,iris tissue,1
+Aeromonas,kidney liver,1
+Aeromonas,knee discharge,1
+Aeromonas,knee swab,1
+Aeromonas,"kottapuram lake, kerala, india",1
+Aeromonas,laboratory reference strain,1
+Aeromonas,lake pamvotis surface sentiment,1
+Aeromonas,lake water from xianxi lake,1
+Aeromonas,large yellow croaker (internal),1
+Aeromonas,large yellow croaker (meat),1
+Aeromonas,large yellow croaker (surface),1
+Aeromonas,larvae,1
+Aeromonas,leg,1
+Aeromonas,lesion,1
+Aeromonas,lesions of schizothorax grahami suffering from ulcer disease,1
+Aeromonas,"liver, spleen and kidney",1
+Aeromonas,"liver,spleen and kidney",1
+Aeromonas,lobster,1
+Aeromonas,mangrove plant,1
+Aeromonas,market,1
+Aeromonas,microbial mat,1
+Aeromonas,microcystis bloom in lake kinneret,1
+Aeromonas,milk,1
+Aeromonas,moribund parabramis pekinensis,1
+Aeromonas,mouth,1
+Aeromonas,mouth lesion,1
+Aeromonas,mucosal pool,1
+Aeromonas,muscle tissue,1
+Aeromonas,nasal mucosal swab,1
+Aeromonas,nasal swab,1
+Aeromonas,not available,1
+Aeromonas,organ,1
+Aeromonas,organic broccoli slaw,1
+Aeromonas,organic kale,1
+Aeromonas,patient wound isolate associated with medicinal leech therapy,1
+Aeromonas,pelvis,1
+Aeromonas,peri-rectal,1
+Aeromonas,peripancreatic fluid,1
+Aeromonas,perirectal swab,1
+Aeromonas,peritoneal abscess,1
+Aeromonas,peritoneal fluid,1
+Aeromonas,pla,1
+Aeromonas,pool water,1
+Aeromonas,poultry farm,1
+Aeromonas,poultry farm soil,1
+Aeromonas,puncture specimen of the lower leg,1
+Aeromonas,raw wastewater,1
+Aeromonas,rectal swab of hawksbill turtle,1
+Aeromonas,reproductive fluid,1
+Aeromonas,residual limb_stump,1
+Aeromonas,rock biofilm and bottom sediments,1
+Aeromonas,salmo salar adult,1
+Aeromonas,salmo salar smolt,1
+Aeromonas,salt marsh,1
+Aeromonas,scales,1
+Aeromonas,scallops,1
+Aeromonas,sea,1
+Aeromonas,seawater,1
+Aeromonas,sewage,1
+Aeromonas,shang hai,1
+Aeromonas,silurus asotus,1
+Aeromonas,single cell,1
+Aeromonas,sink,1
+Aeromonas,sink-1bs,1
+Aeromonas,skin lesion,1
+Aeromonas,skin mucus,1
+Aeromonas,snail,1
+Aeromonas,soil,1
+Aeromonas,specimen from wound,1
+Aeromonas,spoiled flesh,1
+Aeromonas,sputum of drowning victim,1
+Aeromonas,stool sample,1
+Aeromonas,stray dog fecal sample,1
+Aeromonas,swab,1
+Aeromonas,swab (wound),1
+Aeromonas,swine raw liver,1
+Aeromonas,t-tube fluid,1
+Aeromonas,the kidney of aristichthys nobilis,1
+Aeromonas,the liver of hypophthalmichthys molitrix,1
+Aeromonas,tilapia filets,1
+Aeromonas,tilapia fish,1
+Aeromonas,tin of milk with fishy odor,1
+Aeromonas,treated wastewater,1
+Aeromonas,trout (salmo trutta),1
+Aeromonas,underground water,1
+Aeromonas,unknown (isolate),1
+Aeromonas,unspecified diagnostic sample,1
+Aeromonas,viscera,1
+Aeromonas,wastewater influent,1
+Aeromonas,wastewater treatment plant,1
+Edwardsiella,feces,24
+Edwardsiella,"brain, kidney",23
+Edwardsiella,kidney,23
+Edwardsiella,brain (ictalurus punctatus x ictalurus furcatus),11
+Edwardsiella,brain and kidney (ictalurus punctatus x ictalurus furcatus),11
+Edwardsiella,brain and kidney,9
+Edwardsiella,liver,6
+Edwardsiella,sediment,6
+Edwardsiella,brain,5
+Edwardsiella,blood,4
+Edwardsiella,brain and kidney (ictalurus punctatus),4
+Edwardsiella,hybrid striped bass,2
+Edwardsiella,not available: to be reported later,2
+Edwardsiella,rectal swab,2
+Edwardsiella,asian swamp eel,1
+Edwardsiella,"brain, kideny",1
+Edwardsiella,"brazil: north of parana's state, psciculture",1
+Edwardsiella,cell culture,1
+Edwardsiella,coelomic,1
+Edwardsiella,diseased striped catfish,1
+Edwardsiella,eyes,1
+Edwardsiella,freshwater fish pond,1
+Edwardsiella,frog farm sediment,1
+Edwardsiella,homo sapiens,1
+Edwardsiella,hybrid catfish,1
+Edwardsiella,laboratory transconjugant,1
+Edwardsiella,liver of diseased micropterus salmoides,1
+Edwardsiella,organ (brain),1
+Edwardsiella,siamese crocodiles,1
+Edwardsiella,siniperca chuatsi,1
+Edwardsiella,spleen of diseased olive flounder,1
+Edwardsiella,stool,1
+Edwardsiella,tissue,1
+Streptococcus,sterile site,62470
+Streptococcus,blood,24795
+Streptococcus,hospital,14244
+Streptococcus,human,6807
+Streptococcus,nasopharynx,6241
+Streptococcus,nasopharyngeal,3588
+Streptococcus,np swab,3447
+Streptococcus,csf,2710
+Streptococcus,normally sterile site,2189
+Streptococcus,clinical samples,1963
+Streptococcus,np,1675
+Streptococcus,sputum,1601
+Streptococcus,nasopharyngeal swab,1502
+Streptococcus,patient clinical specimen,1501
+Streptococcus,throat,1327
+Streptococcus,pig,1103
+Streptococcus,not known,1077
+Streptococcus,throat swab,1051
+Streptococcus,oropharynx,937
+Streptococcus,recto-vaginal,914
+Streptococcus,not available,863
+Streptococcus,skin,842
+Streptococcus,other,832
+Streptococcus,clinical,739
+Streptococcus,pig farm,698
+Streptococcus,nasophaynx,630
+Streptococcus,respiratory,605
+Streptococcus,cerebrospinal fluid,602
+Streptococcus,pleural fluid,584
+Streptococcus,lung,577
+Streptococcus,wound,543
+Streptococcus,pharynx,513
+Streptococcus,pharyngeal exudate,456
+Streptococcus,brain,451
+Streptococcus,respiratory specimens,447
+Streptococcus,equine,443
+Streptococcus,tissue,431
+Streptococcus,bronchoalveolar lavage fluid,418
+Streptococcus,blood/csf,341
+Streptococcus,blood culture,300
+Streptococcus,abscess,297
+Streptococcus,urine,294
+Streptococcus,milk,279
+Streptococcus,"human, blood",274
+Streptococcus,ear discharge,265
+Streptococcus,tonsil,263
+Streptococcus,farm,252
+Streptococcus,oral cavity,243
+Streptococcus,middle ear fluid,239
+Streptococcus,clinical specimen,221
+Streptococcus,farm animal isolate,219
+Streptococcus,tonsil swab,218
+Streptococcus,vagina/rectal,208
+Streptococcus,wound/abscess,190
+Streptococcus,"skin, soft tissue infection",189
+Streptococcus,sterile_site_blood,187
+Streptococcus,csf & blood,186
+Streptococcus,vaginal swab,167
+Streptococcus,south tunisia,164
+Streptococcus,patient,157
+Streptococcus,nasal swab,150
+Streptococcus,dental plaque,143
+Streptococcus,respiratory tract,143
+Streptococcus,pus,138
+Streptococcus,skin sore / abscess / burns / iv site,137
+Streptococcus,france,130
+Streptococcus,synovial fluid,124
+Streptococcus,vaginal-rectal swab,124
+Streptococcus,'missing',119
+Streptococcus,aspirate,114
+Streptococcus,vaginal-rectal,113
+Streptococcus,pig tissue,109
+Streptococcus,csf or blood culture,102
+Streptococcus,human blood,102
+Streptococcus,nasal,101
+Streptococcus,not available: to be reported later,101
+Streptococcus,fluid,98
+Streptococcus,community acquired,96
+Streptococcus,contact case,95
+Streptococcus,human saliva,94
+Streptococcus,"human, csf",92
+Streptococcus,sterile_site,92
+Streptococcus,skin and soft tissue,90
+Streptococcus,invasive,82
+Streptococcus,joint fluid,81
+Streptococcus,medical center in taiwan,81
+Streptococcus,human sample,79
+Streptococcus,saliva,78
+Streptococcus,peripheral blood,74
+Streptococcus,middle ear,72
+Streptococcus,china:shenzhen,71
+Streptococcus,knee joint aspirate,70
+Streptococcus,oropharyngeal swab,70
+Streptococcus,venous blood,70
+Streptococcus,biopsy,67
+Streptococcus,guttural pouch,67
+Streptococcus,wet market; heart,66
+Streptococcus,human carrier,65
+Streptococcus,genital secretion,63
+Streptococcus,uterine swab,63
+Streptococcus,livestock swine,62
+Streptococcus,camel milk,60
+Streptococcus,heart,59
+Streptococcus,wild boar,58
+Streptococcus,joint,57
+Streptococcus,laboratory strain,57
+Streptococcus,ear,56
+Streptococcus,nasal aspirate,56
+Streptococcus,blood and cerebrospinal fluid,55
+Streptococcus,csf + blood,54
+Streptococcus,respiratory_sputum,54
+Streptococcus,lab strain,53
+Streptococcus,lung aspirate,52
+Streptococcus,reproductive tract,52
+Streptococcus,vaginal and perianal swab,51
+Streptococcus,secretion,50
+Streptococcus,-,49
+Streptococcus,slaughterhouse,49
+Streptococcus,thoracentesis fluid,49
+Streptococcus,other(respiratory specimens),48
+Streptococcus,peritoneal fluid,48
+Streptococcus,bovine milk,47
+Streptococcus,rectal-vaginal swab,45
+Streptococcus,tongue,45
+Streptococcus,surface,44
+Streptococcus,other sterile site,43
+Streptococcus,disease,42
+Streptococcus,pus swab,42
+Streptococcus,wet market; flesh,41
+Streptococcus,scotland: glasgow,40
+Streptococcus,vaginal,40
+Streptococcus,abscess swab,39
+Streptococcus,npa,39
+Streptococcus,horse,38
+Streptococcus,uterine,38
+Streptococcus,carriage,36
+Streptococcus,uterus,36
+Streptococcus,rectovaginal,35
+Streptococcus,ear swab,34
+Streptococcus,nose,34
+Streptococcus,joints,33
+Streptococcus,tissue fragment,33
+Streptococcus,blood colture,32
+Streptococcus,wound swab,32
+Streptococcus,bal,31
+Streptococcus,eye,31
+Streptococcus,lymph node,31
+Streptococcus,plaque,31
+Streptococcus,gastric juice,30
+Streptococcus,human nasopharynx,29
+Streptococcus,liquor,29
+Streptococcus,swab,29
+Streptococcus,venous,29
+Streptococcus,tilapia from fish farming,28
+Streptococcus,vaginal/rectal,28
+Streptococcus,guttural pouch lavage,27
+Streptococcus,liver,27
+Streptococcus,pharynx discharge,27
+Streptococcus,"human, fluid",26
+Streptococcus,left guttural pouch,26
+Streptococcus,nasal swabs from hiv infected patient,26
+Streptococcus,spleen,26
+Streptococcus,"tissue, leg",26
+Streptococcus,tracheal aspirate,26
+Streptococcus,animal clinical sample,25
+Streptococcus,elbow joint aspirate,25
+Streptococcus,human feces,25
+Streptococcus,lower respiratory tract,25
+Streptococcus,soft tissue,25
+Streptococcus,transtracheal wash,25
+Streptococcus,balf,24
+Streptococcus,clinically healthy pig,24
+Streptococcus,nasopharygneal lavage,24
+Streptococcus,right guttural pouch,24
+Streptococcus,semen,24
+Streptococcus,skin or soft tissue infection,24
+Streptococcus,"human, np swab",23
+Streptococcus,rectal,23
+Streptococcus,vagina,23
+Streptococcus,vaginal fluid,23
+Streptococcus,ascitic fluid,22
+Streptococcus,cellulitis,22
+Streptococcus,cervico-uterine swab,22
+Streptococcus,endocarditis,22
+Streptococcus,pharygitis,22
+Streptococcus,rectal swab,22
+Streptococcus,placenta,21
+Streptococcus,taoyuan,21
+Streptococcus,chicken,20
+Streptococcus,endotracheal aspirate,20
+Streptococcus,midstream urine,20
+Streptococcus,nervous system,20
+Streptococcus,joint aspirate,19
+Streptococcus,nasopharyngeal aspirate,19
+Streptococcus,rectum,19
+Streptococcus,skin swab,19
+Streptococcus,"tissue, foot",19
+Streptococcus,abscess contents,18
+Streptococcus,blood and suggestive,18
+Streptococcus,deep tissue,18
+Streptococcus,host,18
+Streptococcus,nps,18
+Streptococcus,scarlet fever,18
+Streptococcus,scotland: edinburgh,18
+Streptococcus,tonsil from healthy pig in slaughterhouse,18
+Streptococcus,wet market; skin,18
+Streptococcus,stool,17
+Streptococcus,vaginal swab post-delivery,17
+Streptococcus,drainage,16
+Streptococcus,feces,16
+Streptococcus,high vaginal swab,16
+Streptococcus,lung swab,16
+Streptococcus,spinal fluid,16
+Streptococcus,abcess,15
+Streptococcus,body fluid,15
+Streptococcus,bronchoalveolar lavage,15
+Streptococcus,nasal wash,15
+Streptococcus,pleura,15
+Streptococcus,pleural effusion,15
+Streptococcus,tracheal wash,15
+Streptococcus,wet market; gills,15
+Streptococcus,abscess secretion,14
+Streptococcus,breast milk,14
+Streptococcus,dual-strain biofilm on detroit 562 cells,14
+Streptococcus,ear secretions,14
+Streptococcus,guttural pouch wash,14
+Streptococcus,lymph node aspirate,14
+Streptococcus,oral,14
+Streptococcus,submandibular lymph node abscess,14
+Streptococcus,swab (cavity),14
+Streptococcus,ttw,14
+Streptococcus,wet market; liver,14
+Streptococcus,whole blood,14
+Streptococcus,wound secretion,14
+Streptococcus,ankle joint aspirate,13
+Streptococcus,cervix,13
+Streptococcus,clinical isolate,13
+Streptococcus,donkey,13
+Streptococcus,nose_adult,13
+Streptococcus,oral swab,13
+Streptococcus,pericardial fluid,13
+Streptococcus,pharyngeal,13
+Streptococcus,pharyngeal swab,13
+Streptococcus,"tissue, ankle",13
+Streptococcus,"tissue, finger",13
+Streptococcus,"tissue, hand",13
+Streptococcus,bone,12
+Streptococcus,bone tissue,12
+Streptococcus,cerebral spinal fluid,12
+Streptococcus,meninges,12
+Streptococcus,nasophayngeal swab,12
+Streptococcus,rash (impetigo/erysipelas),12
+Streptococcus,"skin, tongue",12
+Streptococcus,"tissue, knee",12
+Streptococcus,case,11
+Streptococcus,corneal scraping,11
+Streptococcus,diseased pig,11
+Streptococcus,eye discharge,11
+Streptococcus,"female, uterine cavity",11
+Streptococcus,kidney,11
+Streptococcus,oropharyngeal secretion,11
+Streptococcus,sample' upper respiratory tract was taken using a throat swab and cultured in a sterile environment.,11
+Streptococcus,"tissue, elbow",11
+Streptococcus,"tissue, thigh",11
+Streptococcus,abscess fluid,10
+Streptococcus,bronchial washing fluid,10
+Streptococcus,chondroid,10
+Streptococcus,eta,10
+Streptococcus,fluids,10
+Streptococcus,guttural pouch fluid,10
+Streptococcus,"human, fluids",10
+Streptococcus,infection,10
+Streptococcus,joint swab,10
+Streptococcus,knee fluid,10
+Streptococcus,large intestine,10
+Streptococcus,milk_adult,10
+Streptococcus,scotland: airdrie,10
+Streptococcus,skin infection,10
+Streptococcus,teeth,10
+Streptococcus,"tissue, arm",10
+Streptococcus,anal/vaginal swab,9
+Streptococcus,biopsi,9
+Streptococcus,clinical sample,9
+Streptococcus,clinical site,9
+Streptococcus,environmental,9
+Streptococcus,eye swab,9
+Streptococcus,mouth,9
+Streptococcus,nasal cavity,9
+Streptococcus,neonatal anal swab,9
+Streptococcus,post-delivery vaginal swab,9
+Streptococcus,rectovaginal swab from pregnant woman,9
+Streptococcus,respiratory_bronchial_wash,9
+Streptococcus,sinus swab,9
+Streptococcus,systemic,9
+Streptococcus,transedoscopic tracheal wash,9
+Streptococcus,transthoracic needle aspiration,9
+Streptococcus,voiding: midstream clean catch,9
+Streptococcus,wet market; spleen,9
+Streptococcus,alveolar lavage fluid,8
+Streptococcus,biopsy tissue,8
+Vibrio,stool,3393
+Vibrio,patient,2702
+Vibrio,feces,1349
+Vibrio,clinical,1229
+Vibrio,oyster,1211
+Vibrio,environment,1057
+Vibrio,food,949
+Vibrio,human,749
+Vibrio,stool swab,693
+Vibrio,environmental,656
+Vibrio,water,537
+Vibrio,blood,362
+Vibrio,aquatic products,356
+Vibrio,seafood,299
+Vibrio,fecal sample,283
+Vibrio,oysters,278
+Vibrio,seawater,241
+Vibrio,culture,233
+Vibrio,southern sea otter,212
+Vibrio,stool sample,211
+Vibrio,"stool, clinical",202
+Vibrio,"human, stool",172
+Vibrio,physical,171
+Vibrio,wound,168
+Vibrio,shrimp,156
+Vibrio,marine oyster,152
+Vibrio,china:shenzhen,136
+Vibrio,ocean,97
+Vibrio,clam-gut,89
+Vibrio,ear,85
+Vibrio,oyster pond,84
+Vibrio,estuarine water,83
+Vibrio,human stool sample,82
+Vibrio,hepatopancreas,81
+Vibrio,tissue,75
+Vibrio,human stool,72
+Vibrio,clinical sample from patient with gastroenteritis,62
+Vibrio,"sediment, baltic sea",61
+Vibrio,rice-water stool,55
+Vibrio,anal swabs,53
+Vibrio,litopenaeus vannamei,52
+Vibrio,avian,51
+Vibrio,raw oyster tissue enriched in alkaline peptone water,51
+Vibrio,freshwater food,50
+Vibrio,sediment,50
+Vibrio,clam,48
+Vibrio,oyster homogenized tissue dilution,48
+Vibrio,patient feces,48
+Vibrio,"acquired via water exposure, lead to skin infection",47
+Vibrio,northern sea otter,47
+Vibrio,clam-surface,42
+Vibrio,clams,42
+Vibrio,coral mucus,41
+Vibrio,oyster-surface,40
+Vibrio,river water,40
+Vibrio,aquatic,39
+Vibrio,clinic,39
+Vibrio,salt water- puget sound,37
+Vibrio,diarrheal stool,35
+Vibrio,anal swab,34
+Vibrio,sea,33
+Vibrio,imported/domestic retail oyster,31
+Vibrio,mussels,31
+Vibrio,aquaculture water,29
+Vibrio,environmental water,26
+Vibrio,urine,26
+Vibrio,coastal city,25
+Vibrio,"environmental, korle-gonno lake",25
+Vibrio,other,25
+Vibrio,oyster-gut,25
+Vibrio,shucked oysters,25
+Vibrio,carrier,24
+Vibrio,rectal swab,24
+Vibrio,urea,24
+Vibrio,ear exudate,23
+Vibrio,"water, environment",23
+Vibrio,environnement:water,22
+Vibrio,sea crab,22
+Vibrio,sea water,22
+Vibrio,china,21
+Vibrio,clinical sample,21
+Vibrio,imported/domestic retail mussels,21
+Vibrio,fecal samples,20
+Vibrio,"water/river, environment, water",20
+Vibrio,"fresh seafood sold at markets and supermarkets located in bangkok, thailand",19
+Vibrio,gastrointestinal illness,19
+Vibrio,hard clam,19
+Vibrio,stool sample from patient with cholera,19
+Vibrio,"water, baltic sea",19
+Vibrio,water: shrimp farm,19
+Vibrio,-,18
+Vibrio,marine water,18
+Vibrio,squid,18
+Vibrio,viscera,18
+Vibrio,water sample,18
+Vibrio,environmental swab,17
+Vibrio,salmon,17
+Vibrio,salt water,17
+Vibrio,clinical stool sample,16
+Vibrio,diarrhea,16
+Vibrio,freshwater,16
+Vibrio,household water source,16
+Vibrio,animal,15
+Vibrio,plankton,15
+Vibrio,sewer,15
+Vibrio,"clam, seafood",14
+Vibrio,green crab,14
+Vibrio,laboratory,14
+Vibrio,razor clam,14
+Vibrio,seasonal stream,14
+Vibrio,zooplankton,14
+Vibrio,eastern oyster from coastal estuary,13
+Vibrio,reef seawater,13
+Vibrio,black crab,12
+Vibrio,faecal sample,12
+Vibrio,greater accra,12
+Vibrio,in vitro adaptation,12
+Vibrio,non-rte aquatic products,12
+Vibrio,oyster in the southern coast of korea,12
+Vibrio,shrimps,12
+Vibrio,wastewater,12
+Vibrio,estuary,11
+Vibrio,farm,11
+Vibrio,imported/domestic retail clams,11
+Vibrio,pork,11
+Vibrio,seawater from oyster bed,11
+Vibrio,"surface water, bathing site",11
+Vibrio,"acquired via water exposure, lead to gastrointestinal illness",10
+Vibrio,algae,10
+Vibrio,clinical stool,10
+Vibrio,marine,10
+Vibrio,river,10
+Vibrio,abalone,9
+Vibrio,continental water,9
+Vibrio,crabs,9
+Vibrio,frozen shrimp,9
+Vibrio,kiel fjord,9
+Vibrio,mackerel,9
+Vibrio,slope,9
+Vibrio,soil,9
+Vibrio,"water, environmental",9
+Vibrio,yellow croaker,9
+Vibrio,aquatic foods,8
+Vibrio,clinical sample of patient (rice water stool),8
+Vibrio,live bream,8
+Vibrio,mollusks,8
+Vibrio,not available: to be reported later,8
+Vibrio,online platform,8
+Vibrio,phage-resistant mutant,8
+Vibrio,raw oyster,8
+Vibrio,silt,8
+Vibrio,surface seawater,8
+Vibrio,swab,8
+Vibrio,wild bird,8
+Vibrio,anadara tuberculosa,7
+Vibrio,ice display,7
+Vibrio,leg,7
+Vibrio,pearl river,7
+Vibrio,seawater in the southern coast of korea,7
+Vibrio,utensil,7
+Vibrio,water-sediment,7
+Vibrio,"acquired via ingestion, lead to gastrointestinal illness",6
+Vibrio,blue mussel,6
+Vibrio,blunt-snout bream,6
+Vibrio,catering food,6
+Vibrio,gut of asian seabass,6
+Vibrio,marine surface water,6
+Vibrio,moore swab,6
+Vibrio,sewage,6
+Vibrio,shell on intact-headless shrimp,6
+Vibrio,sputum,6
+Vibrio,stomach,6
+Vibrio,water at 0.3 m depth,6
+Vibrio,"acquired via water ingestion, lead to skin infection",5
+Vibrio,aquatic bird feces,5
+Vibrio,bile,5
+Vibrio,chicken,5
+Vibrio,coastal,5
+Vibrio,crab meat lump,5
+Vibrio,estuarine sediment,5
+Vibrio,farmers' market,5
+Vibrio,finless eel,5
+Vibrio,fish,5
+Vibrio,fresh flower clams,5
+Vibrio,herring roe,5
+Vibrio,human clinical,5
+Vibrio,mollusc,5
+Vibrio,mollusk,5
+Vibrio,mussel,5
+Vibrio,pelagic zooplankton,5
+Vibrio,sacred fountain water,5
+Vibrio,shellfish,5
+Vibrio,soft-shelled turtle,5
+Vibrio,surface of sargassum hemiphyllum,5
+Vibrio,usa,5
+Vibrio,well,5
+Vibrio,wound exudate,5
+Vibrio,wound infection,5
+Vibrio,wound swab,5
+Vibrio,aquatic product,4
+Vibrio,bird feces(common greenshank),4
+Vibrio,bream,4
+Vibrio,bullae,4
+Vibrio,caryblair,4
+Vibrio,chilled hairtail,4
+Vibrio,clinical isolate,4
+Vibrio,clinical wound,4
+Vibrio,ear swab,4
+Vibrio,effluent,4
+Vibrio,envrionmental,4
+Vibrio,freshwater crab,4
+Vibrio,gut,4
+Vibrio,human gut,4
+Vibrio,"human with diarrhea assosiated with seafood cunsumption, hospital general",4
+Vibrio,imported/domestic retail mollusks (unspecified),4
+Vibrio,kidney,4
+Vibrio,lake water,4
+Vibrio,leftover food,4
+Vibrio,live yellow catfish,4
+Vibrio,marine environment,4
+Vibrio,not available,4
+Vibrio,public health laboratory,4
+Vibrio,santiago,4
+Vibrio,sauces,4
+Vibrio,seagrass sediment,4
+Vibrio,shoreline saltwater,4
+Vibrio,sinonovacula constricta,4
+Vibrio,skin infection,4
+Vibrio,snail,4
+Vibrio,stool sample from patient,4
+Vibrio,tiger puffer(takifugu rubripes),4
+Vibrio,valparaso,4
+Vibrio,waste water,4
+Vibrio,whole blood,4
+Vibrio,wound (leg),4
+Vibrio,ahpnd infected litopenaeus vannamei,3
+Vibrio,anal swab of patient with food poisoning,3
+Vibrio,antofagasta,3
+Vibrio,bird feces(black-tailed godwit),3
+Vibrio,blood sample,3
+Vibrio,blue point oysters,3
+Vibrio,brain,3
+Vibrio,chilled large yellow croaker,3
+Vibrio,clam in the southern coast of korea,3
+Vibrio,clinical patient,3
+Vibrio,collected from patient during rainy season,3
+Vibrio,derived from o395r,3
+Vibrio,ems/ahpnd-diseased hepatopancreas,3
+Vibrio,environment: oyster,3
+Vibrio,fish farm,3
+Vibrio,food consumed by patient with food poisoning,3
+Vibrio,food: fish/seafood,3
+Vibrio,foods,3
+Vibrio,foot,3
+Vibrio,fresh river snails,3
+Vibrio,head off shell on shrimp,3
+Vibrio,hepatopancreas and stomach,3
+Vibrio,"huiquan bay, qingdao",3
+Vibrio,human blood,3
+Vibrio,"human, rectal swab",3
+Vibrio,human/ clinical,3
+Vibrio,live crucian carp,3
+Vibrio,live flower clams,3
+Vibrio,live razor clams,3
+Vibrio,liver,3
+Vibrio,loach,3
+Vibrio,low salinity river system,3
+Vibrio,mactra veneriformis,3
+Vibrio,mantis shrimp,3
+Vibrio,marine net tow,3
+Vibrio,marine sediment,3
+Vibrio,migratory birds,3
+Vibrio,mucus,3
+Vibrio,otitis,3
+Vibrio,oyster/environment,3
+Vibrio,peeled deveined shrimp,3
+Vibrio,prawns,3
+Vibrio,rearing water,3
+Vibrio,sea otter,3
+Vibrio,seawater layers,3
+Vibrio,seaweed,3
+Vibrio,sediments in litoditis marina habitat,3
+Vibrio,skin,3
+Vibrio,soft-shelled turtle from shopping mall,3
+Vibrio,tilapia,3
+Vibrio,utensils,3
+Vibrio,"water/river, aquatic animal, water",3
+Vibrio,water: adjacent shrimp farm,3
+Vibrio,"acquired via water exposure, lead to skin and gastrointestinal illness",2
+Vibrio,"acquired via water ingestion, lead to gastrointestinal illness",2
+Vibrio,ahpnd infected penaeus japonicus,2
+Vibrio,amberjack juveniles,2
+Vibrio,aquarium water,2
+Vibrio,arctic surf clams,2
+Vibrio,ark shell in the southern coast of korea,2
+Vibrio,avian environment,2
+Vibrio,bay of bengal,2
+Vibrio,benthal deposit,2
+Vibrio,body fluid,2
+Vibrio,bullhead,2

@@ -1,0 +1,4 @@
+Determinant,WHO category,"Isolates, n/N (%; 95% CI)",Main gene families (isolates),Adjusted OR per collection year (95% CI),Within-submitter OR per year (95% CI)
+Carbapenemase genes,Carbapenems (human-only class),28/2361 (1.2; 0.8 to 1.7),"blaNDM (27), blaVIM (1)",1.70 (1.44 to 2.07),1.42 (1.16 to 1.79); 3 submitters
+ESBL and plasmid AmpC genes,Third and fourth generation cephalosporins (highest priority),65/2361 (2.8; 2.2 to 3.5),"blaVEB (43), blaCTX-M (41), blaCMY (10)",0.96 (0.90 to 1.03),0.86 (0.76 to 0.97); 11 submitters
+Plasmid-mediated quinolone genes (qnr),Quinolones (highest priority),202/2361 (8.6; 7.5 to 9.8),"qnrVC (138), qnrS (40), qnrC (16)",1.11 (1.07 to 1.16),1.04 (0.96 to 1.13); 22 submitters

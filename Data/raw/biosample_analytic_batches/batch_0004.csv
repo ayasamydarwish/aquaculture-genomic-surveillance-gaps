@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN03799836,Vibrio parahaemolyticus,2011,Canada,Imported Shrimp,NA,ISF-94-1,not applicable,Health Canada,PRJNA288141,2015-06-29T12:30:30.000,2015-06-29T00:00:00.000
+SAMN03799835,Vibrio parahaemolyticus,2011,Canada,Imported Shrimp,NA,ISF-77-01,not applicable,Health Canada,PRJNA288141,2015-06-29T12:29:33.000,2015-06-29T00:00:00.000
+SAMN03799834,Vibrio parahaemolyticus,2011,Canada,Imported Shrimp,NA,ISF-54-12,not applicable,Health Canada,PRJNA288141,2015-06-29T12:27:46.000,2015-06-29T00:00:00.000
+SAMN03799830,Vibrio parahaemolyticus,2011,Canada,shrimp,NA,ISF-29-3,not applicable,Health Canada,PRJNA288141,2015-06-29T12:21:32.000,2015-06-29T00:00:00.000
+SAMN37694225,Aeromonas sobria,2021-04-13,Canada:Ontario,gill,Oncorhynchus mykiss,AQ-21-VL-ON-ON-0004,missing,University of Guelph,PRJNA503849,2023-10-05T16:09:05.213,2023-10-05T00:00:00.000
+SAMN44032016,Aeromonas salmonicida,2022,Chile,Salmo Salar Fry,Salmo salar,A1,NA,Codebreaker Biocience,PRJNA1168199,2024-10-02T21:58:04.790,2025-01-13T00:00:00.000
+SAMN09839611,Vibrio parahaemolyticus,2018-08-05,USA,shellfish water,NA,AK1822500156,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA245882,2018-08-15T17:11:03.853,2018-08-15T00:00:00.000
+SAMN08225459,Vibrio parahaemolyticus,2009,Peru,shellfish,missing,CFSAN029657,9.1900 S 75.0152 W,FDA/CFSAN,PRJNA245882,2017-12-21T15:35:05.126,2017-12-21T00:00:00.000
+SAMN08225458,Vibrio parahaemolyticus,2009,Peru,shellfish,missing,CFSAN029652,9.1900 S 75.0152 W,FDA/CFSAN,PRJNA245882,2017-12-21T15:35:05.110,2017-12-21T00:00:00.000
+SAMN08225457,Vibrio parahaemolyticus,2009,Peru,shellfish,missing,CFSAN029655,9.1900 S 75.0152 W,FDA/CFSAN,PRJNA245882,2017-12-21T15:35:05.093,2017-12-21T00:00:00.000
+SAMN26332111,Aeromonas salmonicida,1985/1998,Norway,fish,NA,18-Bac2778,NA,Norwegian University of Life Sciences,PRJNA793054,2022-03-01T08:42:04.447,2024-03-01T00:55:39.640
+SAMN26332110,Aeromonas salmonicida,1985/1998,Norway,fish,NA,17-Bac703,NA,Norwegian University of Life Sciences,PRJNA793054,2022-03-01T08:42:04.433,2024-03-01T00:55:39.630
+SAMN26332104,Aeromonas salmonicida,1985/1998,Norway,fish,NA,11-Bac 718,NA,Norwegian University of Life Sciences,PRJNA793054,2022-03-01T08:42:04.363,2024-03-01T00:55:39.543
+SAMN26332103,Aeromonas salmonicida,1985/1998,Norway,fish,NA,10-Bac2299-29,NA,Norwegian University of Life Sciences,PRJNA793054,2022-03-01T08:42:04.350,2024-03-01T00:55:39.537
+SAMN26332102,Aeromonas salmonicida,1985/1998,Norway,fish,NA,9-Bac1682-92,NA,Norwegian University of Life Sciences,PRJNA793054,2022-03-01T08:42:04.340,2024-03-01T00:55:39.530
+SAMN26332101,Aeromonas salmonicida,1985/1998,Norway,fish,NA,8-Bac1995,NA,Norwegian University of Life Sciences,PRJNA793054,2022-03-01T08:42:04.327,2024-03-01T00:55:39.520
+SAMN26332100,Aeromonas salmonicida,1985/1998,Norway,fish,NA,7-Bac151-92,NA,Norwegian University of Life Sciences,PRJNA793054,2022-03-01T08:42:04.317,2024-03-01T00:55:39.507
+SAMN07818924,Vibrio parahaemolyticus,2015,Thailand: southern,Shrimp farm,Penaeus vannamei,PSU5579,NA,University of Rhode Island,,2017-10-20T16:38:03.213,2017-10-20T00:00:00.000
+SAMN10397796,Vibrio parahaemolyticus,2017-11-16,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,ML8,NA,Monash University,PRJNA429067,2018-11-09T05:31:04.293,2018-11-09T00:00:00.000
+SAMN10397795,Vibrio parahaemolyticus,2017-11-16,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,ML7,NA,Monash University,PRJNA429067,2018-11-09T05:31:04.276,2018-11-09T00:00:00.000
+SAMN08212046,Vibrio parahaemolyticus,2014-04,"India: Nellore, Andhra Pradesh",Aquaculture,Penaeus vannamei,VP14,NA,ICAR-CIBA,,2017-12-20T07:42:02.890,2017-12-20T00:00:00.000
+SAMN07956717,Vibrio parahaemolyticus,2016-01,Viet Nam,shrimp (food),NA,16-B3PA-006,NA,ANSES,PRJNA416492,2017-10-31T08:37:03.196,2018-11-02T00:00:00.000
+SAMN07637872,Vibrio parahaemolyticus,2014-01-14,Viet Nam,AHPND infected pond water,NA,M1-1,NA,National Cheng Kung University,,2017-09-13T02:25:03.220,2017-12-02T00:00:00.000
+SAMN06161545,Vibrio parahaemolyticus,2013-06,China: Haikou,fish,NA,GIMxtf381-2013.06,20.02 N 110.35 E,Guangdong Institute of Microbiology,,2016-12-17T06:51:04.850,2016-12-17T00:00:00.000
+SAMN06161405,Vibrio parahaemolyticus,2013-05,China: Nanning,shrimp,NA,Vp336,22.84 N 108.33 E,Guangdong Institute of Microbiology,,2016-12-16T22:13:05.456,2016-12-16T00:00:00.000
+SAMN06158907,Vibrio parahaemolyticus,2013-05,China: Zhanjiang,Grouper fish,NA,Vp296,21.20 N 110.30 E,Guangdong Institute of Microbiology,,2016-12-16T08:44:05.210,2016-12-16T00:00:00.000
+SAMN06143023,Vibrio parahaemolyticus,2012-12,China: Shenzhen,shrimp,NA,GIMxtf283-2012.12,23.11 N 113.27 E,Guangdong Institute of Microbiology,,2016-12-15T06:33:05.683,2016-12-15T00:00:00.000
+SAMN06140976,Vibrio parahaemolyticus,2013-07,China: Zhanjiang,Grouper fish,NA,Vp294,23.11 N 113.27 E,Guangdong Institute of Microbiology,,2016-12-14T06:08:05.730,2016-12-14T00:00:00.000
+SAMN06134688,Vibrio parahaemolyticus,2012-11,China: Shenzhen,Frozen shrimp,NA,Vp230,22.30 N 113.46 E,Guangdong Institute of Microbiology,,2016-12-13T07:27:04.983,2016-12-13T00:00:00.000
+SAMN06134384,Vibrio parahaemolyticus,2013-12,China: Jinan,shrimp,NA,Vp133,36.40 N 117.00 E,Guangdong Institute of Microbiology,,2016-12-12T22:23:05.250,2016-12-12T00:00:00.000
+SAMN06061934,Vibrio parahaemolyticus,2016,Malaysia:Negeri Sembilan,shrimp pond,NA,MVP1,NA,Monash University Malaysia,,2016-11-28T03:53:02.780,2016-11-28T00:00:00.000
+SAMN09878947,Vibrio parahaemolyticus,2016-08-13,China: Zhejiang,shrimp,Penaeus vannamei,160807,missing,Zhejiang Mariculture Research Institute,PRJNA487190,2018-08-22T10:18:04.483,2018-08-22T00:00:00.000
+SAMN08329241,Vibrio parahaemolyticus,2017,Malaysia: Terengganu,Aquaculture pond water,NA,NA9,NA,Monash University,PRJNA429067,2018-01-09T05:48:03.958,2018-01-09T00:00:00.000
+SAMN08329240,Vibrio parahaemolyticus,2017,Malaysia: Terengganu,Aquaculture pond water,NA,NA8,NA,Monash University,PRJNA429067,2018-01-09T05:48:03.945,2018-01-09T00:00:00.000
+SAMN08329239,Vibrio parahaemolyticus,2017,Malaysia: Terengganu,Aquaculture pond water,NA,NA7,NA,Monash University,PRJNA429067,2018-01-09T05:48:03.932,2018-01-09T00:00:00.000
+SAMN08329238,Vibrio parahaemolyticus,2017,Malaysia: Terengganu,Aquaculture pond water,NA,NA6,NA,Monash University,PRJNA429067,2018-01-09T05:48:03.918,2018-01-09T00:00:00.000
+SAMN08329237,Vibrio parahaemolyticus,2017,Malaysia: Terengganu,Aquaculture pond water,NA,NA4,NA,Monash University,PRJNA429067,2018-01-09T05:48:03.905,2018-01-09T00:00:00.000
+SAMN08329236,Vibrio parahaemolyticus,2017,Malaysia: Terengganu,Aquaculture pond water,NA,NA1,NA,Monash University,PRJNA429067,2018-01-09T05:48:03.890,2018-01-09T00:00:00.000
+SAMN08329235,Vibrio parahaemolyticus,2016,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,MVP10,NA,Monash University,PRJNA429067,2018-01-09T05:48:03.874,2018-01-09T00:00:00.000
+SAMN08329234,Vibrio parahaemolyticus,2016,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,MVP5,NA,Monash University,PRJNA429067,2018-01-09T05:48:03.860,2018-01-09T00:00:00.000
+SAMN08329233,Vibrio parahaemolyticus,2016,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,MVP3,NA,Monash University,PRJNA429067,2018-01-09T05:48:03.841,2018-01-09T00:00:00.000
+SAMN07680340,Vibrio parahaemolyticus,2012-08-04,China:Tianjin,Aquaculture environmental,NA,HA2,NA,Tianjin Key Laboratory of AQU-ecology and Aquaculture,,2017-09-21T01:26:06.780,2017-09-21T00:00:00.000
+SAMN06066439,Vibrio parahaemolyticus,2016,Malaysia:Negeri Sembilan,aquaculture pond,NA,MVP9,NA,Monash University Malaysia,,2016-11-29T02:38:02.496,2016-11-29T02:38:02.422
+SAMN06066428,Vibrio parahaemolyticus,2016,Malaysia:Negeri Sembilan,aquaculture pond,NA,MVP6,NA,Monash University Malaysia,,2016-11-29T02:23:02.811,2016-11-29T02:23:02.730
+SAMN06066420,Vibrio parahaemolyticus,2016,Malaysia:Negeri Sembilan,aquaculture pond,NA,MVP4,NA,Monash University Malaysia,,2016-11-29T01:19:03.134,2016-11-29T01:19:03.074
+SAMN06066407,Vibrio parahaemolyticus,2016,Malaysia:Negeri Sembilan,aquaculture pond,NA,MVP2,NA,Monash University Malaysia,,2016-11-29T00:26:02.749,2016-11-29T00:26:02.024
+SAMN03646983,Vibrio parahaemolyticus,2007,Greece,aquaculture environment,Seriola dumerili,VH3,NA,University of Copenhagen,PRJNA283337,2015-05-08T03:44:24.110,2015-05-08T03:44:20.077
+SAMN02471134,NA,2008,Hong Kong,big eye fish,NA,VIP4-0444,NA,NCBI,PRJNA222562,2013-12-19T13:34:47.833,2013-12-19T13:38:56.927
+SAMN02910586,Vibrio parahaemolyticus,2008,Thailand,shrimp pond sediment,NA,NCKU_TN_S02,missing,National Cheng Kung University,,2014-07-13T01:16:03.760,2014-08-01T06:50:46.507
+SAMN02910585,Vibrio parahaemolyticus,2010,China,shrimp pond,NA,NCKU_CV_CHN,not collected,National Cheng Kung University,,2014-07-13T01:11:28.400,2014-08-01T06:50:46.437

@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN16057440,Vibrio parahaemolyticus,2017,Germany,shrimps,NA,17-VB00366,missing,German Federal Institute for Risk Assessment,,2020-09-04T05:36:03.706,2021-11-05T00:00:00.000
+SAMN16057438,Vibrio parahaemolyticus,2017,Germany,shrimps,NA,17-VB00358,missing,German Federal Institute for Risk Assessment,,2020-09-04T05:23:03.996,2021-11-05T00:00:00.000
+SAMN16057404,Vibrio parahaemolyticus,2017,Germany,shrimps,NA,17-VB00319,missing,German Federal Institute for Risk Assessment,,2020-09-04T05:17:04.340,2021-11-05T00:00:00.000
+SAMN16057403,Vibrio parahaemolyticus,2017,Germany,shrimps,NA,17-VB00303,missing,German Federal Institute for Risk Assessment,,2020-09-04T05:13:03.876,2021-11-05T00:00:00.000
+SAMN16057402,Vibrio parahaemolyticus,2017,Germany,shrimps,NA,17-VB00250,missing,German Federal Institute for Risk Assessment,,2020-09-04T05:10:03.930,2021-11-05T00:00:00.000
+SAMN16057400,Vibrio parahaemolyticus,2017,Germany,shrimps,NA,17-VB00208,missing,German Federal Institute for Risk Assessment,,2020-09-04T05:05:03.280,2021-11-05T00:00:00.000
+SAMN16057398,Vibrio parahaemolyticus,2017,Germany,shrimps,NA,17-VB00146,missing,German Federal Institute for Risk Assessment,,2020-09-04T04:58:04.256,2021-11-05T00:00:00.000
+SAMN16057396,Vibrio parahaemolyticus,2017,Germany,shrimps,NA,17-VB00129,missing,German Federal Institute for Risk Assessment,,2020-09-04T04:53:04.593,2021-11-05T00:00:00.000
+SAMN16057388,Vibrio parahaemolyticus,2017,Germany,shrimps,NA,17-VB00127,missing,German Federal Institute for Risk Assessment,,2020-09-04T04:50:04.943,2021-11-05T00:00:00.000
+SAMN16057163,Vibrio parahaemolyticus,2016,Germany,shrimps,NA,16-VB00184,missing,German Federal Institute for Risk Assessment,,2020-09-04T04:30:05.110,2021-11-05T00:00:00.000
+SAMN17311138,Vibrio parahaemolyticus,2018-09-01,China: Dalian,shrimp pond,NA,JS123,39.31 N 121.73 E,Ghent University,PRJNA691968,2021-01-13T18:31:08.023,2021-12-31T00:55:41.093
+SAMN17311129,Vibrio parahaemolyticus,2020-09-01,China: Yingkou,shrimp pond,NA,LH134,40.41 N 122.22 E,Ghent University,PRJNA691968,2021-01-13T18:31:07.840,2021-12-31T00:55:34.517
+SAMN17311127,Vibrio parahaemolyticus,2020-09-01,China: Yingkou,shrimp pond,NA,LH112,40.41 N 122.22 E,Ghent University,PRJNA691968,2021-01-13T18:31:07.810,2021-12-31T00:55:34.500
+SAMN23407504,Vibrio parahaemolyticus,2021,USA:MO,shrimp,NA,21MO07SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-11-23T09:41:08.167,2021-11-23T00:00:00.000
+SAMN23407501,Vibrio parahaemolyticus,2021,USA:MO,shrimp,NA,21MO09SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-11-23T09:41:07.260,2021-11-23T00:00:00.000
+SAMN23391200,Vibrio parahaemolyticus,2021,USA:MO,shrimp,NA,21MO07SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-11-22T17:16:06.650,2021-11-22T00:00:00.000
+SAMN21365011,Vibrio parahaemolyticus,2021-07,South Korea: Boryung,Penaeus vannamei (Whiteleg shrimp),NA,20-082E4,36.36 N 126.54 E,Korea Research Institute of Bioscience & Biotechnology,PRJNA761856,2021-09-08T23:33:06.253,2021-09-08T00:00:00.000
+SAMN19918904,Vibrio parahaemolyticus,2021,USA:MO,shrimp,NA,21MO05SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-06-28T14:43:13.377,2021-06-28T00:00:00.000
+SAMN19918901,Vibrio parahaemolyticus,2021,USA:MO,shrimp,NA,21MO05SH02-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-06-28T14:43:12.163,2021-06-28T00:00:00.000
+SAMN19918899,Vibrio parahaemolyticus,2021,USA:MO,shrimp,NA,21MO03SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-06-28T14:43:11.300,2021-06-28T00:00:00.000
+SAMN18106608,Vibrio parahaemolyticus,2021,USA:MO,shrimp,NA,21MO02SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-03-02T11:02:05.213,2021-03-02T00:00:00.000
+SAMN17833675,Vibrio parahaemolyticus,2021,USA:MO,shrimp,NA,21MO01SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-02-08T12:22:04.407,2021-02-08T00:00:00.000
+SAMN17379932,Vibrio parahaemolyticus,2020,USA:MO,shrimp,NA,20MO12SH02-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-01-19T10:41:04.953,2021-01-19T00:00:00.000
+SAMN17379931,Vibrio parahaemolyticus,2020,USA:MO,shrimp,NA,20MO12SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2021-01-19T10:41:04.387,2021-01-19T00:00:00.000
+SAMN17128247,Vibrio parahaemolyticus,2020,USA:MO,shrimp,NA,20MO11SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-12-21T10:36:04.497,2020-12-21T00:00:00.000
+SAMN17078542,Vibrio parahaemolyticus,2020,USA:MO,shrimp,NA,20MO11SH01-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-12-14T13:36:06.463,2020-12-14T00:00:00.000
+SAMN17078541,Vibrio parahaemolyticus,2020,USA:MO,shrimp,NA,20MO11SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-12-14T13:36:06.017,2020-12-14T00:00:00.000
+SAMN16844542,Vibrio parahaemolyticus,2017,India,Diseased Shrimp,NA,NUK/7,14.4275 N 74.4191 E,Nitte University Centre for Science Education and Research,PRJNA631126,2020-11-20T05:26:06.450,2020-11-20T00:00:00.000
+SAMN16844541,Vibrio parahaemolyticus,2017,India: Kumta,Diseased Shrimp,NA,SHP/2,14.4275 N 74.4191 E,Nitte University Centre for Science Education and Research,PRJNA631126,2020-11-20T05:18:05.583,2020-11-20T00:00:00.000
+SAMN16844529,Vibrio parahaemolyticus,2017,India: Kumta,Diseased Shrimp,NA,HP1,14.4275 N 74.4191 E,Nitte University Centre for Science Education and Research,PRJNA631126,2020-11-20T05:03:07.223,2020-11-20T00:00:00.000
+SAMN16676834,Vibrio parahaemolyticus,2020,USA:MO,shrimp,NA,20MO09SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-11-05T12:51:06.230,2020-11-05T00:00:00.000
+SAMN16676833,Vibrio parahaemolyticus,2020,USA:MO,shrimp,NA,20MO09SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-11-05T12:51:05.627,2020-11-05T00:00:00.000
+SAMN14411405,Vibrio parahaemolyticus,2014,China: Kunming,shrimp,NA,Vp407,24.87 N 102.83 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:07.846,2020-07-08T00:00:00.000
+SAMN14411403,Vibrio parahaemolyticus,2014,China: Nanchang,shrimp,NA,Vp397,28.68 N 115.85 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:07.816,2020-07-08T00:00:00.000
+SAMN14411401,Vibrio parahaemolyticus,2013,China: Haikou,Tilapia,NA,Vp387,20.04 N 110.19 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:07.783,2020-07-08T00:00:00.000
+SAMN14411291,Vibrio parahaemolyticus,2016,China: Hongkong,Dried shrimp,NA,V205,22.20 N 114.10 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.893,2020-07-08T00:00:00.000
+SAMN14411290,Vibrio parahaemolyticus,2016,China: Hongkong,Dried shrimp,NA,V204,22.20 N 114.10 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.880,2020-07-08T00:00:00.000
+SAMN14411289,Vibrio parahaemolyticus,2016,China: Hongkong,Dried shrimp,NA,V203,22.20 N 114.10 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.863,2020-07-08T00:00:00.000
+SAMN14411288,Vibrio parahaemolyticus,2016,China: Hongkong,Dried shrimp,NA,V202,22.20 N 114.10 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.846,2020-07-08T00:00:00.000
+SAMN14411287,Vibrio parahaemolyticus,2016,China: Hongkong,shrimp,NA,V201,22.20 N 114.10 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.830,2020-07-08T00:00:00.000
+SAMN14411286,Vibrio parahaemolyticus,2016,China: Hongkong,shrimp,NA,V200,22.20 N 114.10 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.816,2020-07-08T00:00:00.000
+SAMN14411282,Vibrio parahaemolyticus,2016,China: Hongkong,Tilapia,NA,V195,22.20 N 114.10 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.750,2020-07-08T00:00:00.000
+SAMN14411280,Vibrio parahaemolyticus,2016,China: Hongkong,shrimp,NA,V193,22.20 N 114.10 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.720,2020-07-08T00:00:00.000
+SAMN14411279,Vibrio parahaemolyticus,2016,China: Hongkong,shrimp,NA,V192,22.20 N 114.10 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.703,2020-07-08T00:00:00.000
+SAMN14411278,Vibrio parahaemolyticus,2016,China: Hongkong,shrimp,NA,V191,22.20 N 114.10 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.690,2020-07-08T00:00:00.000
+SAMN14411245,Vibrio parahaemolyticus,2016,China: Changsha,shrimp,NA,V116,28.22 N 112.93 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.140,2020-07-08T00:00:00.000
+SAMN14411244,Vibrio parahaemolyticus,2016,China: Changsha,shrimp,NA,V114,28.22 N 112.93 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.123,2020-07-08T00:00:00.000
+SAMN14411242,Vibrio parahaemolyticus,2016,China: Changsha,shrimp,NA,V112,28.22 N 112.93 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.083,2020-07-08T00:00:00.000
+SAMN14411241,Vibrio parahaemolyticus,2016,China: Changsha,shrimp,NA,V111,28.22 N 112.93 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:05.066,2020-07-08T00:00:00.000
+SAMN14411237,Vibrio parahaemolyticus,2015,China: Guiyang,Tilapia,NA,V10,26.64 N 106.63 E,Guangdong Institute of Microbiology,PRJNA613630,2020-03-20T10:38:04.953,2020-07-08T00:00:00.000

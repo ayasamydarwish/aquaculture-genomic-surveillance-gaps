@@ -1,0 +1,13 @@
+genus,min_isolates,countries_any,countries_at_threshold,zero_aquaculture,pct_zero,ci_lo,ci_hi,isolates,aquaculture
+Aeromonas,5,56,31,18,58.1,41.9,74.2,2770,159
+Aeromonas,10,56,25,13,52,32,72,2770,159
+Aeromonas,25,56,17,8,47.1,23.5,70.6,2770,159
+Aeromonas,50,56,9,4,44.4,11.1,77.8,2770,159
+Vibrio,5,56,41,17,41.5,26.8,56.1,18970,1792
+Vibrio,10,56,34,11,32.4,17.6,47.1,18970,1792
+Vibrio,25,56,26,7,26.9,11.5,42.3,18970,1792
+Vibrio,50,56,18,4,22.2,5.6,44.4,18970,1792
+Edwardsiella,5,13,7,3,42.9,14.3,85.7,273,9
+Edwardsiella,10,13,5,2,40,0,80,273,9
+Edwardsiella,25,13,3,0,0,0,0,273,9
+Edwardsiella,50,13,1,0,0,NA,NA,273,9

@@ -1,0 +1,4 @@
+"script","variable","n_terms_case_sensitive","n_terms_case_insensitive","lines_with_ignore_case","same_set_as_first_script_ignoring_case"
+"10 clean ncbi isolates panel.R","FISH_SPECIFIC_TERMS",19,18,0,TRUE
+"69_validation_sample_design.R","STRICT_TERMS",19,18,1,TRUE
+"78_sector_gap_numerator_variants.R","STRICT_TERMS",19,18,1,TRUE

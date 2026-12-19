@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN03996320,Vibrio cholerae,missing,Germany,fish from river,NA,FDAARGOS_103,not applicable,US Food and Drug Administration,PRJNA231221,2015-08-17T07:15:18.000,2015-08-17T00:00:00.000
+SAMN03839348,Vibrio cholerae O1,2011-05-02,Bangladesh,pond water,missing,EM-1706,not collected,University of Maryland,PRJNA285678,2015-07-03T23:20:09.000,2015-07-03T00:00:00.000
+SAMN03839347,Vibrio cholerae O1,2011-04-24,Bangladesh,pond water,missing,EM-1690,not collected,University of Maryland,PRJNA285678,2015-07-03T23:20:08.000,2015-07-03T00:00:00.000
+SAMN03839346,Vibrio cholerae O1,2011-04-24,Bangladesh,pond water,missing,EM-1690A,not collected,University of Maryland,PRJNA285678,2015-07-03T23:20:08.000,2015-07-03T00:00:00.000
+SAMN03839345,Vibrio cholerae O1,2011-04-24,Bangladesh,pond water,missing,EM-1688,not collected,University of Maryland,PRJNA285678,2015-07-03T23:20:08.000,2015-07-03T00:00:00.000
+SAMN03839344,Vibrio cholerae O1,2011-04-04,Bangladesh,pond water,missing,EM-1654,not collected,University of Maryland,PRJNA285678,2015-07-03T23:20:08.000,2015-07-03T00:00:00.000
+SAMN03839343,Vibrio cholerae O1,2011-04-04,Bangladesh,pond water,missing,EM-1652A,not collected,University of Maryland,PRJNA285678,2015-07-03T23:20:08.000,2015-07-03T00:00:00.000
+SAMN03839342,Vibrio cholerae O1,2011-03-21,Bangladesh,pond water,missing,EM-1626,not collected,University of Maryland,PRJNA285678,2015-07-03T23:20:08.000,2015-07-03T00:00:00.000
+SAMN03839341,Vibrio cholerae O1,2010-10-13,Bangladesh,pond water,missing,EM-1543,not collected,University of Maryland,PRJNA285678,2015-07-03T23:20:08.000,2015-07-03T00:00:00.000
+SAMN03839340,Vibrio cholerae O1,2010-10-13,Bangladesh,pond water,missing,EM-1542,not collected,University of Maryland,PRJNA285678,2015-07-03T23:20:08.000,2015-07-03T00:00:00.000
+SAMN03839339,Vibrio cholerae,2010-11-01,Bangladesh,pond water,NA,EC-051,not collected,University of maryland,PRJNA285678,2015-07-03T23:20:08.000,2015-07-03T00:00:00.000
+SAMN10105143,Vibrio cholerae,2009,China: Hangzhou,"Water (fish, restautant)",missing,09-12_S142,not applicable,Beijing Institute of Microbiology and Epidemiology,PRJNA492763,2018-09-23T03:45:06.880,2019-12-15T00:00:00.000
+SAMN54279781,Vibrio parahaemolyticus,2024-11,USA:MO,shrimp,NA,24MO11SH02-V1,NA,Missouri State Public Health Laboratory,PRJNA800017,2025-12-23T11:05:04.777,2025-12-23T00:00:00.000
+SAMN54279780,Vibrio parahaemolyticus,2024-09,USA:MO,shrimp,NA,24MO09SH01-V1,NA,Missouri State Public Health Laboratory,PRJNA800017,2025-12-23T11:05:04.767,2025-12-23T00:00:00.000
+SAMN10711981,Vibrio cholerae,2018,USA:WA,fresh water tilapia tank,NA,CFSAN090139,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:56:14.170,2019-01-07T00:00:00.000
+SAMN10711972,Vibrio cholerae,2018,USA:WA,tilapia,NA,CFSAN090138,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:56:10.510,2019-01-07T00:00:00.000
+SAMN10711968,Vibrio cholerae,2018,USA:WA,tilapia,NA,CFSAN090191,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:56:08.826,2019-01-07T00:00:00.000
+SAMN10711967,Vibrio cholerae,2018,USA:WA,frozen tilapia,NA,CFSAN090145,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:56:08.003,2019-01-07T00:00:00.000
+SAMN10711966,Vibrio cholerae,2018,USA:WA,freshwater tilapia tank filter,NA,CFSAN090140,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:56:07.536,2019-01-07T00:00:00.000
+SAMN10711940,Vibrio cholerae,2018,USA:WA,fresh water tilapia tank,NA,CFSAN090152,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:46:23.456,2019-01-07T00:00:00.000
+SAMN10711939,Vibrio cholerae,2018,USA:WA,fresh water tilapia tank,NA,CFSAN090160,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:46:23.030,2019-01-07T00:00:00.000
+SAMN10711929,Vibrio cholerae,2018,USA:WA,tilapia,NA,CFSAN090158,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:46:18.303,2019-01-07T00:00:00.000
+SAMN10711915,Vibrio cholerae,2018,USA:WA,frozen tilapia,NA,CFSAN090202,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:46:11.146,2019-01-07T00:00:00.000
+SAMN10711912,Vibrio cholerae,2018,USA:WA,tilapia,NA,CFSAN090199,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:46:09.566,2019-01-07T00:00:00.000
+SAMN13008950,Vibrio cholerae,2019-09,USA:MO,shrimp,missing,PNUSAV001113,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2019-10-10T08:41:06.980,2019-10-10T00:00:00.000
+SAMN12211969,Vibrio cholerae,2018-07,USA:WY,Stickleback fish,NA,PNUSAV000299,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2019-07-03T12:51:06.843,2019-07-03T00:00:00.000
+SAMN10711936,Vibrio cholerae,2018,USA:WA,frozen tilapia,NA,CFSAN090159,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:46:21.710,2019-01-07T00:00:00.000
+SAMN10711919,Vibrio cholerae,2018,USA:WA,fresh water tilapia tank,NA,CFSAN090155,missing,FDA Center for Food Safety and Applied Nutrition,PRJNA243331,2019-01-07T17:46:13.343,2019-01-07T00:00:00.000
+SAMN05567318,Vibrio cholerae,2014-07-08,South Korea: Jeollanam-do,cuttlefish,NA,FORC_055,35.16 N 126.85000000 E,Food-borne Pathogen Omics Research Center,,2016-08-11T22:33:07.800,2017-09-15T00:00:00.000
+SAMN09356177,Vibrio cholerae,2017,Bangladesh: Satkhira,Sediment beside shrimp field,NA,CRA_S9,22.3155 N 89.1115 E,"NSU Genome Research Institute (NGRI), North South University",,2018-06-05T08:32:13.660,2019-07-01T00:50:07.297
+SAMN08999467,Vibrio cholerae O1 biovar El Tor,2007,Russia: Rostov-on-Don,pond water,missing,Ogawa 18963,47.205825 N 39.697406 E,Research Institute for Plague Control,,2018-04-30T06:04:05.310,2018-04-30T00:00:00.000
+SAMN03488023,Vibrio cholerae,2009-09-01,"USA: Oyster Pond, MA",pond water,NA,YB8E08,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:24.643,2015-09-01T00:51:25.903
+SAMN03488022,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB7A09,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:24.530,2015-09-01T00:51:25.863
+SAMN03488021,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB7A06,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:24.437,2015-09-01T00:51:25.820
+SAMN03488020,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB6A06,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:24.327,2015-09-01T00:51:25.780
+SAMN03488019,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB5A06,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:24.227,2015-09-01T00:51:25.747
+SAMN03488018,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB4H02,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:24.087,2015-09-01T00:51:25.713
+SAMN03488017,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB4G06,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:23.973,2015-09-01T00:51:25.673
+SAMN03488016,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB4G05,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:23.867,2015-09-01T00:51:25.637
+SAMN03488015,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB4F05,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:23.760,2015-09-01T00:51:25.603
+SAMN03488014,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB4C07,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:23.650,2015-09-01T00:51:25.567
+SAMN03488013,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB4B03,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:23.537,2015-09-01T00:51:25.530
+SAMN03488012,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB3G04,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:23.433,2015-09-01T00:51:25.490
+SAMN03488011,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB3B05,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:23.337,2015-09-01T00:51:25.427
+SAMN03488010,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB2G07,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:23.243,2015-09-01T00:51:25.353
+SAMN03488009,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB2G05,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:23.140,2015-09-01T00:51:25.317
+SAMN03488008,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB2G01,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:23.033,2015-09-01T00:51:25.273
+SAMN03488007,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB2A06,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:22.920,2015-09-01T00:51:25.230
+SAMN03488006,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB2A05,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:22.807,2015-09-01T00:51:25.177
+SAMN03488005,Vibrio cholerae,2009-08-01,"USA: Oyster Pond, MA",pond water,NA,YB1G06,41.541417 N 70.638889 W,University of Alberta,PRJNA281423,2015-04-16T18:32:22.697,2015-09-01T00:51:25.120

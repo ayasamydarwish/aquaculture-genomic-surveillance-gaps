@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN13039718,Vibrio parahaemolyticus,2019-09,USA:MO,shrimp,missing,PNUSAV001121,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2019-10-16T11:11:03.733,2019-10-16T00:00:00.000
+SAMN13039666,Vibrio parahaemolyticus,2019-09,USA:MO,shrimp,missing,PNUSAV001122,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2019-10-16T11:06:05.273,2019-10-16T00:00:00.000
+SAMN13008951,Vibrio parahaemolyticus,2019-09,USA:MO,shrimp,missing,PNUSAV001112,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2019-10-10T08:41:08.386,2019-10-10T00:00:00.000
+SAMN12856766,Vibrio parahaemolyticus,2019-09,USA:MO,shrimp,missing,PNUSAV001066,missing,Centers for Disease Control and Prevention Enteric Diseases Laboratory Branch,PRJNA266293,2019-09-26T10:46:08.510,2019-09-26T00:00:00.000
+SAMN09742603,Vibrio parahaemolyticus,2016-10-10,China: Shanghai,shrimp,NA,VP162125,31.391413 N 121.442004 E,Shanghai Municipal ceter for disease control & prevention,PRJNA483379,2018-07-30T23:24:05.963,2019-06-02T00:00:00.000
+SAMN09742602,Vibrio parahaemolyticus,2016-07-05,China: Shanghai,black carp,NA,VP160535,31.391413 N 121.442004 E,Shanghai Municipal ceter for disease control & prevention,PRJNA483379,2018-07-30T23:24:05.943,2019-06-02T00:00:00.000
+SAMN14643828,Vibrio parahaemolyticus,2020-02-03,USA:MO,shrimp,NA,20MO02SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-04-20T09:01:27.140,2020-04-20T00:00:00.000
+SAMN14524725,Vibrio parahaemolyticus,2017-03-06,China:Shenzhen,shrimp,NA,Vb2206,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.840,2020-04-02T00:00:00.000
+SAMN14524724,Vibrio parahaemolyticus,2017-01-09,China:Shenzhen,shrimp,NA,Vb2110,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.827,2020-04-02T00:00:00.000
+SAMN14524723,Vibrio parahaemolyticus,2016-12-05,China:Shenzhen,shrimp,NA,Vb2004,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.810,2020-04-02T00:00:00.000
+SAMN14524722,Vibrio parahaemolyticus,2016-10-31,China:Shenzhen,shrimp,NA,Vb1910,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.793,2020-04-02T00:00:00.000
+SAMN14524721,Vibrio parahaemolyticus,2016-07-11,China:Shenzhen,shrimp,NA,Vb1839,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.777,2020-04-02T00:00:00.000
+SAMN14524719,Vibrio parahaemolyticus,2016-07-18,China:Shenzhen,shrimp,NA,Vb1218,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.743,2020-04-02T00:00:00.000
+SAMN14524718,Vibrio parahaemolyticus,2016-07-18,China:Shenzhen,shrimp,NA,Vb1214,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.730,2020-04-02T00:00:00.000
+SAMN14524717,Vibrio parahaemolyticus,2016-07-18,China:Shenzhen,shrimp,NA,Vb1212,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.713,2020-04-02T00:00:00.000
+SAMN14524715,Vibrio parahaemolyticus,2016-07-11,China:Shenzhen,shrimp,NA,Vb1152,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.680,2020-04-02T00:00:00.000
+SAMN14524714,Vibrio parahaemolyticus,2016-06-29,China:Shenzhen,shrimp,NA,Vb1081,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.667,2020-04-02T00:00:00.000
+SAMN14524713,Vibrio parahaemolyticus,2016-05-25,China:Shenzhen,shrimp,NA,Vb1056,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.650,2020-04-02T00:00:00.000
+SAMN14524712,Vibrio parahaemolyticus,2016-05-25,China:Shenzhen,shrimp,NA,Vb1034,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.633,2020-04-02T00:00:00.000
+SAMN14524711,Vibrio parahaemolyticus,2016-03-07,China:Shenzhen,shrimp,NA,Vb0919,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.620,2020-04-02T00:00:00.000
+SAMN14524710,Vibrio parahaemolyticus,2016-03-07,China:Shenzhen,shrimp,NA,Vb0909,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.603,2020-04-02T00:00:00.000
+SAMN14524709,Vibrio parahaemolyticus,2016-02-22,China:Shenzhen,shrimp,NA,Vb0894,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.590,2020-04-02T00:00:00.000
+SAMN14524708,Vibrio parahaemolyticus,2016-02-22,China:Shenzhen,shrimp,NA,Vb0890,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.573,2020-04-02T00:00:00.000
+SAMN14524707,Vibrio parahaemolyticus,2016-02-22,China:Shenzhen,shrimp,NA,Vb0884,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.560,2020-04-02T00:00:00.000
+SAMN14524706,Vibrio parahaemolyticus,2016-02-22,China:Shenzhen,shrimp,NA,Vb0880,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.543,2020-04-02T00:00:00.000
+SAMN14524701,Vibrio parahaemolyticus,2015-12-07,China:Shenzhen,shrimp,NA,Vb0755,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.467,2020-04-02T00:00:00.000
+SAMN14524699,Vibrio parahaemolyticus,2015-11-16,China:Shenzhen,shrimp,NA,Vb0606,22.55 N 114.05 E,City University of Hong Kong,PRJNA622672,2020-04-02T06:10:07.437,2020-04-02T00:00:00.000
+SAMN14083387,Vibrio parahaemolyticus,2020-01-13,USA:MO,shrimp,NA,20MO01SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-02-11T11:52:06.277,2020-02-11T00:00:00.000
+SAMN14083382,Vibrio parahaemolyticus,2020-01-13,USA:MO,shrimp,NA,20MO01SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-02-11T11:52:04.447,2020-02-11T00:00:00.000
+SAMN14083313,Vibrio parahaemolyticus,2019-11-18,USA:MO,shrimp,NA,19MO11SH06-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-02-11T11:36:12.497,2020-02-11T00:00:00.000
+SAMN14083310,Vibrio parahaemolyticus,2019-11-04,USA:MO,shrimp,NA,19MO11SH03-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-02-11T11:36:10.713,2020-02-11T00:00:00.000
+SAMN14083307,Vibrio parahaemolyticus,2019-11-04,USA:MO,shrimp,NA,19MO11SH01-V,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-02-11T11:36:09.393,2020-02-11T00:00:00.000
+SAMN13909687,Vibrio parahaemolyticus,2019-12-02,USA:MO,shrimp,NA,19MO12SH01-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-01-23T11:16:05.867,2020-01-23T00:00:00.000
+SAMN13909686,Vibrio parahaemolyticus,2019-12-02,USA:MO,shrimp,NA,19MO12SH02-V,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-01-23T11:16:05.377,2020-01-23T00:00:00.000
+SAMN13909685,Vibrio parahaemolyticus,2019-12-09,USA:MO,shrimp,NA,19MO12SH06-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2020-01-23T11:16:04.917,2020-01-23T00:00:00.000
+SAMN13481063,Vibrio parahaemolyticus,2019-10-07,USA:MO,shrimp,NA,19MO10SH02-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2019-12-04T13:11:15.767,2019-12-04T00:00:00.000
+SAMN13481061,Vibrio parahaemolyticus,2019-10-21,USA:MO,shrimp,NA,19MO10SH07-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2019-12-04T13:11:14.907,2019-12-04T00:00:00.000
+SAMN13481057,Vibrio parahaemolyticus,2019-10-21,USA:MO,shrimp,NA,19MO10SH05-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2019-12-04T13:11:10.953,2019-12-04T00:00:00.000
+SAMN13481055,Vibrio parahaemolyticus,2019-10-07,USA:MO,shrimp,NA,19MO10SH04-V2,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2019-12-04T13:11:09.667,2019-12-04T00:00:00.000
+SAMN13481054,Vibrio parahaemolyticus,2019-10-07,USA:MO,shrimp,NA,19MO10SH04-V1,missing,PulseNet Next Generation Subtyping Methods Unit,PRJNA590891,2019-12-04T13:11:09.133,2019-12-04T00:00:00.000
+SAMN07337922,Vibrio parahaemolyticus,2014,China: Hubei,fish,missing,B4_6,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:07.053,2019-01-01T00:51:06.713
+SAMN07337853,Vibrio parahaemolyticus,2014,China: Henan,fish,missing,A2_3,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:06.043,2019-01-01T00:50:57.997
+SAMN07337849,Vibrio parahaemolyticus,2014,China: Henan,fish,missing,A1_8,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:05.987,2019-01-01T00:50:57.933
+SAMN07337848,Vibrio parahaemolyticus,2014,China: Henan,fish,missing,A1_7,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:05.973,2019-01-01T00:50:57.917
+SAMN07270679,Vibrio parahaemolyticus,2016-06-01,"China: Hangzhou, Zhejiang",shrimp,NA,HZ-7,30.32 N 120.18 E,Dalian Ocean University ,,2017-06-23T04:52:04.473,2017-08-15T12:37:27.170
+SAMN07270670,Vibrio parahaemolyticus,2014-07-01,"China: Zhangpu, Fujian",shrimp,NA,1930,24.13 N 117.62 E,Dalian Ocean University ,,2017-06-23T04:48:04.817,2017-08-15T12:37:27.157
+SAMN07270371,Vibrio parahaemolyticus,2014-07-01,"China: Ganyu, Jiangsu",shrimp,NA,NM-3,34.2 N 119.1 E,Dalian Ocean University ,,2017-06-22T23:54:04.517,2017-08-15T12:37:27.117
+SAMN07270370,Vibrio parahaemolyticus,2014-07-01,"China: Ganyu, Jiangsu",shrimp,NA,NM-1,34.2 N 119.1 E,Dalian Ocean University ,,2017-06-22T23:47:03.977,2017-08-15T12:37:27.100
+SAMN07267237,Vibrio parahaemolyticus,2014-07-01,"China: Ganyu, Jiangsu",shrimp,NA,JN-8,34.2 N 119.1 E,Dalian Ocean University ,,2017-06-21T22:03:05.027,2017-08-15T12:37:27.077
+SAMN07267236,Vibrio parahaemolyticus,2014-07-01,"China: Ganyu, Jiangsu",shrimp,NA,JN-4,34.2 N 119.1 E,Dalian Ocean University ,,2017-06-21T21:58:04.040,2017-08-15T12:37:27.060

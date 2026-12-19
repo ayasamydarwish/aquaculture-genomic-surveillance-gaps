@@ -1,0 +1,14 @@
+rule_id,priority,scope,tier,source_regex,organism_regex,requires_food_origin,applies_pair,code,description
+RAS_FACILITY,10,override,core,recirculating|\bras\b,NA,FALSE,NA,F,Recirculating aquaculture system wording is explicit aquaculture
+HOLDING_WATER,20,override,core,water for holding live,NA,FALSE,NA,O,Holding water for live fish treated like aquarium water
+WET_MARKET_SOLD_AS,30,override,core,wet market|sold as,NA,FALSE,NA,R,A stated sale or market stall is market seafood
+FROZEN_RAW_SEAFOOD,40,override,core,"\b(frozen|raw) (shrimp|prawns?|oysters?|fish|seafood|crabs?|clams?|mussels?)|^food, (prawns?|shrimp|fish)",NA,FALSE,NA,R,Food-chain wording means retail or food-chain seafood
+SEAFOOD_ALONE,50,override,core,^seafoods?( sample)?$,NA,FALSE,NA,R,Seafood alone is a food product
+TABLE_SHRIMP,60,override,core,table shrimp,NA,FALSE,NA,R,Table shrimp is a market product
+TISSUE_FISH_PATHOGEN,70,override,extended,"^((kidney|liver|spleen|brain|bile|heart|intestine)(,| and |, and |/|\s)*)+$",Aeromonas salmonicida|Edwardsiella|Streptococcus iniae,FALSE,NA,A,Tissue alone from a fish pathogen taxon is a fish tissue
+TISSUE_ALONE,80,override,core,"^((kidney|liver|spleen|brain|bile|heart|intestine)(,| and |, and |/|\s)*)+$",NA,FALSE,NA,U,Tissue alone with no animal named cannot be determined
+GILL_HEPATOPANCREAS,90,override,core,^(gill|gills|hepatopancreas)$,NA,FALSE,NA,A,Aquatic-specific organs
+FARM_ALONE_AQUATIC_TAXON,100,override,core,^farm$,^(Vibrio|Aeromonas|Edwardsiella|Streptococcus iniae),FALSE,NA,F,Farm alone with an aquatic-associated taxon
+FARM_ALONE_OTHER,110,override,core,^farm( animal isolate)?$,NA,FALSE,NA,O,Farm alone with another taxon is not aquatic
+ENVIRONMENT_ALONE,120,override,core,^(environment|environmental)$,NA,FALSE,NA,U,Nothing identifiable
+TB_IMPORTED_FOOD_ORIGIN,200,tiebreak,core,shrimp|prawn|fish|oyster|seafood|clam|mussel|crab,NA,TRUE,A|R,R,Reviewers split between A and R and a food origin is stated: imported product

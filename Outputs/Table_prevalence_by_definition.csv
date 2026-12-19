@@ -1,0 +1,217 @@
+level,group,definition,n,x,pct,ci_lo,ci_hi
+overall,All isolates,original_any,2361,2005,84.9,83.4,86.3
+overall,All isolates,original_acquired,2361,2005,84.9,83.4,86.3
+overall,All isolates,nonconserved_any_80,2361,1443,61.1,59.1,63.1
+overall,All isolates,nonconserved_any_90,2361,1489,63.1,61.1,65
+overall,All isolates,nonconserved_any_95,2361,1493,63.2,61.3,65.2
+overall,All isolates,nonconserved_confident_80,2361,1047,44.3,42.4,46.4
+overall,All isolates,nonconserved_confident_90,2361,1099,46.5,44.5,48.6
+overall,All isolates,nonconserved_confident_95,2361,1099,46.5,44.5,48.6
+genus,Aeromonas,original_any,159,159,100,97.6,100
+genus,Edwardsiella,original_any,9,7,77.8,45.3,93.7
+genus,Streptococcus,original_any,200,84,42,35.4,48.9
+genus,Vibrio,original_any,1993,1755,88.1,86.6,89.4
+genus,Aeromonas,original_acquired,159,159,100,97.6,100
+genus,Edwardsiella,original_acquired,9,7,77.8,45.3,93.7
+genus,Streptococcus,original_acquired,200,84,42,35.4,48.9
+genus,Vibrio,original_acquired,1993,1755,88.1,86.6,89.4
+genus,Aeromonas,nonconserved_any_80,159,127,79.9,73,85.4
+genus,Edwardsiella,nonconserved_any_80,9,5,55.6,26.7,81.1
+genus,Streptococcus,nonconserved_any_80,200,84,42,35.4,48.9
+genus,Vibrio,nonconserved_any_80,1993,1227,61.6,59.4,63.7
+genus,Aeromonas,nonconserved_any_90,159,128,80.5,73.7,85.9
+genus,Edwardsiella,nonconserved_any_90,9,7,77.8,45.3,93.7
+genus,Streptococcus,nonconserved_any_90,200,84,42,35.4,48.9
+genus,Vibrio,nonconserved_any_90,1993,1270,63.7,61.6,65.8
+genus,Aeromonas,nonconserved_any_95,159,128,80.5,73.7,85.9
+genus,Edwardsiella,nonconserved_any_95,9,7,77.8,45.3,93.7
+genus,Streptococcus,nonconserved_any_95,200,84,42,35.4,48.9
+genus,Vibrio,nonconserved_any_95,1993,1274,63.9,61.8,66
+genus,Aeromonas,nonconserved_confident_80,159,100,62.9,55.2,70
+genus,Edwardsiella,nonconserved_confident_80,9,5,55.6,26.7,81.1
+genus,Streptococcus,nonconserved_confident_80,200,84,42,35.4,48.9
+genus,Vibrio,nonconserved_confident_80,1993,858,43.1,40.9,45.2
+genus,Aeromonas,nonconserved_confident_90,159,100,62.9,55.2,70
+genus,Edwardsiella,nonconserved_confident_90,9,5,55.6,26.7,81.1
+genus,Streptococcus,nonconserved_confident_90,200,84,42,35.4,48.9
+genus,Vibrio,nonconserved_confident_90,1993,910,45.7,43.5,47.9
+genus,Aeromonas,nonconserved_confident_95,159,100,62.9,55.2,70
+genus,Edwardsiella,nonconserved_confident_95,9,5,55.6,26.7,81.1
+genus,Streptococcus,nonconserved_confident_95,200,84,42,35.4,48.9
+genus,Vibrio,nonconserved_confident_95,1993,910,45.7,43.5,47.9
+species,Aeromonas hydrophila,original_any,40,40,100,91.2,100
+species,Aeromonas salmonicida,original_any,19,19,100,83.2,100
+species,Aeromonas sobria,original_any,1,1,100,20.7,100
+species,Aeromonas veronii,original_any,99,99,100,96.3,100
+species,Edwardsiella ictaluri,original_any,3,1,33.3,6.1,79.2
+species,Edwardsiella piscicida,original_any,1,1,100,20.7,100
+species,Edwardsiella tarda,original_any,5,5,100,56.6,100
+species,Streptococcus agalactiae,original_any,195,84,43.1,36.3,50.1
+species,Streptococcus iniae,original_any,4,0,0,0,49
+species,Streptococcus suis,original_any,1,0,0,0,79.3
+species,Vibrio alginolyticus,original_any,94,94,100,96.1,100
+species,Vibrio antiquarius,original_any,9,9,100,70.1,100
+species,Vibrio cholerae,original_any,201,200,99.5,97.2,99.9
+species,Vibrio diabolicus,original_any,20,20,100,83.9,100
+species,Vibrio fluvialis,original_any,2,2,100,34.2,100
+species,Vibrio harveyi,original_any,23,23,100,85.7,100
+species,Vibrio metoecus,original_any,5,5,100,56.6,100
+species,Vibrio metschnikovii,original_any,67,65,97,89.8,99.2
+species,Vibrio mimicus,original_any,7,7,100,64.6,100
+species,Vibrio owensii,original_any,5,5,100,56.6,100
+species,Vibrio parahaemolyticus,original_any,1043,1043,100,99.6,100
+species,Vibrio vulnificus,original_any,517,282,54.5,50.2,58.8
+species,Aeromonas hydrophila,original_acquired,40,40,100,91.2,100
+species,Aeromonas salmonicida,original_acquired,19,19,100,83.2,100
+species,Aeromonas sobria,original_acquired,1,1,100,20.7,100
+species,Aeromonas veronii,original_acquired,99,99,100,96.3,100
+species,Edwardsiella ictaluri,original_acquired,3,1,33.3,6.1,79.2
+species,Edwardsiella piscicida,original_acquired,1,1,100,20.7,100
+species,Edwardsiella tarda,original_acquired,5,5,100,56.6,100
+species,Streptococcus agalactiae,original_acquired,195,84,43.1,36.3,50.1
+species,Streptococcus iniae,original_acquired,4,0,0,0,49
+species,Streptococcus suis,original_acquired,1,0,0,0,79.3
+species,Vibrio alginolyticus,original_acquired,94,94,100,96.1,100
+species,Vibrio antiquarius,original_acquired,9,9,100,70.1,100
+species,Vibrio cholerae,original_acquired,201,200,99.5,97.2,99.9
+species,Vibrio diabolicus,original_acquired,20,20,100,83.9,100
+species,Vibrio fluvialis,original_acquired,2,2,100,34.2,100
+species,Vibrio harveyi,original_acquired,23,23,100,85.7,100
+species,Vibrio metoecus,original_acquired,5,5,100,56.6,100
+species,Vibrio metschnikovii,original_acquired,67,65,97,89.8,99.2
+species,Vibrio mimicus,original_acquired,7,7,100,64.6,100
+species,Vibrio owensii,original_acquired,5,5,100,56.6,100
+species,Vibrio parahaemolyticus,original_acquired,1043,1043,100,99.6,100
+species,Vibrio vulnificus,original_acquired,517,282,54.5,50.2,58.8
+species,Aeromonas hydrophila,nonconserved_any_80,40,40,100,91.2,100
+species,Aeromonas salmonicida,nonconserved_any_80,19,18,94.7,75.4,99.1
+species,Aeromonas sobria,nonconserved_any_80,1,0,0,0,79.3
+species,Aeromonas veronii,nonconserved_any_80,99,69,69.7,60,77.9
+species,Edwardsiella ictaluri,nonconserved_any_80,3,1,33.3,6.1,79.2
+species,Edwardsiella piscicida,nonconserved_any_80,1,1,100,20.7,100
+species,Edwardsiella tarda,nonconserved_any_80,5,3,60,23.1,88.2
+species,Streptococcus agalactiae,nonconserved_any_80,195,84,43.1,36.3,50.1
+species,Streptococcus iniae,nonconserved_any_80,4,0,0,0,49
+species,Streptococcus suis,nonconserved_any_80,1,0,0,0,79.3
+species,Vibrio alginolyticus,nonconserved_any_80,94,57,60.6,50.5,69.9
+species,Vibrio antiquarius,nonconserved_any_80,9,9,100,70.1,100
+species,Vibrio cholerae,nonconserved_any_80,201,140,69.7,63,75.6
+species,Vibrio diabolicus,nonconserved_any_80,20,17,85,64,94.8
+species,Vibrio fluvialis,nonconserved_any_80,2,2,100,34.2,100
+species,Vibrio harveyi,nonconserved_any_80,23,15,65.2,44.9,81.2
+species,Vibrio metoecus,nonconserved_any_80,5,2,40,11.8,76.9
+species,Vibrio metschnikovii,nonconserved_any_80,67,65,97,89.8,99.2
+species,Vibrio mimicus,nonconserved_any_80,7,3,42.9,15.8,75
+species,Vibrio owensii,nonconserved_any_80,5,5,100,56.6,100
+species,Vibrio parahaemolyticus,nonconserved_any_80,1043,630,60.4,57.4,63.3
+species,Vibrio vulnificus,nonconserved_any_80,517,282,54.5,50.2,58.8
+species,Aeromonas hydrophila,nonconserved_any_90,40,40,100,91.2,100
+species,Aeromonas salmonicida,nonconserved_any_90,19,18,94.7,75.4,99.1
+species,Aeromonas sobria,nonconserved_any_90,1,1,100,20.7,100
+species,Aeromonas veronii,nonconserved_any_90,99,69,69.7,60,77.9
+species,Edwardsiella ictaluri,nonconserved_any_90,3,1,33.3,6.1,79.2
+species,Edwardsiella piscicida,nonconserved_any_90,1,1,100,20.7,100
+species,Edwardsiella tarda,nonconserved_any_90,5,5,100,56.6,100
+species,Streptococcus agalactiae,nonconserved_any_90,195,84,43.1,36.3,50.1
+species,Streptococcus iniae,nonconserved_any_90,4,0,0,0,49
+species,Streptococcus suis,nonconserved_any_90,1,0,0,0,79.3
+species,Vibrio alginolyticus,nonconserved_any_90,94,57,60.6,50.5,69.9
+species,Vibrio antiquarius,nonconserved_any_90,9,9,100,70.1,100
+species,Vibrio cholerae,nonconserved_any_90,201,180,89.6,84.6,93.1
+species,Vibrio diabolicus,nonconserved_any_90,20,17,85,64,94.8
+species,Vibrio fluvialis,nonconserved_any_90,2,2,100,34.2,100
+species,Vibrio harveyi,nonconserved_any_90,23,15,65.2,44.9,81.2
+species,Vibrio metoecus,nonconserved_any_90,5,5,100,56.6,100
+species,Vibrio metschnikovii,nonconserved_any_90,67,65,97,89.8,99.2
+species,Vibrio mimicus,nonconserved_any_90,7,3,42.9,15.8,75
+species,Vibrio owensii,nonconserved_any_90,5,5,100,56.6,100
+species,Vibrio parahaemolyticus,nonconserved_any_90,1043,630,60.4,57.4,63.3
+species,Vibrio vulnificus,nonconserved_any_90,517,282,54.5,50.2,58.8
+species,Aeromonas hydrophila,nonconserved_any_95,40,40,100,91.2,100
+species,Aeromonas salmonicida,nonconserved_any_95,19,18,94.7,75.4,99.1
+species,Aeromonas sobria,nonconserved_any_95,1,1,100,20.7,100
+species,Aeromonas veronii,nonconserved_any_95,99,69,69.7,60,77.9
+species,Edwardsiella ictaluri,nonconserved_any_95,3,1,33.3,6.1,79.2
+species,Edwardsiella piscicida,nonconserved_any_95,1,1,100,20.7,100
+species,Edwardsiella tarda,nonconserved_any_95,5,5,100,56.6,100
+species,Streptococcus agalactiae,nonconserved_any_95,195,84,43.1,36.3,50.1
+species,Streptococcus iniae,nonconserved_any_95,4,0,0,0,49
+species,Streptococcus suis,nonconserved_any_95,1,0,0,0,79.3
+species,Vibrio alginolyticus,nonconserved_any_95,94,57,60.6,50.5,69.9
+species,Vibrio antiquarius,nonconserved_any_95,9,9,100,70.1,100
+species,Vibrio cholerae,nonconserved_any_95,201,180,89.6,84.6,93.1
+species,Vibrio diabolicus,nonconserved_any_95,20,17,85,64,94.8
+species,Vibrio fluvialis,nonconserved_any_95,2,2,100,34.2,100
+species,Vibrio harveyi,nonconserved_any_95,23,15,65.2,44.9,81.2
+species,Vibrio metoecus,nonconserved_any_95,5,5,100,56.6,100
+species,Vibrio metschnikovii,nonconserved_any_95,67,65,97,89.8,99.2
+species,Vibrio mimicus,nonconserved_any_95,7,7,100,64.6,100
+species,Vibrio owensii,nonconserved_any_95,5,5,100,56.6,100
+species,Vibrio parahaemolyticus,nonconserved_any_95,1043,630,60.4,57.4,63.3
+species,Vibrio vulnificus,nonconserved_any_95,517,282,54.5,50.2,58.8
+species,Aeromonas hydrophila,nonconserved_confident_80,40,37,92.5,80.1,97.4
+species,Aeromonas salmonicida,nonconserved_confident_80,19,13,68.4,46,84.6
+species,Aeromonas sobria,nonconserved_confident_80,1,0,0,0,79.3
+species,Aeromonas veronii,nonconserved_confident_80,99,50,50.5,40.8,60.1
+species,Edwardsiella ictaluri,nonconserved_confident_80,3,1,33.3,6.1,79.2
+species,Edwardsiella piscicida,nonconserved_confident_80,1,1,100,20.7,100
+species,Edwardsiella tarda,nonconserved_confident_80,5,3,60,23.1,88.2
+species,Streptococcus agalactiae,nonconserved_confident_80,195,84,43.1,36.3,50.1
+species,Streptococcus iniae,nonconserved_confident_80,4,0,0,0,49
+species,Streptococcus suis,nonconserved_confident_80,1,0,0,0,79.3
+species,Vibrio alginolyticus,nonconserved_confident_80,94,24,25.5,17.8,35.2
+species,Vibrio antiquarius,nonconserved_confident_80,9,9,100,70.1,100
+species,Vibrio cholerae,nonconserved_confident_80,201,118,58.7,51.8,65.3
+species,Vibrio diabolicus,nonconserved_confident_80,20,8,40,21.9,61.3
+species,Vibrio fluvialis,nonconserved_confident_80,2,0,0,0,65.8
+species,Vibrio harveyi,nonconserved_confident_80,23,8,34.8,18.8,55.1
+species,Vibrio metoecus,nonconserved_confident_80,5,2,40,11.8,76.9
+species,Vibrio metschnikovii,nonconserved_confident_80,67,25,37.3,26.7,49.3
+species,Vibrio mimicus,nonconserved_confident_80,7,2,28.6,8.2,64.1
+species,Vibrio owensii,nonconserved_confident_80,5,4,80,37.6,96.4
+species,Vibrio parahaemolyticus,nonconserved_confident_80,1043,622,59.6,56.6,62.6
+species,Vibrio vulnificus,nonconserved_confident_80,517,36,7,5.1,9.5
+species,Aeromonas hydrophila,nonconserved_confident_90,40,37,92.5,80.1,97.4
+species,Aeromonas salmonicida,nonconserved_confident_90,19,13,68.4,46,84.6
+species,Aeromonas sobria,nonconserved_confident_90,1,0,0,0,79.3
+species,Aeromonas veronii,nonconserved_confident_90,99,50,50.5,40.8,60.1
+species,Edwardsiella ictaluri,nonconserved_confident_90,3,1,33.3,6.1,79.2
+species,Edwardsiella piscicida,nonconserved_confident_90,1,1,100,20.7,100
+species,Edwardsiella tarda,nonconserved_confident_90,5,3,60,23.1,88.2
+species,Streptococcus agalactiae,nonconserved_confident_90,195,84,43.1,36.3,50.1
+species,Streptococcus iniae,nonconserved_confident_90,4,0,0,0,49
+species,Streptococcus suis,nonconserved_confident_90,1,0,0,0,79.3
+species,Vibrio alginolyticus,nonconserved_confident_90,94,24,25.5,17.8,35.2
+species,Vibrio antiquarius,nonconserved_confident_90,9,9,100,70.1,100
+species,Vibrio cholerae,nonconserved_confident_90,201,167,83.1,77.3,87.6
+species,Vibrio diabolicus,nonconserved_confident_90,20,8,40,21.9,61.3
+species,Vibrio fluvialis,nonconserved_confident_90,2,0,0,0,65.8
+species,Vibrio harveyi,nonconserved_confident_90,23,8,34.8,18.8,55.1
+species,Vibrio metoecus,nonconserved_confident_90,5,5,100,56.6,100
+species,Vibrio metschnikovii,nonconserved_confident_90,67,25,37.3,26.7,49.3
+species,Vibrio mimicus,nonconserved_confident_90,7,2,28.6,8.2,64.1
+species,Vibrio owensii,nonconserved_confident_90,5,4,80,37.6,96.4
+species,Vibrio parahaemolyticus,nonconserved_confident_90,1043,622,59.6,56.6,62.6
+species,Vibrio vulnificus,nonconserved_confident_90,517,36,7,5.1,9.5
+species,Aeromonas hydrophila,nonconserved_confident_95,40,37,92.5,80.1,97.4
+species,Aeromonas salmonicida,nonconserved_confident_95,19,13,68.4,46,84.6
+species,Aeromonas sobria,nonconserved_confident_95,1,0,0,0,79.3
+species,Aeromonas veronii,nonconserved_confident_95,99,50,50.5,40.8,60.1
+species,Edwardsiella ictaluri,nonconserved_confident_95,3,1,33.3,6.1,79.2
+species,Edwardsiella piscicida,nonconserved_confident_95,1,1,100,20.7,100
+species,Edwardsiella tarda,nonconserved_confident_95,5,3,60,23.1,88.2
+species,Streptococcus agalactiae,nonconserved_confident_95,195,84,43.1,36.3,50.1
+species,Streptococcus iniae,nonconserved_confident_95,4,0,0,0,49
+species,Streptococcus suis,nonconserved_confident_95,1,0,0,0,79.3
+species,Vibrio alginolyticus,nonconserved_confident_95,94,24,25.5,17.8,35.2
+species,Vibrio antiquarius,nonconserved_confident_95,9,9,100,70.1,100
+species,Vibrio cholerae,nonconserved_confident_95,201,167,83.1,77.3,87.6
+species,Vibrio diabolicus,nonconserved_confident_95,20,8,40,21.9,61.3
+species,Vibrio fluvialis,nonconserved_confident_95,2,0,0,0,65.8
+species,Vibrio harveyi,nonconserved_confident_95,23,8,34.8,18.8,55.1
+species,Vibrio metoecus,nonconserved_confident_95,5,5,100,56.6,100
+species,Vibrio metschnikovii,nonconserved_confident_95,67,25,37.3,26.7,49.3
+species,Vibrio mimicus,nonconserved_confident_95,7,2,28.6,8.2,64.1
+species,Vibrio owensii,nonconserved_confident_95,5,4,80,37.6,96.4
+species,Vibrio parahaemolyticus,nonconserved_confident_95,1043,622,59.6,56.6,62.6
+species,Vibrio vulnificus,nonconserved_confident_95,517,36,7,5.1,9.5

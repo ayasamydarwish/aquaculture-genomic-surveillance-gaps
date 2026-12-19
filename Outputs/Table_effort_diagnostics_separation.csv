@@ -1,0 +1,42 @@
+iso3,isolates,positives,no_variation,country
+ARG,3,3,TRUE,Argentina
+AUS,1,0,TRUE,Australia
+BGD,16,15,FALSE,Bangladesh
+BHS,1,0,TRUE,Bahamas
+BLR,1,0,TRUE,Belarus
+BRA,6,4,FALSE,Brazil
+CAN,14,8,FALSE,Canada
+CHE,2,2,TRUE,Switzerland
+CHL,2,0,TRUE,Chile
+CHN,1344,573,FALSE,China
+COL,5,0,TRUE,Colombia
+CUB,2,2,TRUE,Cuba
+DEU,114,88,FALSE,Germany
+ECU,22,11,FALSE,Ecuador
+ESP,2,1,FALSE,Spain
+FRA,3,1,FALSE,France
+GBR,35,21,FALSE,United Kingdom
+GRC,12,2,FALSE,Greece
+HKG,12,0,TRUE,Hong Kong SAR China
+IDN,11,7,FALSE,Indonesia
+IND,46,31,FALSE,India
+ISR,6,1,FALSE,Israel
+JPN,5,1,FALSE,Japan
+KEN,1,0,TRUE,Kenya
+KOR,7,4,FALSE,South Korea
+MEX,24,12,FALSE,Mexico
+MYS,62,49,FALSE,Malaysia
+NOR,7,7,TRUE,Norway
+PER,4,1,FALSE,Peru
+PHL,7,4,FALSE,Philippines
+PRT,1,0,TRUE,Portugal
+RUS,1,1,TRUE,Russia
+SAU,4,2,FALSE,Saudi Arabia
+SGP,81,42,FALSE,Singapore
+THA,129,38,FALSE,Thailand
+TUR,1,0,TRUE,Turkey
+TWN,6,0,TRUE,Taiwan
+TZA,5,5,TRUE,Tanzania
+USA,296,118,FALSE,United States
+VNM,43,30,FALSE,Vietnam
+ZAF,17,15,FALSE,South Africa

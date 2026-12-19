@@ -1,0 +1,24 @@
+LABELLING GUIDE for Validation_review_sheet.csv
+Fill ONLY the column class_code. Work alone. Use only the text on the sheet.
+Do not search the internet for the isolates. Use one code per row.
+
+F  Farmed aquatic animal or aquaculture production environment. Needs EXPLICIT farm context in the text:
+   farm, pond, hatchery, tank, cage, recirculating system, aquaculture, cultured or farmed animal.
+A  Aquatic animal or aquatic animal product with NO stated farm and NO stated retail or food-chain context
+   (for example fish, shrimp, tilapia, salmon, kidney of fish, hepatopancreas, gills).
+R  Retail, market, restaurant or food-chain seafood (for example retail oyster, imported shrimp, raw seafood sample).
+W  Wild or natural aquatic source: sea water, estuary, wild-caught animal, marine mammal, sediment of natural water.
+H  Human or human clinical source (stool, blood, patient, hospital, sputum, CSF).
+O  Any other identifiable source (non-aquatic animal, soil, air, other environment).
+U  Cannot be determined: blank, 'not collected', or text without usable information.
+
+Rules for difficult cases
+ 1. If farm AND retail are both stated, choose F only if the sample is from the farm. Otherwise choose R.
+ 2. A species name alone (for example tilapia, salmon) is A, not F.
+ 3. Water: pond or farm water is F. Sea water or river water without farm context is W.
+ 4. Use the note column for anything you are unsure about. Do not change any other column.
+
+Primary analysis targets (computed later from your codes):
+  Explicit aquaculture:        F
+  Aquatic animal related:      F + A
+  Any seafood or aquatic:      F + A + R

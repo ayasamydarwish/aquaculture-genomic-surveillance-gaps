@@ -1,0 +1,5 @@
+outcome,scenario,cut_from,submitters_spanning_both_periods,events_in_spanning_submitters,events_total,MH_OR,ci_lo,ci_hi,p
+carb,all submitters,2022,9,10,28,15.000000000000002,3.122067418113225,72.06763015257864,1.0257537316628349e-4
+carb,without top 2 positive submitters,2022,8,0,3,NA,NA,NA,NA
+quin,all submitters,2015,17,49,202,1.6341507478118766,0.817025484781563,3.2685010643065526,0.19039807635007788
+quin,without top 2 qnr submitters,2015,17,49,134,1.6341507478118766,0.817025484781563,3.2685010643065526,0.19039807635007788

@@ -1,0 +1,51 @@
+biosample_accession,organism,collection_date,geo_loc_name,isolation_source,host,strain,lat_lon,submitter,bioproject,submission_date,publication_date
+SAMN10397797,Vibrio parahaemolyticus,2017-11-16,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,ML9,NA,Monash University,PRJNA429067,2018-11-09T05:31:04.310,2018-11-09T00:00:00.000
+SAMN10397794,Vibrio parahaemolyticus,2017-11-16,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,ML6,NA,Monash University,PRJNA429067,2018-11-09T05:31:04.260,2018-11-09T00:00:00.000
+SAMN10397793,Vibrio parahaemolyticus,2017-11-16,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,ML5,NA,Monash University,PRJNA429067,2018-11-09T05:31:04.243,2018-11-09T00:00:00.000
+SAMN10397792,Vibrio parahaemolyticus,2017-11-16,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,ML4,NA,Monash University,PRJNA429067,2018-11-09T05:31:04.200,2018-11-09T00:00:00.000
+SAMN10397791,Vibrio parahaemolyticus,2017-11-16,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,ML3,NA,Monash University,PRJNA429067,2018-11-09T05:31:04.183,2018-11-09T00:00:00.000
+SAMN10397790,Vibrio parahaemolyticus,2017-11-16,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,ML2,NA,Monash University,PRJNA429067,2018-11-09T05:31:04.166,2018-11-09T00:00:00.000
+SAMN10397789,Vibrio parahaemolyticus,2017-11-16,Malaysia: Negeri Sembilan,Aquaculture pond water,NA,ML1,NA,Monash University,PRJNA429067,2018-11-09T05:31:04.150,2018-11-09T00:00:00.000
+SAMN10397788,Vibrio parahaemolyticus,2017-04-10,Malaysia: Terengganu,Aquaculture pond water,NA,NA2,NA,Monash University,PRJNA429067,2018-11-09T05:31:04.123,2018-11-09T00:00:00.000
+SAMN07338223,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,G2_5,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.597,2019-01-01T00:51:54.453
+SAMN07338222,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,G2_3,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.580,2019-01-01T00:51:54.440
+SAMN07338220,Vibrio parahaemolyticus,2014,China: Guangxi,Shellfish,missing,G2_1,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.553,2019-01-01T00:51:54.407
+SAMN07338219,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,G1_9,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.540,2019-01-01T00:51:54.390
+SAMN07338218,Vibrio parahaemolyticus,2014,China: Guangxi,Shellfish,missing,G1_8,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.527,2019-01-01T00:51:50.453
+SAMN07338217,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,G1_7,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.510,2019-01-01T00:51:50.437
+SAMN07338216,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,G1_6,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.497,2019-01-01T00:51:50.423
+SAMN07338212,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,G1_2,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.437,2019-01-01T00:51:50.377
+SAMN07338210,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,G1_1,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.407,2019-01-01T00:51:50.343
+SAMN07338209,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F9_9,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.390,2019-01-01T00:51:50.330
+SAMN07338208,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F9_8,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.377,2019-01-01T00:51:50.330
+SAMN07338207,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F9_7,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.363,2019-01-01T00:51:50.313
+SAMN07338206,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F9_6,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.350,2019-01-01T00:51:50.297
+SAMN07338205,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F9_5,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.337,2019-01-01T00:51:50.280
+SAMN07338204,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F9_4,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.323,2019-01-01T00:51:50.267
+SAMN07338203,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F9_3,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.310,2019-01-01T00:51:50.250
+SAMN07338202,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F9_2,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.297,2019-01-01T00:51:50.233
+SAMN07338201,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F9_10,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.283,2019-01-01T00:51:50.233
+SAMN07338200,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F9_1,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.270,2019-01-01T00:51:50.220
+SAMN07338199,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F8_9,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.253,2019-01-01T00:51:50.203
+SAMN07338198,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F8_8,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.160,2019-01-01T00:51:50.187
+SAMN07338197,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F8_7,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.147,2019-01-01T00:51:50.173
+SAMN07338196,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F8_6,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.137,2019-01-01T00:51:50.157
+SAMN07338195,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F8_5,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.123,2019-01-01T00:51:50.140
+SAMN07338191,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F8_10,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.070,2019-01-01T00:51:50.093
+SAMN07338188,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F7_8,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.030,2019-01-01T00:51:50.063
+SAMN07338186,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F7_6,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:11.003,2019-01-01T00:51:46.170
+SAMN07338185,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F7_4,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.990,2019-01-01T00:51:46.157
+SAMN07338183,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F7_2,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.963,2019-01-01T00:51:46.140
+SAMN07338181,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F6_9,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.937,2019-01-01T00:51:46.110
+SAMN07338180,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F6_8,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.923,2019-01-01T00:51:46.093
+SAMN07338179,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F6_7,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.910,2019-01-01T00:51:46.077
+SAMN07338178,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F6_6,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.897,2019-01-01T00:51:46.063
+SAMN07338177,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F6_5,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.887,2019-01-01T00:51:46.047
+SAMN07338172,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F5_9,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.820,2019-01-01T00:51:45.983
+SAMN07338170,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F5_7,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.790,2019-01-01T00:51:45.953
+SAMN07338169,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F5_6,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.777,2019-01-01T00:51:45.937
+SAMN07338168,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F5_5,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.763,2019-01-01T00:51:45.937
+SAMN07338167,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F5_4,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.750,2019-01-01T00:51:45.920
+SAMN07338166,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F5_3,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.733,2019-01-01T00:51:45.907
+SAMN07338165,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F5_10,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.720,2019-01-01T00:51:45.890
+SAMN07338159,Vibrio parahaemolyticus,2014,China: Guangxi,fish,missing,F4_5,missing,Beijing Institute of Microbiology and Epidemiology,PRJNA393608,2017-07-10T04:42:10.637,2019-01-01T00:51:45.813

@@ -1,0 +1,5 @@
+measure,agreement_pct,kappa,ci_lo,ci_hi
+Seven classes,96.6,0.955,0.937,0.971
+Binary: explicit_aquaculture,99.3,0.924,0.85,0.985
+Binary: aquatic_animal_related,98,0.959,0.937,0.978
+Binary: any_seafood_or_aquatic,99.3,0.986,0.973,0.997
